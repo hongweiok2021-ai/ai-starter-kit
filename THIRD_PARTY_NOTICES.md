@@ -6,7 +6,7 @@
 4. deep-research 改编自 [Gemini DemoLab](https://github.com/google-gemini/demolab/tree/main/skills/deep-research)，针对中文资料核对和助手的联网条件做了调整。见 [Apache 2.0 许可](skills/deep-research/LICENSE)。
 5. ui-master 收录 [Impeccable](https://github.com/pbakaus/impeccable) 的设计参考。见[来源、版本及许可](skills/ui-master/THIRD_PARTY_NOTICES.md)。
 6. eli5 参考社区通俗讲解方法，增加离线 HTML 图解。clean-intent 和 readme-master 来自个人技能库。stop-slop 的写作方法来源见[技能原文](skills/stop-slop/SKILL.md)。
-7. 手册的 13 张插图由 AI 生成，绘图方法参考 [ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)。收藏区只链接外部项目。
+7. 手册插图由 AI 生成，绘图方法参考 [ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)。收藏区只链接外部项目。
 
 ## pstack
 
