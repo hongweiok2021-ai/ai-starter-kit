@@ -7,13 +7,1004 @@
 <title>AI 使用手册 · 技能与 GitHub 收藏</title>
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACZ0lEQVR4AeyWv08UQRzFvztIbI7eJYYGjgpJRBp/dEaNhUchJt5fIIklQQsKbSiEUFiYnK3NmXgUhx3GTrHxKJDqThpibnsPK4LLfIYMDJvdvePHQbOEx858v+/73tvJhKySyM/VifVr/qNa6Uqh1vALtfAsYLS0JtoROzkSoL9Qm98Nd9bFk2eeyFCUfNK90dKaaOPh6hwE0I3XociM2+zGGg+/8POT1TYBtPm8bryyxe4/vUk88VFDDxuXtXnbN194OSb37/gyONDHXCzoTRWHDS+W4BTx5E6of5f+vnXqsUuEady77ctUMS9uGHqY7iOvA+YEHnVm0rD7f+e5Cj25m0ait7nVklK5IV++B2wNMCEMGBzIGePNrW0BcJkxxJQ/eCtzQ1NItoXgyrdAZt6sHQmDIcC0VK7rXl2HaNmx1Cfe5hLGsZbmhmW66Me1jMFhmHTTWyN9glaskC4mBrg5kpPpp740q2NCEKD5Hf1aU2Yrc3lBK2kwMYA7QBCAIEEwcPusqS3pU4NTaWMK36KjAJbMkyAYsHZBLe1NXa67PnYAd/gs1lmA7ASyE8hOIDuBxBOYnG3I4sfDD5CT/tv9sbEtaCXNJwZY3WjJYjmQ/ok1E+Q4Yawps49n64JWYgD9cfg7qWnrBAEIEgQD27NParwpnHamdgZv5YXy1RY6eRIEgyiXWtqbRvns8VY9qvcdm4uAp9QH9ac6+kt/HC6cdwA8m9Xrq+YSNpdvvBAJK+cWIgxX9j1FTACMg+XxJ55I108Cj+Dz+AM8wUEANqTq8XpHJZT33FBqpwXzRktroo0HNYs9AAAA//8D9QIuAAAABklEQVQDAEc1HWwpaW3+AAAAAElFTkSuQmCC">
 <link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2232%22%20height=%2232%22%20viewBox=%220%200%2016%2016%22%3E%3Crect%20width=%2216%22%20height=%2216%22%20rx=%224%22%20fill=%22%23194ecd%22/%3E%3Cpath%20fill=%22white%22%20d=%22M3%204l4%201.5V13l-4-1.5zM13%204L9%205.5V13l4-1.5z%22/%3E%3Cpath%20d=%22M5%202.5l3%201%203-1%22%20fill=%22none%22%20stroke=%22%23a4c5ff%22/%3E%3C/svg%3E">
+<style>
+:root{--ink:#131e32;--sub:#506077;--blue:#194ecd;--pale:#eaf1ff;--rule:#dce3ed;--paper:#fff;--bg:#f6f8fb;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+button,a{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{background:none;border:0;padding:0;cursor:pointer}
+a{color:var(--blue);text-underline-offset:4px}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #4c79de;outline-offset:3px}
+::selection{background:#c6dcff;color:#102550}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{line-height:1.3;text-wrap:balance}
+code{font-family:var(--mono)}
+svg{display:block}
+.icon{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;flex:none}
+.wrap{max-width:1152px;padding-inline:32px;margin:auto}
+header{background:white;border-bottom:1px solid var(--rule)}
+header .wrap,nav,.brand,.line,.copy,.textbtn,.mini,.link,.bookhead,.heading{display:flex;align-items:center}
+header .wrap,.line,.bookhead,.heading{justify-content:space-between}
+header .wrap{min-height:68px;gap:24px}
+.brand{gap:12px}
+.brand svg{width:34px;height:34px}
+h1{font-size:21px;letter-spacing:-.5px}
+.brand span{color:var(--sub);font-size:14px;border-left:1px solid var(--rule);padding-left:14px;margin-left:2px}
+nav{align-self:stretch;gap:28px;font-size:15px}
+nav button{display:flex;align-items:center;gap:7px;position:relative;color:var(--sub);height:100%;font-weight:550}
+nav button[aria-pressed=true]{color:var(--blue)}
+nav button[aria-pressed=true]::after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;background:var(--blue)}
+nav small{font-size:13px;background:#eef1f6;padding:0 6px;border-radius:5px}
+nav button[aria-pressed=true] small{background:var(--pale)}
+#basics{padding-top:16px}
+#basics details{position:relative;background:white;border-radius:12px;border:1px solid var(--rule);padding:0 20px}
+#basics summary{display:flex;align-items:center;gap:8px 18px;min-height:50px;list-style:none;cursor:pointer}
+#basics summary::-webkit-details-marker{display:none}
+#basics summary strong{font-size:17px}
+#basics summary span{color:#354863;font-size:15px}
+#basics summary .icon{margin-left:auto;color:var(--blue)}
+#basics summary:focus-visible{outline-offset:-2px}
+#basics details[open] .icon{transform:rotate(180deg)}
+#shortcut{display:block;width:min(220px,100%);height:auto;margin:0 auto 12px}
+@media(min-width:791px){
+ #basics details[open]:has(#shortcut:not([hidden])){padding-right:268px}
+ #basics details[open]:has(#shortcut:not([hidden])) .icon{position:absolute;right:20px}
+ #shortcut{position:absolute;right:56px;top:50%;transform:translateY(-50%);width:205px;margin:0}
+}
+#basics dl{display:grid;grid-template-columns:max-content 1fr;align-items:baseline;margin:0 0 14px;gap:5px 15px;font-size:15px}
+#basics dt{font-weight:600;color:var(--sub)}
+#basics dd{margin:0;overflow-wrap:anywhere}
+#basics code{font-size:15px;font-weight:600;color:var(--blue);white-space:nowrap}
+#basics .short{display:inline-flex;gap:12px;align-items:center;vertical-align:middle;margin-left:12px}
+#basics .short svg{width:34px;stroke:#5976a6;stroke-width:1.6;stroke-linecap:round;fill:none}
+#basics .short code{padding:0 8px;background:#eaf1ff;border-radius:4px}
+main.wrap{display:grid;grid-template-columns:342px minmax(0,1fr);gap:36px;align-items:start;padding-block:16px 24px}
+aside{min-width:0}
+#menu{display:none}
+#how{align-self:center;border:1px solid #bed2f8;border-radius:9px;min-height:42px;height:auto;padding:0 14px;color:var(--blue);background:#f4f8ff}
+#how:hover{background:#e8f1ff}
+.heading{height:28px;color:var(--sub);margin:0 8px 6px}
+.heading h2{font-size:14px;font-weight:600}
+.heading small{font-size:12px}
+.group+.group{margin-top:20px}
+.row{display:grid;align-items:center;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;text-align:left;width:100%;padding:0 14px;min-height:48px;border:1px solid transparent;border-radius:9px;font-size:15px;font-weight:540;transition:background-color .12s}
+.row code{font-size:13px;color:var(--sub);font-weight:450}
+.row .icon{color:var(--sub)}
+.row[aria-pressed=true]{background:#e3ecff;color:#1544b4;border-color:#d3e1ff;font-weight:650}
+.row[aria-pressed=true] code,.row[aria-pressed=true] .icon{color:inherit}
+.row[aria-pressed=true] code{font-weight:600}
+#reader{position:sticky;top:22px;min-width:0;border-radius:18px;border:1px solid var(--rule);background:var(--paper);overflow:hidden}
+.cover{padding:23px 32px 20px;background:#eef4ff;border-bottom:1px solid #dce6f7}
+.cover h2{display:flex;align-items:center;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;font-size:24px;font-weight:670;letter-spacing:-.5px}
+.cover h2 code{font:600 18px/1.4 var(--mono);color:var(--blue);letter-spacing:0}
+#art{width:96px;height:auto;display:none}
+.body{padding:0 32px 20px}
+h3{font-size:18px;font-weight:640}
+.line{gap:12px;flex-wrap:wrap}
+#rulesTitle{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden;white-space:nowrap}
+#rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:20px -12px 0;text-align:center}
+#rules>div{position:relative;min-width:0}
+#rules>div:not(:last-child)::after{content:"";position:absolute;height:1px;top:23px;left:calc(50% + 32px);width:calc(100% - 64px);background:#a8bfe6}
+#rules dt{font-size:16px;font-weight:640}
+#rules .icon{width:46px;height:46px;box-sizing:border-box;padding:10px;margin:0 auto 7px;background:#fff;border:1px solid #c8dbfa;border-radius:50%;stroke-width:1.75;color:var(--blue)}
+#rules>div:nth-child(2) .icon{background:var(--blue);border-color:var(--blue);color:white}
+#rules dd{margin:2px 0 0;font-size:14px;color:#425878}
+#full{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-block:4px;margin-bottom:10px}
+#full a{display:inline-flex;align-items:center;gap:6px;font-size:15px;min-height:44px;text-decoration:none;font-weight:560}
+#full a:hover{text-decoration:underline}
+#full a .icon{width:17px;height:17px}
+#full .filename{margin-left:auto;font-size:13px;color:var(--sub)}
+@media(max-width:1000px){#full .filename{display:none}}
+.prompt{margin:6px 0 16px;border:1px solid #d6dfec;border-radius:12px;padding:4px 16px 13px;background:#f8faff}
+#demoNote{font-size:13px;color:var(--sub);font-weight:440;margin-left:10px;white-space:nowrap}
+#sample code{background:#e5eeff;padding:3px 5px;border-radius:5px;white-space:nowrap}
+mark{background:#e1edff;color:#1647b2;border-radius:3px;font-weight:600}
+#next:empty,.bottom:has(#tip:empty){display:none}
+#copy:not([data-done]):hover,#copyInstall:hover{text-decoration:underline}
+#sample{margin-top:3px;font-size:17px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;cursor:text}
+#sample code{color:var(--blue);font-weight:650}
+.prompt .line{min-height:40px}
+.speaker{font-size:14px;color:var(--sub);font-weight:600}
+#context:not([hidden]){margin:4px 0 12px}
+#context p{margin-top:4px}
+.copy,.textbtn,.link,.mini{gap:7px;font-size:14px;font-weight:570}
+.copy{color:var(--blue);min-height:40px}
+.copy .icon,.textbtn .icon{width:16px;height:16px}
+.copy[data-done]{color:#106046}
+.textbtn{color:var(--sub);min-height:40px}
+.textbtn:hover,nav button:hover{color:var(--blue)}
+.copy:active{transform:translateY(1px)}
+.hint{font-size:14px;color:var(--sub);margin-top:8px}
+.after{margin-top:5px;font-size:16px;line-height:1.7;white-space:pre-line;overflow-wrap:anywhere}
+.evidence{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:10px;font-size:14px}
+.evidence a{display:inline-flex;align-items:center;min-height:42px}
+.trial{overflow-wrap:anywhere}
+#demo .practice{margin-top:14px;padding:16px;border:1px solid var(--rule);border-radius:10px;background:var(--bg)}
+.practice strong{font-size:19px}
+.reword{margin-top:14px;overflow-wrap:anywhere}
+.reword h4{margin:0;color:var(--blue)}
+.reword>p{margin:5px 0 14px;line-height:1.7}
+.reword details{border-top:1px solid var(--rule);font-size:15px}
+.reword summary{cursor:pointer;font-weight:600;padding:11px 0}
+.reword ol{margin:0 0 15px;padding-left:1.55em}
+.reword li+li{margin-top:12px}
+.reword li p{margin-top:3px}
+.practice label{display:block;font-size:14px;font-weight:600}
+.practice input{font:inherit;width:100%;min-width:0;border-radius:6px;border:1px solid #9cabc2;padding:8px 10px;margin-block:6px}
+.practice input:focus-visible{outline:3px solid #4c79de;outline-offset:2px}
+.practice p{white-space:pre-line}
+.practice .choices{margin-top:10px}
+.instrument{container-type:inline-size;border-radius:10px;border:1px solid var(--rule);overflow:hidden;margin-top:12px}
+.instrument iframe{display:block;width:100%;height:calc(63.334cqw + 74px);border:0}
+.interview{margin-top:16px;border-top:1px solid var(--rule);padding-top:14px}
+.interview h4{margin:0;color:var(--blue)}
+.interview fieldset{padding:0;border:0;min-width:0;margin:14px 0}
+.interview legend{padding:0;font-weight:600}
+.interview p{margin-top:4px;white-space:pre-line}
+.interview .hint{margin:0 0 4px}
+.interview label{display:inline-flex;align-items:center;min-height:44px;padding:5px 12px 5px 0;cursor:pointer;line-height:1.4}
+.interview input{width:17px;height:17px;margin:0 7px 0 0;accent-color:var(--blue);flex:none}
+.interview label:has(:checked){color:var(--blue);font-weight:600}
+.interview .choices{margin-top:10px}
+.interview .choices button:first-child{background:var(--blue);border-color:var(--blue);color:white}
+.interview .choices button:first-child:hover{background:#123ca2}
+.interview .decisions{font-size:14px;color:var(--sub);margin-bottom:10px}
+.twins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,236px),1fr));gap:16px;margin-top:18px}
+.twins figure{display:flex;flex-direction:column;margin:0;min-width:0}
+.twins figcaption{font-size:14px;font-weight:600;color:var(--sub);margin-bottom:6px}
+.twins figure:last-child figcaption{color:var(--blue)}
+.vocab{display:flex;flex-direction:column;flex:1;justify-content:center;min-height:222px;font-size:15px}
+.vocab .actions{display:flex;gap:8px}
+.vocab button{min-height:44px;font-weight:550;font-size:15px}
+.raw{border:1px solid #838994;color:#222;padding:12px;background:white}
+.raw>*{display:flex;align-items:center;min-height:40px;border:1px solid #abb0b7;margin-top:-1px;padding:4px 8px;gap:8px}
+.raw button{border:1px solid #767676;border-radius:2px;padding:3px 9px;background:#eee}
+.raw button:hover{background:#ddd}
+.fine{border:1px solid #c0d2f5;border-radius:16px;padding:16px 18px;background:#f4f7ff;color:#122c5e;text-align:center}
+.fine .line{font-size:13px;color:#415b87;font-weight:600}
+.fine .word{font-size:42px;letter-spacing:.04em;font-weight:680;line-height:1.25;margin:20px 0 4px}
+.fine .definition{font-size:15px;color:#435678;margin-bottom:18px}
+.fine .actions{margin-top:auto}
+.fine button{flex:1;border-radius:9px;color:white;background:var(--blue)}
+.fine button:hover{background:#123ca2}
+.fine button+button{color:var(--blue);background:white;border:1px solid #abc1ec}
+.fine button+button:hover{background:#e4edff}
+.fine .meter{height:4px;background:#d8e4fb;border-radius:2px;margin-top:9px}
+.fine .meter::before{display:block;content:"";height:100%;width:30%;background:var(--blue);border-radius:inherit}
+.notes-list{list-style:none;padding:0;margin:12px 0 0}
+.notes-list li{background:white;padding:10px 12px;border:1px solid var(--rule);border-radius:8px;margin-top:6px}
+#scene{max-width:310px;margin:14px auto 4px}
+#scene img,#scene button{display:block;width:100%;height:auto}
+@media(min-width:1001px){
+ .example:has(#scene:not([hidden])){display:grid;grid-template-columns:minmax(0,1fr) 43%;gap:22px;align-items:center}
+ #scene{margin:6px 0 0}
+}
+#nextTitle{color:var(--blue);font-size:16px;font-weight:620}
+.choices,.stage{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+.choices button,.stage button{display:inline-flex;justify-content:center;align-items:center;border:1px solid #cbdafa;color:#1943a6;min-height:44px;border-radius:8px;padding:7px 14px;font-size:15px;line-height:1.5;font-weight:570;background:#f2f6ff}
+.choices button:hover,.stage button:hover{background:#e3eeff}
+.choices button[aria-pressed=true]{background:#194ecd;color:white;border-color:#194ecd}
+#feedback:not(:empty){margin-top:12px;padding:12px 15px;white-space:pre-line;border-radius:9px;background:#f0f5fc}
+.stage{border-radius:10px;background:#f5f8fd;gap:16px;padding:10px 18px 10px 10px}
+.stage button#disk{background:#fff;border-color:#d6dfef;width:102px;height:102px;padding:0}
+#disk::before{content:"";width:40px;height:40px;border-radius:50%;background:#194ecd}
+#disk[aria-pressed=true]::before{width:80px;height:80px}
+.stage div{min-width:120px;flex:1}
+.stage canvas{display:block;width:96px;height:96px;image-rendering:pixelated;background:#fff}
+.stage button#resolution{font-size:14px;padding-inline:11px}
+.stage p{font-size:14px;color:var(--sub);margin-block:4px}
+.bottom{display:flex;align-items:start;gap:10px;margin-top:18px;border-top:1px solid var(--rule);padding-top:14px;color:var(--sub);font-size:14px}
+.bottom .icon{margin-top:2px}
+#sources{display:flex;gap:18px;flex-wrap:wrap;margin:18px 0 0}
+.link{display:inline-flex;text-decoration:none;min-height:34px}
+.link:hover{text-decoration:underline}
+.link .icon{height:15px;width:15px}
+.credit{font-size:12px;color:var(--sub);margin:12px 0 0;text-align:right}
+#reader[data-kind=repo] .cover{background:#f0f1fa;display:grid;grid-template-columns:1fr 100px;align-items:center;gap:12px}
+#reader[data-kind=repo] .body{padding-top:12px}
+#repoIntro{margin-top:10px;color:#354765}
+#reader[data-kind=repo] .cover h2 code{color:#34376e}
+#reader[data-kind=repo] #art{display:block;filter:hue-rotate(29deg)}
+dialog{background:white;color:inherit;width:min(520px,92%);border:1px solid var(--rule);padding:25px;border-radius:16px}
+dialog::backdrop{background:rgba(15,28,49,.34)}
+dialog h2{font-size:22px}
+dialog h3{margin:16px 0 4px;font-size:17px}
+dialog details{border-top:1px solid var(--rule);margin-top:18px;padding-top:10px;font-size:14px;color:var(--sub)}
+dialog summary{cursor:pointer;color:var(--ink);font-weight:560;line-height:38px}
+dialog details a{display:inline-block;margin-top:8px}
+dialog .prompt code{font-size:15px;color:var(--blue)}
+dialog .prompt{overflow-wrap:anywhere}
+dialog .hint{line-height:1.6}
+dialog .prompt{padding:12px 14px 4px;margin:12px 0}
+dialog .prompt.trial{padding-bottom:12px}
+dialog .copy{margin-left:auto}
+dialog code{overflow-wrap:anywhere}
+dialog .icon{width:22px;height:22px}
+dialog button{min-width:40px;min-height:40px;display:grid;place-items:center}
+@media(hover:hover){.row:hover:not([aria-pressed=true]){background:#eaf0f7}.copy:hover{color:#113fa9;text-decoration:underline}}
+@media(max-width:1000px){
+ .wrap{padding-inline:22px}main.wrap{grid-template-columns:298px minmax(0,1fr);gap:22px}
+ .row{gap:8px;padding-inline:10px}.body{padding-inline:20px}.cover{padding:20px}.brand span{display:none}
+ .cover h2{font-size:21px}.cover h2 code{font-size:16px}
+ #rules dd{font-size:13px}#rules dt{font-size:15px}
+}
+@media(max-width:790px){
+ header .wrap{display:grid;grid-template-columns:1fr auto;gap:0;padding:10px 16px 0;position:relative}
+ #basics{padding:10px 12px 0;max-width:640px}
+ #basics details{padding:0 14px}
+ #basics summary{display:grid;grid-template-columns:1fr auto;gap:3px 8px;padding:10px 0}
+ #basics summary strong{font-size:16px}
+ #basics summary span{font-size:14px;grid-row:2;grid-column:1/-1}
+ #basics dl{font-size:14px;gap:6px 10px;line-height:1.65}
+ #basics code{font-size:14px}
+ #basics .short{margin-left:5px;gap:6px}
+ #basics .short svg{width:24px}
+ #copy[data-done]{font-size:13px}
+ .brand svg{width:28px;height:28px}.brand{gap:8px}h1{font-size:19px}
+ nav{grid-column:1/-1;gap:24px;height:44px;margin-top:5px;font-size:14px}
+ #how{position:absolute;top:4px;right:14px;border:0;background:none;padding:0 2px;min-height:44px}
+ #how .icon{width:17px}
+ main.wrap{display:block;padding:5px 12px 24px;max-width:640px}
+ #menu{display:flex;width:100%;justify-content:space-between;align-items:center;min-height:46px;font-size:15px;font-weight:570;padding-inline:6px}
+ #menu span:last-child{display:flex;align-items:center;gap:5px;font-size:14px;color:var(--blue)}
+ #menu[aria-expanded=true] .icon{transform:rotate(180deg)}
+ #catalog{padding-block:4px 12px}
+ .row{padding-inline:12px;gap:10px;min-height:48px;font-size:16px}
+ #reader{position:static;border-radius:14px;margin:2px 0 14px}
+ .body{padding:0 16px 16px}
+ .cover{padding:16px}
+ .cover h2{font-size:20px;gap:5px 10px}.cover h2 code{font-size:15px}
+ .credit{text-align:left}
+ #rules{margin:16px -12px 0}
+ #rules dt{font-size:14px}
+ #rules dd{font-size:13px}
+ #rules .icon{width:40px;height:40px;padding:8px;margin-bottom:6px}
+ #rules>div:not(:last-child)::after{top:20px;left:calc(50% + 25px);width:calc(100% - 50px)}
+ #reader[data-kind=repo] .cover{display:block}
+ #reader[data-kind=repo] #art{display:none}
+ .prompt{padding:0 12px 12px}
+ #sample,.after{font-size:16px;line-height:1.65}
+ .copy,.textbtn{min-height:44px}
+ .bottom{margin-top:14px;padding-top:12px}
+ .group+.group{margin-top:14px}
+ .link{min-height:40px}
+ dialog{padding:18px}
+}
+@media(max-width:380px){
+ .row{font-size:14px;gap:7px}.row code{font-size:12px}.body{padding-inline:12px}.cover{padding:14px 12px}.line{gap:7px}
+ #rules{margin-inline:-8px}.cover h2{font-size:19px}.cover h2 code{font-size:14px}
+ #demoNote{display:none}
+ #how{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
 </head>
 <body>
-<p><a id="guide" href="./AI使用手册.html">打开 AI 使用手册</a></p>
+<header>
+ <div class="wrap">
+  <div class="brand">
+   <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#194ecd"/><path d="M8 9l8 3v16l-8-3zM28 9l-8 3v16l8-3z" fill="white"/><path d="M12 6l6 2 6-2" stroke="#a4c5ff" stroke-width="2" fill="none"/></svg>
+   <h1>AI 使用手册</h1><span>AI Starter Kit</span>
+  </div>
+  <nav aria-label="内容">
+   <button id="showSkills" aria-pressed="true">技能 <small id="skillCount"></small></button>
+   <button id="showRepos" aria-pressed="false">GitHub 收藏 <small id="repoCount"></small></button>
+   <button id="how" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>安装与使用</button>
+  </nav>
+ </div>
+</header>
+<div id="basics" class="wrap">
+ <details open>
+  <summary><strong>什么是技能（Skills）？</strong><span>把常对 AI 说的要求和步骤存起来，下次用一个词就能让它照着做。</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+  <img id="shortcut" width="1672" height="941" src="./assets/skills-illustrations/01-skills.png" alt="小黑把一长串常用要求折进一个 /eli5 键。输入这个词，就能用这套要求。" hidden>
+  <dl>
+   <dt>省下的话</dt>
+   <dd><span id="longForm"></span><span class="short"><svg viewBox="0 0 34 14" aria-hidden="true"><path d="M1 7h31m-6-6 6 6-6 6"/></svg><code id="shortForm"></code></span></dd>
+   <dt>手动使用</dt><dd id="manualExample"></dd>
+   <dt id="autoTitle">自动触发</dt><dd id="autoExample"></dd>
+  </dl>
+ </details>
+</div>
+<main class="wrap" id="main">
+ <button id="menu" aria-controls="catalog" aria-expanded="false"><span id="situation"></span><span id="switchLabel">换个技能<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
+ <aside id="catalog" aria-label="选择你想做的事"></aside>
+ <article id="reader" aria-labelledby="title">
+  <div class="cover">
+   <div>
+    <h2 id="title"><span id="intro"></span><code id="name"></code></h2>
+    <section id="meaning" aria-labelledby="rulesTitle">
+     <h3 id="rulesTitle">技能摘要</h3>
+     <dl id="rules"></dl>
+    </section>
+    <p id="repoIntro" hidden></p>
+    <p id="repoHint" class="hint" hidden>GitHub 是大家分享项目的网站。这里存的是链接，安装技能时不会一起装。</p>
+    <div id="sources" hidden></div>
+   </div>
+   <svg id="art" aria-hidden="true" viewBox="0 0 140 136">
+    <g transform="translate(70 67)" stroke-linejoin="round">
+     <g transform="rotate(18)"><rect x="-41" y="-52" width="82" height="104" rx="7" fill="#2049ad"/><path d="M43-18h3v24h-3" fill="#2049ad"/></g>
+     <g transform="rotate(5)"><rect x="-41" y="-52" width="82" height="104" rx="7" fill="#9cbcff" stroke="#527de5" stroke-width="1.5"/></g>
+     <g transform="rotate(-10)">
+      <path d="M-41-46q0-6 6-6h57l19 19v79q0 6-6 6h-70q-6 0-6-6z" fill="white" stroke="#194ecd" stroke-width="2"/>
+      <path d="M22-52v19h19" stroke="#194ecd" stroke-width="2" fill="#d9e7ff"/>
+      <path d="M-25 29h49M-25 37h27" fill="none" stroke="#98b8fa" stroke-linecap="round" stroke-width="3"/>
+      <g id="symbol" transform="translate(-22 -26) scale(1.85)" stroke-width="1.6" stroke="#194ecd" stroke-linecap="round" fill="none"></g>
+     </g>
+    </g>
+   </svg>
+  </div>
+  <div class="body">
+   <div id="full">
+    <a id="readFile" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8zm0 0v5h5M9 12h6m-6 4h4"/></svg>查看技能全文</a>
+    <a id="readFolder" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h7l2 3h9v12H3zM3 11h18"/></svg>打开技能文件夹</a>
+    <code id="sourceName" class="filename"></code>
+   </div>
+   <div class="line">
+    <h3><span id="tryTitle">功能演示</span><span id="demoNote">离线示例，不会发消息</span></h3>
+    <button class="textbtn" id="swap"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10a8 8 0 0 0-14-4L3 9m0-6v6h6m-5 5a8 8 0 0 0 14 4l3-3m0 6v-6h-6"/></svg>换个例子</button>
+   </div>
+   <div class="example">
+   <div>
+   <div id="context" hidden><h4 class="speaker" id="contextTitle">AI 上一条回复</h4><p id="previous"></p></div>
+   <div class="prompt">
+    <div class="line">
+     <h4 class="speaker" id="inputTitle">你只需输入</h4>
+     <button class="copy" id="copy"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg><span id="copyLabel" role="status">复制这句</span></button>
+    </div>
+    <p id="sample" tabindex="0"></p>
+    <p class="hint" id="manual" hidden>已选中文字，请长按复制，或按 Ctrl / Command + C。</p>
+   </div>
+   <h4 id="nextTitle">AI 回复示例</h4>
+   <p class="after" id="next"></p>
+   </div>
+   <div id="scene" hidden></div>
+   </div>
+   <div id="demo"></div>
+   <div id="feedback" role="status"></div>
+   <div class="bottom"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><p id="tip"></p></div>
+  </div>
+ </article>
+</main>
+<dialog id="help" aria-labelledby="helpTitle">
+ <div class="line"><h2 id="helpTitle">安装和更新技能</h2><form method="dialog"><button aria-label="关闭"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form></div>
+ <p class="hint">用一个支持技能、能联网、能读写本地文件的 AI 助手，比如 Factory Droid。</p>
+ <h3>1. 把这句话发给 AI</h3>
+ <div class="prompt">
+  <p id="installRequest">帮我安装 https://github.com/hongweiok2021-ai/ai-starter-kit 里的技能。</p>
+  <button id="copyInstall" class="copy"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg><span id="installLabel" role="status">复制安装请求</span></button>
+  <p id="installManual" class="hint" hidden>已选中请求，请长按复制，或按 Ctrl / Command + C。</p>
+ </div>
+ <p>如果已经用 AI 助手打开了整个 <code>ai-starter-kit</code> 文件夹，直接说「帮我安装这套技能」就行。</p>
+ <h3>2. 试试第 1 个技能</h3>
+ <p>装好后，换个文件夹开新对话，发这句。</p>
+ <div class="prompt trial"><code>/eli5</code> 渲染和交互有什么区别？用能点的圆举例。</div>
+ <p>打开生成的网页，试试点圆。以后想拿新版，就把仓库地址和「更新这套技能」发给 AI。</p>
+ <details><summary>斜杠和后面的话怎么写？</summary>
+  <p>AI 已经知道你在做什么，就可以只发技能名。新话题再补上内容，例如 <code>/eli5 像素是什么？</code>。</p>
+  <p class="hint">有些技能能自动触发。手册用斜杠举例，实际入口取决于你用的助手。</p>
+ </details>
+ <details><summary>没有看到技能？</summary>
+  <p>在 Droid 命令行输入 <code>/skills</code>。点 User 查看个人技能，在 Effective 里看它是否已启用（Enabled）。</p>
+  <a href="https://docs.factory.com/harness/skills" rel="noopener noreferrer" target="_blank">Factory 官方说明</a>
+ </details>
+ <details><summary>查资料和做立体图需要什么？</summary>
+  <p><code>/deep-research</code> 查网上的资料需要联网和搜索工具。没有这些工具时，可以把资料交给它对照。</p>
+  <p><code>/anatomy</code> 做立体图需要 Node.js 20.10 或更高版本，检查效果用 Chrome 或 Chromium。安装技能时不会安装这些软件。</p>
+ </details>
+ <p class="hint">示例可以离线看。点资料链接才会打开外部网页。把示例粘贴到 AI 助手并发送，AI 才会收到。</p>
+ <p class="credit">小黑插图 · Ian Xiaohei Illustrations</p>
+</dialog>
 <script>
-const link=document.getElementById('guide');
-link.hash=location.hash;
-location.replace(link.href);
+const icons={
+ chat:'M20 4H4q-2 0-2 2v10q0 2 2 2h3v4l5-4h8q2 0 2-2V6q0-2-2-2ZM7 9h10M7 13h6',
+ light:'M8 17c0-4-3-4-3-8a7 7 0 1 1 14 0c0 4-3 4-3 8ZM9 21h6M12 17v-6m-2-2 2 2 2-2',
+ result:'M3 5h10M3 10h7M3 15h5m3 1 3 3 7-8',
+ target:'M21 12a9 9 0 1 1-9-9m5 9a5 5 0 1 1-5-5m0 5 8-8m-3-1v4h4',
+ screen:'M4 4h16q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V6q0-2 2-2M12 17v4M7 21h10M7 11l3 3 6-6',
+ pen:'M14 5l5 5M3 21l1-5L17 3a2 2 0 0 1 3 0l1 1a2 2 0 0 1 0 3L8 20ZM13 21h8',
+ cut:'M9 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM9 17a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM8 9l13 10M8 15 21 5',
+ bro:'M7 18 3 21V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3ZM7 9h10M7 13h6',
+ eli5:'M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2ZM3 17l5-5 4 4 4-5 5 5M10 8a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z',
+ 'grill-me':'M9 16V3M9 21v-1M4.5 6H9M4.5 6a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM9 15c6 0 9-2 9-7M21 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',
+ question:'M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM9 9a3 3 0 1 1 4.5 2.6c-1 .5-1.5 1-1.5 2M12 17h.01',
+ 'clean-intent':'M14 5l5 5M3 21l1-5L17 3a2 2 0 0 1 3 0l1 1a2 2 0 0 1 0 3L8 20ZM13 21h8',
+ sharpen:'M4 6h6m4 0h6M4 12h11m4 0h1M4 18h2m4 0h10M14 6a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm5 6a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm-9 6a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z',
+ bookmark:'M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1Z'
+};
+const groups=['先试这 2 个','想法和表达','查资料，学原理','做作品，写文章','GitHub 收藏'];
+// 手册只保留摘要和离线演示。原文与配套文件统一放在旁边的 skills 目录。
+const entries=[
+ {id:'eli5',group:0,label:"想看图学明白",intro:"把难懂的事画成网页",
+  request:"先说结论，再画图举例，做成能离线打开的网页。",trigger:"能把像素是什么画成一个我能打开的网页吗？",
+  rules:[["chat", "说个难题", "先听一句结论"], ["eli5", "看图解", "用例子讲清楚"], ["screen", "自己验证", "网页能离线看"]],result:"图解网页长这样",samples:[
+  {scene:'02-eli5',alt:'小黑用鼠标点一下小蓝圆，网页把它变成大蓝圆。',highlights:['画出来','按你的操作改变'],task:'渲染和交互有什么区别？用能点的圆举例。',answer:'浏览器把圆画出来，叫渲染。你点圆，程序按你的操作改变它的大小，这就是交互。',demo:'circle',tip:'网页里的圆是这个例子的演示。生成的图解会随问题变化。'},
+  {highlights:['格子越小'],task:'为什么像素越多，圆边看着越平滑？',answer:'把画面分成小格，每格只能填一种颜色。格子越小，就越能贴近弯曲的圆边。',demo:'pixel',tip:'两幅图占的地方一样大。切换后，留意圆边上一级一级的台阶。'}
+ ]},
+ {id:'bro',group:0,label:"没听懂 AI 的回答",intro:"把刚才的回答换成大白话",
+  request:"重讲上一条，用短句，保留关键数字、条件和不确定的地方。",trigger:null,
+  rules:[["chat", "刚才没听懂", "也能指定一句"], ["bro", "换成大白话", "尽量 3 句讲完"], ["result", "保留条件", "有错直接改"]],result:"AI 换个说法",samples:[
+  {scene:'03-bro',alt:'小黑把「尚未同步」翻成「别的设备还看不到」。',previous:'本地修改尚未同步至云端，其他设备暂时无法获取最新版本。',task:'',answer:'你刚改的内容还只在这台设备上。换台设备，暂时看不到新版。',tip:'在原来的对话里发 /bro 就行，不用重贴上一条。'},
+  {highlights:['可能存好了，也可能没存上'],previous:"保存请求已超时，无法确认数据是否写入成功。",task:"",answer:'等了太久，没收到回信。东西可能存好了，也可能没存上。',tip:'没收到回信，不能断定保存失败。'}
+ ]},
+ {id:'grill-me',group:1,label:"想把方案问透",intro:"AI 一轮轮追问，直到你确认方案",
+  request:"把我的想法问透。这轮能一起定的都问出来，每题给个建议。听完我的回答再往下问，最后让我确认方案。",trigger:"做之前，先分几轮追问我，把这个方案里没想清楚的地方找出来。",
+  rules:[["question","分轮提问","每题给建议"],["chat","按回答追问","选项随你变"],["result","核对方案","等你确认再做"]],result:"多轮对话演示",samples:[
+  {scene:"04-grill-me",alt:"小黑手举两张词卡，问你想先练认词还是先练拼写。",task:"我想做一个背日语单词的小网页。",answer:"先选练习内容和词库。试着改掉一个答案，看下一轮怎么变。",interview:"words",tip:"这里模拟几轮对话。实际用时可以自由回答，问题和轮数都跟着你的选择变。"},
+  {task:"我想测测视频里那个「一句话做网页」的 AI 到底好不好用。",answer:"「好用」有几种意思。先确定你想验证哪一种。",interview:"test",tip:"换个答案再走一遍。你想验证的事变了，AI 追问的细节和最后的判断标准也会变。"}
+ ]},
+ {id:'clean-intent',group:1,label:"想把话说清楚",intro:"把零散的话整理成消息",
+  request:"把重点放前面，删掉口头停顿和重复，别改我的意思。",trigger:"我这段语音说得有点乱，帮我整理成能发给同学的消息。",
+  rules:[["chat", "贴上原话", "先找出重点"], ["cut", "删掉重复", "保留原意"], ["result", "得到消息", "由你决定发不发"]],result:"AI 整理好的消息",samples:[
+  {scene:'05-clean-intent',alt:'小黑剪掉「嗯」「就是」，保留「可能会晚到」里的「可能」。',task:'明天我去啊，就是我可能晚到 10 分钟，嗯，你们先别等我，我肯定去。',answer:'我明天肯定去，可能会晚到 10 分钟，你们先别等我。',highlights:['肯定去','可能会晚到 10 分钟'],tip:'「肯定去」和「可能晚到」都保留了。'},
+  {task:'我觉得他胆小，刚开始是这么想的。后来吧，也许他是想保护别人，我也没想清楚。',answer:'我起初觉得他胆小。后来又想，也许他想保护别人。我还没想清楚。',highlights:['也许','还没想清楚'],tip:'「也许」留下了你还拿不准的意思。'}
+ ]},
+ {id:'sharpen',group:1,label:"想把问题问得更深",intro:"把想做的事问深，连怎么验证也说清",
+  request:"像行家一样，指出我漏了什么、该看哪些原始材料、用什么办法验证，再帮我重写提问。先别替我做。",trigger:null,
+  rules:[["target","找出缺口","行家会看什么"],["question","选验证方法","凭什么判断"],["pen","重写提问","只把原问题问深"]],result:"改写示例",samples:[
+  {scene:"06-sharpen",alt:"小黑用放大镜看「好卡啊」，把问题改成「画面卡还是网慢？」",task:"玩游戏很卡，怎么办？",answer:"行家会先区分画面卡还是网络慢。用游戏里的性能显示录下同一局，对比流畅和卡顿时的帧率、网络延迟。\n\n改成这样问\n「教我打开游戏里的帧率和网络延迟显示。我会录下同一局里流畅和卡顿的片段。请对比两段的读数，告诉我更像哪种问题、还要怎么试才能确认。」",highlights:["画面卡还是网络慢","对比两段的读数"],tip:"它先帮你想清楚要拿什么证据，再改写问题。没有实测数据，就先别断定是电脑还是网络的问题。"},
+  {task:"我的网页有点乱，大家总找不到「开始练习」。怎么改？",answer:"行家会让新同学试用原网页和改版，比较用时和误点次数。截图看不出实际操作有多快。\n\n改成这样问\n「先看我的网页，做一个只改按钮位置的版本。我找两组新同学各试一版，记录找到按钮花的时间和点错的次数。等我把记录给你，再建议用哪版，配色留给我选。」",highlights:["只改按钮位置","找到按钮花的时间和点错的次数"],tip:"能试出来的，用结果判断。喜欢哪种风格，留给你选。"}
+ ]},
+ {id:'deep-research',group:2,icon:'target',label:"想查个究竟",intro:"查原文，看看证据支持哪种说法",
+  request:"把问题拆开，分头查原始资料，交叉核对。给出结论和出处，告诉我还有什么不能确定。",trigger:"帮我查几份资料，对比不同说法，给我原文链接。",
+  rules:[["question","拆开问题","分头查线索"],["target","核对原文","看依据在哪"],["result","给出结论","标明疑点"]],result:"调查结果节选",samples:[
+  {scene:"07-deep-research",alt:"小黑对照《明史》两处记载，给「漏读关键句」画上红线。",task:"杨涟弹劾魏忠贤时，天启皇帝听全了那二十四条罪吗？",answer:"奏疏递上去了，皇帝当时听到的却不完整。\n\n《杨涟传》记载，杨涟本想当面奏报，碰上免朝，只好先递奏疏。《明史》卷 305 又记载，皇帝让王体乾念奏疏，他跳过了关键的话。\n\n这能解释弹劾受阻的一个原因。皇帝后来有没有读过全文，这两处没说。",highlights:["当时听到的却不完整","跳过了关键的话"],refs:[["《明史》卷 244 · 搜「免朝」","https://zh.wikisource.org/zh-hans/明史/卷244"],["《明史》卷 305 · 搜「切要语不读」","https://zh.wikisource.org/zh-hans/明史/卷305"]],tip:"两段记载出自同一本书。要继续追查，可以再找当时的奏疏和其他记录。"},
+  {task:"背日语单词，多看几遍和遮住答案回想，哪种记得更久？",answer:"先遮住答案，试着想出来，再翻面核对。\n\n2008 年的外语词汇实验中，答对后继续练习回忆，隔一段时间再测，记得更牢。\n\n2006 年的短文实验还发现，5 分钟后测，重读更有利。隔 2 天或 1 周再测，练过回忆的人表现更好。",highlights:["遮住答案","隔 2 天或 1 周再测"],refs:[["2008 · 外语单词实验","https://pubmed.ncbi.nlm.nih.gov/18276894/"],["2006 · 短文实验","https://pubmed.ncbi.nlm.nih.gov/16507066/"]],tip:"短文和日语词卡是两种材料。可以各挑 10 个难度接近的词，分两种方法练，过几天自己比。"}
+ ]},
+ {id:'teach',group:2,icon:'light',label:"想弄懂一个功能",intro:"让 AI 看着你的作品讲原理",
+  request:"看看我的作品。用大白话讲清楚，我点了一下，里面发生了什么。告诉我怎么亲手试，先别改文件。",trigger:null,
+  rules:[["chat","指给 AI 看","哪里没看懂"],["light","听它讲原理","里面发生了什么"],["result","动手试试","看结果对不对"]],result:"AI 这样讲",samples:[
+  {scene:"08-teach",alt:"小黑从第 3 张词卡拉出一条箭头，指回第 1 张。",task:"手册里只有 3 张词卡，为什么翻不完？",answer:"翻到最后一张，再点一下，网页就把你带回第 1 张。就像把 3 首歌放在一起循环播放。",highlights:["带回第 1 张"],demo:"cardLoop",tip:"看到「鸟」时，点「下一张」，看看会不会回到「猫」。"},
+  {task:"手册里的日语小测，为什么连点正确答案只加 1 分？",answer:"每道题都有个「加过分」的记号。第一次答对，网页加 1 分，顺手做个记号。再点时，它看到记号就不会重复加分。",highlights:["「加过分」的记号"],demo:"scoreOnce",tip:"先连点几次「猫」，再换到下一题选「狗」。看看第 2 分什么时候才会加上。"}
+ ]},
+ {id:'anatomy',group:2,icon:'screen',label:"做立体讲解图",intro:"做一个能动手试的立体模型",
+  request:"把工作原理做成能操作的立体网页。让我动一个部件，看其他部件和读数怎样跟着变。",trigger:"把机械键盘的按键做成可以按下、松开的立体讲解网页。",
+  rules:[["question","选个原理","想看哪里动"],["screen","操作零件","转动或按下"],["result","观察结果","动作对上读数"]],result:"齿轮转数预演",samples:[
+  {scene:"09-anatomy",alt:"小黑转动摇柄，大轮转 1 圈，小轮就转 2 圈。",task:"24 齿和 12 齿的齿轮咬在一起，大轮转 1 圈，小轮怎么转？",answer:"大齿轮每带过 12 个齿，小齿轮就转满一圈。两个轮子转向相反。选一个动作，看看从起点转到哪里。",highlights:["小齿轮就转满一圈"],choices:[["大轮顺时针转半圈","大轮走过 12 齿，小轮逆时针转了 1 圈。"],["大轮顺时针转 1 圈","大轮走过 24 齿，小轮逆时针转了 2 圈。"]],tip:"这里只预演齿轮转数。点「换个例子」，可以亲手按开关、点亮灯泡。"},
+  {task:"按下开关，灯泡为什么会亮？",result:"成品演示 · 按住下方的图",answer:"按住，铜片搭上两根接线柱，灯亮。松手，弹簧把铜片顶回去，灯灭。",demo:"switch",tip:"这是 Anatomy 自带的按钮示例，已换成中文。也可以用 Tab 选中图，再按住空格键。看这个例子不用装软件。"}
+ ]},
+ {id:'reframe',group:3,icon:'question',label:"想改却说不准",intro:"把「哪里不对劲」说成能动手改的要求",
+  request:"听我描述现象，分清可能的原因。找出行家怎么说、别的行业怎么做，提醒我漏了什么，再帮我重写要求。",trigger:null,
+  rules:[["question","分清问题","看哪些线索"],["light","借鉴行家","别的行业怎么做"],["pen","重写需求","告诉 AI 怎么改"]],result:"先看同学卡在哪一步",samples:[
+  {scene:"10-reframe",alt:"小黑用聚光灯把视线引向「开始练习」，示意怎么安排视觉层级。",task:"同学先看到头像和打卡天数，找了半天才看到「开始练习」，一找到就点了。",answer:"他找到就会点，先查视觉层级，也就是先看到什么、后看到什么。\n\n如果早就看见了，却以为这行字不能点，就要查意符，也就是哪里看起来能点。",highlights:["视觉层级","意符"],
+   rewrite:"请调整首页的视觉层级。「开始练习」做成唯一的主按钮，头像和打卡天数放在一起，缩小但保持清晰。请没用过这页的同学试一次，看他能不能直接开始练习。",
+   borrow:[["版面设计 · 字号","头条先抓住视线。借它的大小对比，但网页还要让人看得出哪里能点。","https://www.nngroup.com/articles/principles-visual-design/"],["车站导向 · 路标","在乘客要选方向时给出清楚的指引。把入口放在做决定的地方，网页能直接操作，不必再画一支指路箭头。","https://content.tfl.gov.uk/tfl-interchange-signs-standard.pdf#page=4"]],
+   terms:[["视觉层级","Visual Hierarchy","先看到谁。让「开始练习」比打卡天数更醒目。","https://www.nngroup.com/articles/visual-hierarchy-ux-definition/"],["意符","Signifier","什么线索让人知道能点。给入口清楚的按钮外形。","https://jnd.org/signifiers-not-affordances/"],["主操作","Main Call to Action","这一屏最想让人做什么。只把「开始练习」做成主按钮。","https://design-system.service.gov.uk/components/button/"],["相对大小","Scale","大小暗示主次。缩小头像，给按钮多留空间。","https://www.nngroup.com/articles/principles-visual-design/"],["接近原则","Proximity","靠近的内容容易被看成一组。把头像和打卡放一起，与练习区隔开。","https://www.nngroup.com/articles/gestalt-proximity/"],["标签","Label","从文字能猜到点了会发生什么。用「开始练习」，比「进入」清楚。","https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html"],["颜色的使用","Use of Color","别只靠颜色传递信息。换成灰度看，按钮外形也要认得出。","https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"],["对比度","Contrast Ratio","文字和底色要容易分辨。弱化打卡数字时，也要能看清。","https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"]],tip:"同学看见按钮，不代表他知道能点。让他实际开始一轮，看看第一下点在哪里。"},
+  {task:"封面图一出来，「开始」就往下跑，我差点点错。",result:"先分清「等得久」和「位置跳了」",answer:"图来得慢，按钮一直没动，先查加载速度。\n\n你说的是图一出来，按钮就往下跑。这是布局偏移。先查网页有没有提前给图留位置。",highlights:["按钮就往下跑","布局偏移"],
+   rewrite:"请修复封面加载时的布局偏移。按封面的宽高比预留位置。用慢网试一次，即使图片没加载成功，「开始」也要留在原地。",
+   borrow:[["杂志排版 · 占位框","先画图框，等照片送来再放进去，正文就不用挪。手机屏幕宽窄不同，框高要跟着宽度算。","https://helpx.adobe.com/ca/indesign/desktop/create-lines-and-shapes/draw-lines-and-shapes/draw-placeholder-shapes.html"],["视频剪辑 · 代理素材","剪辑时可先用低清副本。网页也可以先显示小图，但换成高清图时要保持同样的占位，单靠小图解决不了跳动。","https://helpx.adobe.com/premiere/desktop/organize-media/ingest-proxy-workflow/create-proxies.html"]],
+   terms:[["布局偏移","Layout Shift","内容挤动了原有元素。先确认封面出现时按钮的位置是否变了。","https://web.dev/articles/cls"],["宽高比","Aspect Ratio","知道图片宽和高的比例，网页就能先算出要留多高。请保留原图比例。","https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/aspect-ratio"],["图片尺寸属性","width / height","把封面的实际宽高告诉浏览器，让它能在图片到达前就排好位置。","https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img"],["占位元素","Placeholder","图片没到时，先留出同样大的位置。加载失败也别让按钮忽然上移。","https://web.dev/articles/optimize-cls"],["网络限速","Network Throttling","模拟网慢的环境，重现图片迟到的那一刻。","https://developer.chrome.com/docs/devtools/network/reference"],["布局偏移轨道","Layout Shifts Track","在浏览器的性能记录里找发生跳动的时刻，检查究竟是哪块内容挤了按钮。","https://developer.chrome.com/docs/devtools/performance/reference"],["图片适配","object-fit","图片和框比例不同时，决定留白还是裁切。先留好框，再选显示方式。","https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit"],["累积布局偏移","Cumulative Layout Shift","衡量一段时间内意外跳动的程度。可以对比改前和改后，还要单独看按钮是否移位。","https://web.dev/articles/cls"]],tip:"图片加载失败也会影响布局。断开网络再试一次，看看按钮会不会跳。"}
+ ]},
+ {id:'ui-master',group:3,icon:'screen',label:"想把网页做漂亮",intro:"把粗糙的网页打磨得好看、好用",
+  request:"看看我的页面，调整布局、字体、间距和配色，保留原有功能。做出能操作的版本，让我对比改前和改后。",trigger:"我的词卡网页能用，但看着像个草稿。帮我重新设计一下。",
+  rules:[["target","看原稿","哪儿最抢眼"],["screen","打磨界面","排版、留白、配色"],["result","对比试用","好看也要好用"]],result:"改前和改后",samples:[
+  {scene:"11-ui-master",alt:"小黑翻开词卡。两版都先看答案，再选「记住了」。",task:"把这张日语词卡做精致些，功能不变。",answer:"把单词放大居中，进度放在角落。留出空白，用蓝色标出下一步能点哪里。",highlights:["单词放大居中"],demo:"wordcard",tip:"点任意一版的「看答案」，两版一起翻面。观察同样的内容，哪一版更容易先看到单词、再找到按钮？"},
+  {task:"笔记没搜到就白屏，看着像全丢了。",answer:"把搜索框、结果数量和笔记标题排成一列。没搜到时保留搜索词，告诉你笔记还在，给你一个「显示全部」按钮。",demo:"notes",tip:"试试搜「魏忠贤」和「火星」，再点「显示全部」。这里用的是 3 条示例笔记。"}
+ ]},
+ {id:'stop-slop',group:3,icon:'cut',label:"文章有股 AI 味",intro:"去掉 AI 腔，留下你的判断和口气",
+  request:"把写好的文章改得像我自己说的话。删套话，把绕口的句子写直。事实、态度和没把握的地方都要留住。只给成稿。",trigger:"帮我把这段文章的 AI 味去掉，保留我的语气和观点。",
+  rules:[["chat","读原稿","你到底想说什么"],["cut","去掉 AI 腔","把绕口的话写直"],["pen","读成稿","还是你的意思"]],result:"改完的正文",samples:[
+  {scene:"12-stop-slop",alt:"小黑擦掉「受益匪浅」，留下「同桌点了三次标题」。",task:"为了提升标题的醒目程度，我将其设置为蓝色。同桌误以为该标题是按钮，对其连续进行了三次点击。此次实训让我受益匪浅。今后我打算仅对可点击的文字使用蓝色。",answer:"我把标题改成蓝色，只想让它显眼点。同桌以为那是个按钮，连点了三次。\n\n下次，我打算把蓝色留给能点的文字。",highlights:["连点了三次","我打算把蓝色留给能点的文字"],choices:[["看看改了哪儿","「对其连续进行了三次点击」改成「连点了三次」。「受益匪浅」删了。最后一句留下来，因为它说清了你下次会怎么做。"]],tip:"去掉 AI 味也要保留原意。「我打算」是你的选择，不能改成别人都得遵守的设计规则。"},
+  {task:"读到杨涟列举魏忠贤二十四条罪状时，我心想，这回总成了吧？然而，事情的发展却出乎我的意料。看到魏忠贤依然没有倒台，我又翻回上一页看了一遍，怀疑自己可能遗漏了什么。历史的复杂性值得我们深思。",answer:"读到杨涟列了魏忠贤二十四条罪，我心想，这回总成了吧？\n\n翻过一页，魏忠贤还没倒。我又翻回去看了一遍。是不是漏看了什么？",highlights:["这回总成了吧？","是不是漏看了什么？"],choices:[["为什么留这两句？","前一句是你读到这里时的期待，后一句是你翻回去的原因。换成「历史值得深思」，就听不出你当时在想什么了。"]],tip:"成稿保留了你的疑问。你只是怀疑漏看了，不能写成「果然漏看了一段」。"}
+ ]},
+ {id:'readme-master',group:3,icon:'pen',label:"给项目存个档",intro:"README 是项目的存档，换个 AI 也能继续",
+  request:"核对原件，把目标、约定、文件位置、做法和进度记进 README.md。检查没有旧聊天时，另一个 AI 能否接上。",trigger:"更新项目的 README。",
+  rules:[["target","核对原件","目标和约定"],["pen","存档","文件、做法、进度"],["result","读档","接着上次做"]],result:"示例项目 · README.md 节选",samples:[
+  {scene:"13-readme-master",alt:"小黑插入写着「README 项目存档 100%」的存档卡，屏幕亮起「继续项目」。",situation:"你和 AI 刚做完日语词卡的第 1 版。项目文件夹还开着，前面的讨论也都在。",task:"",answer:"目标　坐地铁没网时也能背单词。\n已定　不用登录，词库留在本机。\n文件　index.html 打开练习页，cards.js 管出词顺序。\n已测　能翻卡，但点「再练一次」后，这个词没再出现。\n下一步　修好「再练一次」，让这个词回到队尾。",highlights:["没网时也能背单词","不用登录","回到队尾"],choices:[["旧聊天没了，新 AI 怎么接？","你只说「先读 README.md，再接着做」。\n\n新 AI 读完后说「我先看 cards.js，用猫、狗、鸟这 3 张卡重现问题。给猫选『再练一次』，接下来应该依次看到狗、鸟、猫。我会断网再试一遍，保留免登录的做法。」"]],tip:"100% 指接手需要的信息要记全。读档时，新 AI 要能读到 README 和项目原件。"},
+  {situation:"第 2 天，AI 修好了「再练一次」。你自己做了断网测试。",task:"断网试过了，「再练一次」能把猫排到狗和鸟后面。关掉再开还没试。",answer:"已定　离线使用，免登录。\n已通过　按你的实测，给猫选「再练一次」，断网也能依次看到狗、鸟、猫。\n待验证　关掉再打开，还能接着练吗？\n下一步　重新打开网页，检查练习顺序。",highlights:["按你的实测","关掉再打开"],choices:[["再换一个 AI，它先做什么？","新 AI 读完后说「排到队尾已经测过了。我先给猫选『再练一次』，看到狗时关闭网页，再打开看显示哪张卡。结果出来前，先把这项留在待验证里。」"]],tip:"这次只补充 AI 看不到的实测结果。原来定好的离线要求继续保留。"}
+ ]},
+ {id:'oil-write',group:4,label:'采访式写作',url:'https://github.com/oil-oil/oil-write',source:'/blob/main/skills/oil-write/SKILL.md',intro:'你讲自己的经历，AI 顺着细节采访你。谈清楚后，再用你的原话整理提纲和文章。',result:'AI 采访你',samples:[
+  {task:'我想写一篇明史读后感。有个人我起初很佩服，后来却很失望。',answer:'你读到哪件事，开始对他失望了？',choices:[['我说“他没替朋友说话”','书里哪件事让你觉得他会替朋友说话？']],tip:'这是采访方式的示例。项目仅收藏，未安装。使用原技能时，它会把回答记进本地底稿。'},
+  {task:'想写一段实训复盘。我做的网页自己用着挺顺，同学一上手就卡住了。',answer:'你同学第一次停下来时，屏幕上有什么？',choices:[['我说“他把标题当按钮点了”','那个标题长什么样，让他以为能点？']],tip:'这里演示它如何追问细节。原技能还会请你确认文章重点和提纲。'}
+ ]}
+];
+const byId=id=>document.getElementById(id);
+const small=matchMedia('(max-width:790px)');
+let current=entries[0], lastSkill=current, example=0, timeout, version=0;
+const reader=byId('reader'), buttons=new Map();
+const repo=e=>Boolean(e.url);
+byId('skillCount').textContent=entries.filter(e=>!repo(e)).length;
+byId('repoCount').textContent=entries.filter(repo).length;
+groups.forEach((name,index)=>{
+  const group=document.createElement('section');
+  group.className='group';
+  group.innerHTML='<div class="heading"><h2>'+name+'</h2></div>';
+  byId('catalog').append(group);
+  entries.filter(e=>e.group===index).forEach(e=>{
+    const button=document.createElement('button');
+    button.className='row';
+    button.id='pick-'+e.id;
+    button.setAttribute('aria-controls','reader');
+    button.title=e.intro;
+    button.innerHTML='<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[repo(e)?'bookmark':(e.icon||e.id)]+'"/></svg><span>'+e.label+'</span><code>'+(repo(e)?'':'/')+e.id+'</code>';
+    button.onclick=()=>choose(e,true);
+    group.append(button);
+    buttons.set(e.id,button);
+  });
+});
+function place(expanded=false){
+  const open=small.matches&&expanded===true;
+  byId('catalog').hidden=small.matches&&!open;
+  byId('menu').setAttribute('aria-expanded',String(open));
+  byId('switchLabel').firstChild.textContent=open?'收起目录':'换个技能';
+}
+function toggleMenu(){
+  const open=byId('catalog').hidden;
+  place(open);
+  if(open)byId('menu').scrollIntoView({block:'start'});
+  else byId('menu').scrollIntoView({block:'nearest'});
+}
+byId('menu').onclick=toggleMenu;
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&small.matches&&!byId('help').open&&!byId('catalog').hidden){
+    place();
+    byId('menu').focus();
+  }
+});
+function pressed(button,on){button.setAttribute('aria-pressed',String(on))}
+function resetCopy(){
+  clearTimeout(timeout);
+  for(const [button,label,manual,title] of copyTargets){
+    byId(manual).hidden=true;
+    byId(label).textContent=title;
+    delete byId(button).dataset.done;
+  }
+}
+function showSkill(item){
+  byId('shortcut').hidden=item.id!=='eli5';
+  byId('meaning').hidden=byId('full').hidden=repo(item);
+  const rules=byId('rules');
+  rules.replaceChildren();
+  if(repo(item))return;
+  byId('longForm').textContent='「'+item.request+'」';
+  byId('shortForm').textContent='/'+item.id;
+  const usage=byId('manualExample');
+  const trigger=byId('autoExample');
+  const manual=item.trigger===null;
+  byId('autoTitle').textContent=manual?'仅限手动':'自动触发';
+  trigger.replaceChildren();
+  const name=document.createElement('code');
+  name.textContent='/'+item.id;
+  usage.replaceChildren(item.id==='readme-master'?'在当前项目里发 ':item.id==='bro'?'在原对话里发 ':'输入 ',name.cloneNode(true),['bro','readme-master'].includes(item.id)?' 就行。':'，只补充这次要处理的内容。');
+  if(manual)trigger.append('这个技能不会自动触发，想用时要自己输入 ',name,'。');
+  else trigger.append('你说「'+item.trigger.replace(/[。]$/,'')+'」时，AI 也可能自动选用 ',name,'。');
+  for(const [icon,term,explanation] of item.rules){
+    const row=document.createElement('div');
+    const dt=document.createElement('dt'), dd=document.createElement('dd');
+    dt.innerHTML='<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[icon]+'"/></svg>';
+    dt.append(term);
+    dd.textContent=explanation;
+    row.append(dt,dd);
+    rules.append(row);
+  }
+  const folder='./skills/'+encodeURIComponent(item.id)+'/';
+  byId('sourceName').textContent=item.id+'/SKILL.md';
+  const online=location.hostname==='hongweiok2021-ai.github.io';
+  const github='https://github.com/hongweiok2021-ai/ai-starter-kit/';
+  byId('readFile').href=(online?github+'blob/main/'+folder.slice(2):folder)+'SKILL.md';
+  byId('readFolder').href=online?github+'tree/main/'+folder.slice(2):folder;
+}
+function showInterview(host,topic){
+  const words=topic==='words';
+  const rounds=words ? [
+    () => [
+      ['想练什么？','建议先认词，能直接用上课本里的词。','看日语认中文','看中文写日语'],
+      ['先用哪批词？','建议用今天学的 10 个，马上就能试。','今天的 10 个词','整本书的词']
+    ],
+    ([mode]) => mode==='看日语认中文' ?
+      [['看到「ねこ」怎么答？','建议先自己想，免得靠排除法猜对。','先想再翻面','从中文选项里挑']] :
+      [['看到「猫」，拼错了怎么办？','建议先给提示，留一次自己改对的机会。','只提示第 1 个假名','直接显示正确拼写']],
+    ([mode,list,method]) => {
+      const missed=method==='先想再翻面'?'翻面前没想起来的':method==='从中文选项里挑'?'选错的':'拼错的';
+      return [[list+'里，'+missed+'词什么时候再练？','建议这轮结束再试一次，看看离开提示还会不会。','这轮结束再练','明天再练']];
+    }
+  ] : [
+    () => [
+      ['你最想验证什么？','建议先看网页能不能用，截图看不出按钮是否管用。','功能能不能用','第一眼是否清楚'],
+      ['允许追加提示吗？','建议只发 1 次，照视频里的条件试。','只发 1 次','允许再改 1 次']
+    ],
+    ([goal]) => goal==='功能能不能用' ?
+      [['做出词卡后，怎么判断功能通过？','建议走完整个回合，别只看翻面。','翻面后还能继续练','能翻面就行']] :
+      [['怎么知道第一眼够不够清楚？','建议找没看过视频的人试，免得受演示引导。','让同学找开始按钮','自己看第 1 眼']]
+  ];
+  const answers=[];
+  host.innerHTML='<form class="interview"></form>';
+  const form=host.firstChild;
+  function render(index,done=false){
+    form.replaceChildren();
+    const values=answers.slice(0,index).flat();
+    const complete=index===rounds.length;
+    const add=(tag,text,parent=form)=>{
+      const node=document.createElement(tag);
+      node.textContent=text;
+      parent.append(node);
+      return node;
+    };
+    const title=add('h4',complete?(done?'已确认这份示例方案':'问完了，等你确认'):'第 '+(index+1)+' 轮');
+    title.tabIndex=-1;
+    if(complete){
+      const [goal,scope,method,review]=values;
+      const check=words ? {
+        '先想再翻面':'先看「ねこ」，翻面才能看见「猫」。',
+        '从中文选项里挑':'看到「ねこ」时，选「猫」应判对。',
+        '只提示第 1 个假名':'输入错误时只给「ね」作提示，重试填「ねこ」应判对。',
+        '直接显示正确拼写':'输入错误时能看到正确答案「ねこ」。'
+      }[method] : {
+        '翻面后还能继续练':'给第 1 张选「再练一次」，做完其他卡后它要重新出现。',
+        '能翻面就行':'点「看答案」能看到词义。其他功能还不能下结论。',
+        '让同学找开始按钮':'不给提示，请同学打开网页，记录第 1 次点在哪里。',
+        '自己看第 1 眼':'记下最先看到的内容。这只能代表你自己的感受。'
+      }[method];
+      add('p',words?'练习　'+goal+'，用'+scope+'。\n做法　'+method+'。没答对的词，'+review+'。\n先不做　'+(goal==='看日语认中文'?'拼写练习':'认词选择题')+'。':'目标　'+goal+'。\n条件　'+scope+'，'+method+'。\n这次只测词卡页，其他网页另说。');
+      add('p','怎么验　'+check+(words?'再故意错 1 个，检查它是否按约定的时间回来。':''));
+      if(done)add('p','演示结束。这里只模拟确认方案，没有生成网页或修改文件。').className='hint';
+    }else{
+      if(index)add('p','已选　'+values.join(' · ')).className='decisions';
+      rounds[index](values).forEach(([prompt,recommendation,...options],i)=>{
+        const box=add('fieldset','');
+        add('legend',(i+1)+'. '+prompt,box);
+        add('p',recommendation,box).className='hint';
+        for(const option of options){
+          const label=add('label',option,box);
+          const radio=document.createElement('input');
+          radio.type='radio';
+          radio.name='decision'+i;
+          radio.value=option;
+          radio.required=true;
+          radio.checked=answers[index]?.[i]===option;
+          label.prepend(radio);
+        }
+      });
+    }
+    const actions=add('div','');
+    actions.className='choices';
+    add('button',done?'重新试一次':complete?'确认方案':index===rounds.length-1?'看方案':'继续追问',actions).type='submit';
+    if(index&&!done){
+      const back=add('button','回到上一轮',actions);
+      back.type='button';
+      back.onclick=()=>render(index-1);
+    }
+    form.onsubmit=event=>{
+      event.preventDefault();
+      if(done){answers.length=0;render(0);return}
+      if(complete){render(index,true);return}
+      const selected=[...new FormData(form).values()];
+      if(answers[index]?.some((old,i)=>selected[i]!==old))answers.length=index;
+      answers[index]=selected;
+      render(index+1);
+    };
+    if(form.dataset.ready)title.focus();
+    form.dataset.ready='1';
+  }
+  render(0);
+}
+function showDemo(data){
+  const demo=byId('demo'), feedback=byId('feedback');
+  demo.replaceChildren();
+  feedback.textContent='';
+  if(data.interview)showInterview(demo,data.interview);
+  if(data.rewrite){
+    const section=document.createElement('section');
+    section.className='reword';
+    const add=(tag,label,parent=section)=>{
+      const node=document.createElement(tag);
+      node.textContent=label;
+      parent.append(node);
+      return node;
+    };
+    add('h4','现在可以这样提要求');
+    add('p',data.rewrite);
+    for(const [title,rows] of [['别的行业怎么解决？',data.borrow],['用到的专业词和出处',data.terms]]){
+      const details=add('details','');
+      add('summary',title+'（'+rows.length+'）',details);
+      const list=add('ol','',details);
+      for(const row of rows){
+        const line=add('li','',list);
+        const link=add('a',row.slice(0,-2).join(' · '),line);
+        link.href=row[row.length-1];
+        link.target='_blank';
+        link.rel='noopener noreferrer';
+        add('p',row[row.length-2],line);
+      }
+    }
+    demo.append(section);
+  }
+  if(data.demo==='switch'){
+    demo.innerHTML='<div class="instrument"><iframe title="按住开关点亮灯泡" src="./assets/push-button.html#demo"></iframe></div>';
+  }
+  if(data.refs){
+    const links=document.createElement('div');
+    links.className='evidence';
+    for(const [title,url] of data.refs){
+      const link=document.createElement('a');
+      link.textContent=title;
+      link.href=url;
+      link.target='_blank';
+      link.rel='noopener noreferrer';
+      links.append(link);
+    }
+    demo.append(links);
+  }
+  if(data.demo==='cardLoop'){
+    demo.innerHTML='<div class="practice"><div class="line" role="status" aria-atomic="true"><strong></strong><span class="speaker"></span></div><div class="choices"><button type="button">下一张</button></div></div>';
+    const cards=['猫 · ねこ','狗 · いぬ','鸟 · とり'];
+    let position=cards.length-1;
+    function showCard(){
+      demo.querySelector('strong').textContent=cards[position];
+      demo.querySelector('.speaker').textContent='第 '+(position+1)+' 张，共 '+cards.length+' 张';
+    }
+    demo.querySelector('button').onclick=()=>{
+      position=position===cards.length-1?0:position+1;
+      showCard();
+    };
+    showCard();
+  }
+  if(data.demo==='scoreOnce'){
+    demo.innerHTML='<div class="practice"><div class="line"><strong></strong><span class="speaker"></span></div><div class="choices"><button type="button">猫</button><button type="button">狗</button><button type="button" hidden>下一题</button></div><p class="hint" role="status"></p></div>';
+    const questions=[['ねこ','猫'],['いぬ','狗']];
+    const [cat,dog,next]=demo.querySelectorAll('button');
+    const status=demo.querySelector('p');
+    let index=0,score=0,credited=false;
+    function display(message){
+      demo.querySelector('strong').textContent=questions[index][0]+' 是什么意思？';
+      demo.querySelector('.speaker').textContent='得分 '+score+' / '+questions.length;
+      status.textContent=message;
+      next.hidden=!credited;
+      next.textContent=index===questions.length-1?'再试一次':'下一题';
+    }
+    for(const choice of [cat,dog])choice.onclick=()=>{
+      if(credited)return display('这题已经加过分了。总分还是 '+score+' 分。');
+      if(choice.textContent!==questions[index][1])return display('还没答对，换个答案试试。');
+      credited=true;
+      score++;
+      display('答对了，加 1 分。再点同一个答案试试。');
+    };
+    next.onclick=()=>{
+      index=(index+1)%questions.length;
+      if(index===0)score=0;
+      credited=false;
+      display(index?'新的一题，还没加过分。':'这题还没加过分。');
+      cat.focus({preventScroll:true});
+    };
+    display('这题还没加过分。');
+  }
+  if(data.demo==='wordcard'){
+    demo.innerHTML=`<div class="twins">
+      <figure><figcaption>改前</figcaption><div class="vocab raw">
+        <div>日语词卡　3 / 10</div><div>单词　<span lang="ja">ねこ</span></div>
+        <div class="definition"></div><div class="actions"></div>
+      </div></figure>
+      <figure><figcaption>改后</figcaption><div class="vocab fine">
+        <div class="line">日语词卡<span>3 / 10</span></div><div class="meter"></div>
+        <div class="word" lang="ja">ねこ</div><div class="definition" role="status"></div><div class="actions"></div>
+      </div></figure>
+    </div>`;
+    function flip(state,origin){
+      const [text,buttons]={
+        front:['这个词是什么意思？',[['看答案','back']]],
+        back:['猫',[['记住了','known'],['再练一次','again']]],
+        known:['这张卡已完成。',[['重新试一次','front']]],
+        again:['这张卡放回练习队尾。',[['重新试一次','front']]]
+      }[state];
+      for(const card of demo.querySelectorAll('.vocab')){
+        card.querySelector('.definition').textContent=text;
+        const actions=card.querySelector('.actions');
+        actions.replaceChildren();
+        for(const [label,next] of buttons){
+          const button=document.createElement('button');
+          button.textContent=label;
+          button.onclick=()=>flip(next,card);
+          actions.append(button);
+        }
+      }
+      if(origin)origin.querySelector('button').focus({preventScroll:true});
+    }
+    flip('front');
+  }
+  if(data.demo==='notes'){
+    demo.innerHTML='<div class="practice"><label for="query">搜索示例笔记</label><input id="query" type="search" value="火星"><p role="status"></p><ul class="notes-list"></ul><div class="choices"><button type="button">显示全部</button></div></div>';
+    const notes=['魏忠贤和那份奏疏','杨涟为什么想当面说？','重读《明朝那些事儿》'];
+    const input=demo.querySelector('input'),reset=demo.querySelector('button');
+    function search(){
+      const word=input.value.trim();
+      const hits=notes.filter(note=>note.includes(word));
+      demo.querySelector('p').textContent=hits.length?'找到 '+hits.length+' 条':'没有匹配的笔记。原来的 '+notes.length+' 条都还在。';
+      demo.querySelector('ul').replaceChildren(...hits.map(title=>{
+        const item=document.createElement('li');
+        item.textContent=title;
+        return item;
+      }));
+      reset.hidden=!word;
+    }
+    input.oninput=search;
+    reset.onclick=()=>{input.value='';search();input.focus()};
+    search();
+  }
+  if(data.choices){
+    const group=document.createElement('div');
+    group.className='choices';
+    data.choices.forEach(([label,reply])=>{
+      const button=document.createElement('button');
+      button.textContent=label;
+      pressed(button,false);
+      button.onclick=()=>{
+        for(const b of group.children)pressed(b,b===button);
+        feedback.textContent=reply;
+        feedback.scrollIntoView({block:'nearest'});
+      };
+      group.append(button);
+    });
+    demo.append(group);
+  }
+  if(data.demo==='circle'){
+    demo.innerHTML='<div class="stage"><button id="disk" aria-pressed="false" aria-label="切换圆的大小"></button><div><strong id="diameter" role="status">直径 40 像素</strong><p>点蓝圆放大，再点一次恢复。</p></div></div>';
+    const disk=byId('disk');
+    disk.onclick=()=>{
+      const grow=disk.getAttribute('aria-pressed')==='false';
+      pressed(disk,grow);
+      byId('diameter').textContent='直径 '+(grow?80:40)+' 像素';
+    };
+  }
+  if(data.demo==='pixel'){
+    demo.innerHTML='<div class="stage"><canvas id="pixels" role="img" aria-label="像素格子画成的圆"></canvas><div><p id="size" role="status"></p><button id="resolution"></button></div></div>';
+    const canvas=byId('pixels'), toggle=byId('resolution');
+    function draw(n){
+      canvas.width=n;
+      canvas.height=n;
+      const ctx=canvas.getContext('2d');
+      ctx.fillStyle='#194ecd';
+      for(let y=0;y<n;y++) for(let x=0;x<n;x++){
+        if(Math.hypot(x+.5-n/2,y+.5-n/2)<=n*.4)ctx.fillRect(x,y,1,1);
+      }
+      const next=n===8?32:8;
+      byId('size').textContent='当前 '+n+' × '+n+' 像素';
+      toggle.textContent='换成 '+next+' × '+next;
+      toggle.onclick=()=>draw(next);
+    }
+    draw(8);
+  }
+}
+function showScene(data){
+  const scene=byId('scene');
+  scene.replaceChildren();
+  scene.hidden=!data.scene;
+  if(!data.scene)return;
+  const image=new Image(1672,941);
+  image.alt=data.alt;
+  image.src='./assets/skills-illustrations/'+data.scene+'.png';
+  if(data.demo==='circle'){
+    const button=document.createElement('button');
+    button.title='点插图，切换下方蓝圆的大小';
+    button.setAttribute('aria-label',button.title);
+    button.setAttribute('aria-controls','disk');
+    button.append(image);
+    button.onclick=()=>{
+      byId('disk').click();
+      byId('demo').scrollIntoView({block:'nearest'});
+    };
+    scene.append(button);
+  }else{
+    scene.append(image);
+  }
+}
+function showExample(){
+  version++;
+  resetCopy();
+  const data=current.samples[example];
+  byId('context').hidden=!(data.previous||data.situation);
+  byId('contextTitle').textContent=data.situation?'当前项目':'AI 上一条回复';
+  byId('previous').textContent=data.previous||data.situation||'';
+  byId('copy').hidden=repo(current)||!data.task;
+  const sample=byId('sample');
+  sample.replaceChildren();
+  if(!repo(current)){
+    const command=document.createElement('code');
+    command.textContent='/'+current.id;
+    sample.append(command);
+    if(data.task)sample.append(' ');
+  }
+  sample.append(data.task);
+  const reply=byId('next');
+  reply.replaceChildren();
+  let text=data.answer||'';
+  for(const fragment of data.highlights||[]){
+    const start=text.indexOf(fragment);
+    if(start<0)continue;
+    const mark=document.createElement('mark');
+    mark.textContent=fragment;
+    reply.append(text.slice(0,start),mark);
+    text=text.slice(start+fragment.length);
+  }
+  if(text)reply.append(text);
+  byId('nextTitle').textContent=data.result||current.result;
+  byId('tip').textContent=data.tip;
+  showDemo(data);
+  showScene(data);
+}
+function choose(item,scroll){
+  if(current!==item)example=0;
+  current=item;
+  const isRepo=repo(item);
+  if(!isRepo)lastSkill=item;
+  for(const [key,b] of buttons)pressed(b,key===item.id);
+  pressed(byId('showSkills'),!isRepo);
+  pressed(byId('showRepos'),isRepo);
+  reader.dataset.kind=isRepo?'repo':'skill';
+  byId('name').textContent=(isRepo?'':'/')+item.id;
+  byId('situation').textContent=item.label;
+  byId('basics').hidden=isRepo;
+  byId('intro').textContent=isRepo?item.label:item.intro;
+  byId('repoHint').hidden=byId('repoIntro').hidden=!isRepo;
+  byId('repoIntro').textContent=isRepo?item.intro:'';
+  byId('symbol').innerHTML='<path d="'+icons[isRepo?'bookmark':(item.icon||item.id)]+'"/>';
+  byId('tryTitle').textContent=isRepo?'采访演示':'功能演示';
+  byId('inputTitle').textContent=isRepo?'你想写':'你只需输入';
+  showSkill(item);
+  const sources=byId('sources');
+  sources.replaceChildren();
+  sources.hidden=!isRepo;
+  const links=[['查看 GitHub 项目','']];
+  if(item.source)links.push(['读技能原文',item.source]);
+  if(isRepo)for(const [label,path] of links){
+    const link=document.createElement('a');
+    link.className='link';
+    link.href=item.url+path;
+    link.target='_blank';
+    link.rel='noreferrer noopener';
+    link.innerHTML=label+'<svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M5 19 19 5H7m12 0v12"/></svg>';
+    sources.append(link);
+  }
+  showExample();
+  place();
+  if(scroll){
+    if(small.matches&&document.activeElement===document.body)byId('menu').focus({preventScroll:true});
+    if(small.matches||byId('basics').getBoundingClientRect().top<0)window.scrollTo(0,0);
+    if(location.hash!=='#'+item.id){
+      try{history.replaceState(null,'','#'+item.id)}catch{}
+    }
+  }
+}
+function selectText(element){
+  const selection=getSelection();
+  const range=document.createRange();
+  range.selectNodeContents(element);
+  selection.removeAllRanges();
+  selection.addRange(range);
+}
+const copyTargets=[
+  ['copy','copyLabel','manual','复制这句','sample'],
+  ['copyInstall','installLabel','installManual','复制安装请求','installRequest']
+];
+for(const [button,label,manual,,target] of copyTargets)byId(button).onclick=async()=>{
+  resetCopy();
+  const old=++version;
+  let ok=false;
+  try{await navigator.clipboard.writeText(byId(target).textContent);ok=true}catch{}
+  if(old!==version)return;
+  if(!ok){
+    selectText(byId(target));
+    try{ok=document.execCommand('copy')}catch{}
+    if(!ok){byId(manual).hidden=false;return}
+    getSelection().removeAllRanges();
+  }
+  byId(button).dataset.done='1';
+  byId(label).textContent='已复制';
+  timeout=setTimeout(resetCopy,1800);
+};
+byId('swap').onclick=()=>{example=(example+1)%current.samples.length;showExample()};
+byId('showRepos').onclick=()=>choose(entries.find(repo),true);
+byId('showSkills').onclick=()=>{
+  if(small.matches&&!repo(current))toggleMenu();
+  else choose(lastSkill,true);
+};
+byId('how').onclick=()=>byId('help').showModal();
+small.addEventListener('change',()=>place());
+function openHash(){
+  const pick=entries.find(item=>location.hash==='#'+item.id);
+  choose(pick||entries[0],Boolean(pick));
+}
+window.addEventListener('hashchange',openHash);
+openHash();
 </script>
 </body>
 </html>

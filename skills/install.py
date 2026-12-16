@@ -11,7 +11,7 @@ import tempfile
 from pathlib import Path
 
 
-SOURCE = Path(__file__).resolve().parent / "skills"
+SOURCE = Path(__file__).resolve().parent
 NAMES = (
     "eli5", "bro", "grill-me", "clean-intent", "sharpen",
     "deep-research", "teach", "anatomy", "reframe", "ui-master",
