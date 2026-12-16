@@ -6,6 +6,7 @@
   <a href="https://hongweiok2021-ai.github.io/ai-starter-kit/"><strong>打开互动手册 ↗</strong></a>　·　
   <a href="#install">安装和更新</a>　·　
   <a href="#skills">挑一个技能</a>　·　
+  <a href="AGENTS.md">AI 协作规则</a>　·　
   <a href="https://hongweiok2021-ai.github.io/ai-starter-kit/#oil-write">GitHub 收藏</a>
 </p>
 
@@ -47,6 +48,16 @@
 
 更新会备份旧版。你改过的技能、原来就有的同名技能都会保留。
 
+### 2.1 让 AI 按你习惯的方式做事
+
+[AGENTS.md](AGENTS.md) 写的是平时怎么配合。比如你说「我没头绪」，AI 会给你几个方向，每个都告诉你第一步怎么试。
+
+安装技能不会改你的个人规则。想在别的项目里用这套规则，可以把下面这句话发给支持 `AGENTS.md` 的助手。
+
+```text
+把 https://github.com/hongweiok2021-ai/ai-starter-kit 里的 AGENTS.md 用到当前项目。已有规则时，先给我看合并建议，别覆盖原件。
+```
+
 <a id="skills"></a>
 
 ## 3. 挑一个技能
@@ -64,7 +75,11 @@ AI 已经知道你在做什么时，只输入技能名就行。开始新话题�
 <details>
 <summary>给 AI 助手看的安装说明</summary>
 
-接手先读 [AGENTS.md](AGENTS.md)，确认当前助手的个人技能目录。
+只有用户要求安装或更新时才操作。浏览手册或试用技能时，不改个人目录。只为当前助手安装，先确认它的个人技能目录。无法确认时先问用户。
+
+1. 下载或更新仓库时，先核对来源和现有工作副本。只做快进更新。遇到本地修改或来源不符时保留原件，另取干净副本。
+2. 先读最新版说明和安装脚本。下载完成后离线安装。只安装清单里的技能，跳过 GitHub 收藏。不运行技能示例，不安装额外依赖，不改模型、密钥、设置或个人规则。
+3. 初次安装用第 1 条命令。用户要求更新时用第 2 条。只更新本工具有安装记录且本地未改动的技能。
 
 在本地仓库目录执行 [install.py](install.py)。Factory Droid 默认安装到 `~/.factory/skills`。Windows 可把 `python3` 换成 `py -3`。
 
@@ -73,7 +88,11 @@ python3 install.py
 python3 install.py --update
 ```
 
-其他兼容助手需在命令后追加 `--skills-dir` 和已核实的个人技能目录。安装记录和备份在该目录同级的 `.ai-starter-kit`。退出码 2 表示有同名项保留，1 表示出错。安装器不会配置账号、模型或密钥，不运行技能里的示例程序。查线上资料需要联网，制作立体图需要 Node.js 20.10 或以上版本。
+其他兼容助手需在命令后追加 `--skills-dir` 和已核实的个人技能目录。安装记录和备份在该目录同级的 `.ai-starter-kit`。退出码 2 表示有同名项保留，1 表示出错。
+
+没有 Python 3 时，读 `install.py` 里的 `NAMES` 和 `REQUIRED`。先核对 `skills/` 内各目录的 `SKILL.md` 和必需配套文件。缺件时停止并报告路径。只复制缺少的完整技能目录，跳过链接、同名项和异常项。逐项回读核对。更新时也只新增缺少的技能。
+
+报告安装结果和备份位置。提醒用户换个文件夹开新会话，检查技能是否启用。查线上资料需要联网，制作立体图需要 Node.js 20.10 或以上版本。
 
 </details>
 
