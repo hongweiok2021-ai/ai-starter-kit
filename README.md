@@ -1,86 +1,636 @@
-[![AI 使用手册 · 把一大段要求，缩成一个词。点击打开互动手册](assets/preview/cover.png)](https://hongweiok2021-ai.github.io/ai-starter-kit/)
-
-<h1 align="center">AI Starter Kit</h1>
+![AI 使用手册 · 把一长串要求，缩成一个词。](assets/preview/cover.png)
 
 <p align="center">
-  <a href="https://hongweiok2021-ai.github.io/ai-starter-kit/"><strong>打开互动手册 ↗</strong></a>　·　
-  <a href="#install">安装和更新</a>　·　
-  <a href="#skills">挑一个技能</a>　·　
-  <a href="AGENTS.md">AI 协作规则</a>　·　
-  <a href="https://hongweiok2021-ai.github.io/ai-starter-kit/#oil-write">GitHub 收藏</a>
+  <a href="#install"><strong>安装</strong></a> ·
+  <a href="#skills"><strong>技能目录</strong></a> ·
+  <a href="#favorites"><strong>GitHub 收藏</strong></a> ·
+  <a href="#rules"><strong>协作规则</strong></a>
 </p>
 
-把经常对 AI 说的要求和步骤存起来，就是一个技能（Skill）。比如 AI 刚说了一堆你没听懂的话，回一句 `/bro`，它就会把刚才的回答换成大白话。
+**什么是技能（Skill）？** 把经常对 AI 说的要求和步骤存起来，下次只要叫出它的名字。
 
-有些技能也能自动触发。比如你说「把这段口述整理一下」，支持自动选择技能的助手就可能用上 `/clean-intent`。
+**手动使用**　AI 说了一大段你没听懂的话。发 `/bro`，它就会把刚才那段话换成几句大白话。
 
-## 1. 点图试试
+**自动触发**　你说「帮我理顺这段语音」，支持自动选技能的助手就可能用上 `/clean-intent`。
 
-### 1.1　[/eli5 · 画面是怎么动起来的？](https://hongweiok2021-ai.github.io/ai-starter-kit/#eli5)
+<a name="install"></a>
 
-[![点蓝圆，直径从 40 像素变到 80 像素。再点一次，恢复原样。](assets/preview/eli5.gif)](https://hongweiok2021-ai.github.io/ai-starter-kit/#eli5)
+## 1. 安装技能
 
-### 1.2　[/teach · 只有 3 张词卡，为什么翻不完？](https://hongweiok2021-ai.github.io/ai-starter-kit/#teach)
-
-[![词卡翻到第 3 张，再点下一张就会回到第 1 张。](assets/preview/teach.gif)](https://hongweiok2021-ai.github.io/ai-starter-kit/#teach)
-
-### 1.3　[/anatomy · 按住开关，里面发生了什么？](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/push-button.html)
-
-[![按住开关，铜片接通电路，灯泡亮起来。松开后弹簧复位，灯泡熄灭。](assets/preview/anatomy.gif)](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/push-button.html)
-
-<a id="install"></a>
-
-## 2. 安装和更新
-
-把下面这句话发给能联网、能读写本地文件、支持 `SKILL.md` 的 AI 助手。
+把下面这段发给 Factory Droid，或其他支持技能、能联网和读写文件的 AI 助手。
 
 ```text
-帮我安装 https://github.com/hongweiok2021-ai/ai-starter-kit 里的技能。
+帮我安装这个仓库里的技能。
+https://github.com/hongweiok2021-ai/ai-starter-kit
 ```
 
-已下载文件夹时，用 AI 助手打开整个文件夹，直接说「帮我安装这套技能」。
+装好后，换个文件夹开新对话，试试 `/eli5 像素是什么？`
 
-装好后，换个文件夹开新对话，试试 `/eli5 像素是什么？`。想离线看手册，双击下载目录里的 `index.html`。
-
-以后想用新版，发这句。
+<details>
+<summary>已经装过？更新技能或检查安装</summary>
 
 ```text
-更新 https://github.com/hongweiok2021-ai/ai-starter-kit 里的技能。
+帮我更新这个仓库里的技能。
+https://github.com/hongweiok2021-ai/ai-starter-kit
 ```
 
-更新会备份旧版。你改过的技能、原来就有的同名技能都会保留。
+安装工具会备份要更新的旧版。自己改过的技能和原来就有的同名技能都会保留。
 
-### 2.1 让 AI 按你习惯的方式做事
+- 已经下载了整个文件夹？用 AI 打开它，发「帮我安装这套技能」。
+- 在 Droid 命令行输入 `/skills`，在 User 找个人技能，在 Effective 看它是否已启用。[查看官方说明](https://docs.factory.com/harness/skills)
+- 离线阅读时保留整个文件夹，用支持 Markdown 预览的编辑器打开 `README.md`。
 
-[AGENTS.md](AGENTS.md) 写的是平时怎么配合。比如你说「我没头绪」，AI 会给你几个方向，每个都告诉你第一步怎么试。
+</details>
 
-安装技能不会改你的个人规则。想在别的项目里用这套规则，可以把下面这句话发给支持 `AGENTS.md` 的助手。
+<a name="skills"></a>
 
-```text
-把 https://github.com/hongweiok2021-ai/ai-starter-kit 里的 AGENTS.md 用到当前项目。已有规则时，先给我看合并建议，别覆盖原件。
-```
+## 2. 你现在想做什么？
 
-<a id="skills"></a>
+点下面的链接看例子。**不知道从哪儿开始？** 就挑一句今天没听懂的话，试试 [画给我看](#eli5)。
 
-## 3. 挑一个技能
-
-AI 已经知道你在做什么时，只输入技能名就行。开始新话题时，在技能名后加上原文或问题。点技能名看演示，手册里也能看技能全文。
-
-| 想做什么 | 试试 |
+| 遇到的事 | 点一个试试 |
 | --- | --- |
-| 画图讲懂一个概念，或者听懂刚才那句话 | [/eli5](https://hongweiok2021-ai.github.io/ai-starter-kit/#eli5) · [/bro](https://hongweiok2021-ai.github.io/ai-starter-kit/#bro) |
-| 把一个想法问透，把散乱的话理顺，把问题问深 | [/grill-me](https://hongweiok2021-ai.github.io/ai-starter-kit/#grill-me) · [/clean-intent](https://hongweiok2021-ai.github.io/ai-starter-kit/#clean-intent) · [/sharpen](https://hongweiok2021-ai.github.io/ai-starter-kit/#sharpen) |
-| 查原文、读懂作品、做可操作的立体图 | [/deep-research](https://hongweiok2021-ai.github.io/ai-starter-kit/#deep-research) · [/teach](https://hongweiok2021-ai.github.io/ai-starter-kit/#teach) · [/anatomy](https://hongweiok2021-ai.github.io/ai-starter-kit/#anatomy) |
-| 用专业词说准要求、打磨界面、去掉文章里的 AI 腔 | [/reframe](https://hongweiok2021-ai.github.io/ai-starter-kit/#reframe) · [/ui-master](https://hongweiok2021-ai.github.io/ai-starter-kit/#ui-master) · [/stop-slop](https://hongweiok2021-ai.github.io/ai-starter-kit/#stop-slop) |
-| 给文章配图，让小黑把一句话演出来 | [/ian-xiaohei-illustrations](https://hongweiok2021-ai.github.io/ai-starter-kit/#ian-xiaohei-illustrations) · [看 Ian 的原图](https://hongweiok2021-ai.github.io/ai-starter-kit/#github-ian-xiaohei-illustrations) |
-| 给项目存档，换个 AI 接着做 | [/readme-master](https://hongweiok2021-ai.github.io/ai-starter-kit/#readme-master) |
+| AI 说的我没听懂 | [画成图解](#eli5) · [换成大白话](#bro) |
+| 有个想法，说不清楚 | [让 AI 追问](#grill-me) · [整理口述](#clean-intent) · [把问题问深](#sharpen) |
+| 想弄清楚为什么 | [查证据](#deep-research) · [读懂自己的代码](#teach) · [看立体模型](#anatomy) |
+| 作品总觉得差点意思 | [说准哪里不对](#reframe) · [把界面做漂亮](#ui-master) |
+| 想写点东西 | [改掉 AI 腔](#stop-slop) · [让小黑来配图](#ian-xiaohei-illustrations) |
+| 明天换个 AI 接着做 | [给项目存档](#readme-master) |
 
-小黑配图已收进技能包。问「这段怎么配图？」能拿到画面方案。想直接画出来，AI 助手还得能调用生图工具。
+## 3. 看技能怎么用
+
+AI 已经看过材料时，可以只发技能名。换个话题，就把这次的问题或原文接在后面。
+
+下面的动图会自己播放。示例里的回答会随你给的材料变化。
+
+<a name="eli5"></a>
+
+### 3.1　画给我看
+
+先用一句话讲明白，再做一个能离线打开的图解网页，让你自己试。
+
+**你发**　`/eli5` 渲染和交互有什么区别？
+
+> 网页把蓝圆画出来，叫**渲染**。你点一下，它就变大，叫**交互**。
+
+<p align="center"><img src="assets/preview/eli5.gif" alt="蓝圆画出来后，点击让直径从 40 像素变成 80 像素，再点恢复。" width="620"></p>
+
+<details>
+<summary>再看一个例子 · 为什么圆的边缘有小台阶？</summary>
+
+**你发**　`/eli5` 为什么像素越多，圆边看着越平滑？
+
+> 把画面分成小格，每格只能填一种颜色。格子越小，就越能贴近弯曲的圆边。
+
+<p align="center"><img src="assets/preview/pixels.gif" alt="同样大的圆用 8 × 8 和 32 × 32 个格子来画。格子越小，圆边的台阶越小。" width="390"></p>
+
+[看小黑插图](assets/skills-illustrations/02-eli5.png)
+
+</details>
+
+也可说「能把像素是什么画成一个我能打开的网页吗？」
+
+[技能全文](skills/eli5/SKILL.md) · [文件夹](skills/eli5/) · [回目录](#skills)
+
+---
+
+<a name="bro"></a>
+
+### 3.2　上一句没听懂
+
+在原对话里发，AI 会重讲上一条回答。数字、条件和没把握的地方都要留着。
+
+AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取最新版本」。你回 `/bro`。
+
+> 你刚改的内容还只在这台设备上。换台设备，暂时看不到新版。
+
+<p align="center"><img src="assets/skills-illustrations/03-bro.png" alt="小黑把「尚未同步」翻成「别的设备还看不到」。" width="380"></p>
+
+<details>
+<summary>再看一个例子 · 超时就等于没存上吗？</summary>
+
+AI 刚说「保存请求已超时，无法确认数据是否写入成功」。你回 `/bro`。
+
+> 等了太久，没收到回信。东西可能存好了，也可能没存上。
+
+</details>
+
+需手动输入
+
+[技能全文](skills/bro/SKILL.md) · [文件夹](skills/bro/) · [回目录](#skills)
+
+---
+
+<a name="grill-me"></a>
+
+### 3.3　让 AI 把想法问透
+
+一轮可以问好几件事，每个问题都给建议。你怎么答，决定下一轮怎么问。最后由你确认方案。
+
+**你发**　`/grill-me` 我想做一个背日语单词的小网页。
+
+<p align="center"><img src="assets/skills-illustrations/04-grill-me.png" alt="小黑手举两张词卡，问你想先练认词还是先练拼写。" width="380"></p>
+
+| 轮 | AI 问，也给建议 | 你答 |
+| --- | --- | --- |
+| 1 | 先练认词还是拼写？先用哪些词？建议认词，从今天学的 10 个开始。 | 行。 |
+| 2 | 看到「ねこ」，先想再翻面，还是从选项里挑？建议先想，免得猜对。 | 先想再翻面。 |
+| 3 | 没想起来的词什么时候再练？建议这轮结束再试一次。 | 好。 |
+
+> **等你确认**　先做 10 张认词卡。翻面才显示中文，没想起来的词放到队尾。先不做拼写。这样定吗？
+
+<details>
+<summary>如果第 1 轮选了拼写呢？还有一个测 AI 的例子</summary>
+
+下一轮就会改问「看到『猫』却拼错了，给首字提示还是直接显示答案？建议只提示『ね』，留一次自己改对的机会。」
+
+**换个问题**
+
+**你发**　`/grill-me` 我想测测视频里那个「一句话做网页」的 AI 到底好不好用。
+
+> **第 1 轮**　看功能还是看第一印象？允许追加提示吗？建议先测功能，只发 1 次，跟视频的条件一样。
+
+你选「功能，只发 1 次」。
+
+> **第 2 轮**　能翻面就算通过吗？建议练完一轮，检查选了「再练一次」的词会不会回来。
+
+如果改选「第一印象」，它会建议找没看过视频的同学，记录他第一下点哪里。轮数随回答变化。
+
+</details>
+
+也可说「做之前，先分几轮追问我，把这个方案里没想清楚的地方找出来」
+
+[技能全文](skills/grill-me/SKILL.md) · [文件夹](skills/grill-me/) · [回目录](#skills)
+
+---
+
+<a name="clean-intent"></a>
+
+### 3.4　把口述理成能发的消息
+
+删掉口头停顿和重复，保留你的语气、犹豫和承诺。整理好交给你，发不发由你决定。
+
+**你发**　`/clean-intent` 明天我去啊，就是我可能晚到 10 分钟，嗯，你们先别等我，我肯定去。
+
+> 我明天肯定去，可能会晚到 10 分钟，你们先别等我。
+
+<p align="center"><img src="assets/skills-illustrations/05-clean-intent.png" alt="小黑剪掉「嗯」「就是」，保留「可能会晚到」里的「可能」。" width="380"></p>
+
+<details>
+<summary>再看一个例子 · 还没想清楚的看法</summary>
+
+**你发**　`/clean-intent` 我觉得他胆小，刚开始是这么想的。后来吧，也许他是想保护别人，我也没想清楚。
+
+> 我起初觉得他胆小。后来又想，也许他想保护别人。我还没想清楚。
+
+</details>
+
+也可说「我这段语音说得有点乱，帮我整理成能发给同学的消息」
+
+[技能全文](skills/clean-intent/SKILL.md) · [文件夹](skills/clean-intent/) · [回目录](#skills)
+
+---
+
+<a name="sharpen"></a>
+
+### 3.5　把问题问得更深
+
+先找出行家会看什么原始材料、用什么办法验证，再替你改写提问。
+
+**你发**　`/sharpen` 玩游戏很卡，怎么办？
+
+<p align="center"><img src="assets/skills-illustrations/06-sharpen.png" alt="小黑用放大镜看「好卡啊」，把问题改成「画面卡还是网慢？」" width="380"></p>
+
+**先补上判断依据**　卡的时候，画面每秒能画几帧？网络传消息要等多久？把同一局里流畅和卡顿的两段录下来对照。
+
+**改写后的问题**
+
+> 教我打开游戏里的帧率和网络延迟显示。我会录下同一局里流畅和卡顿的片段。请对比两段的读数，告诉我更像哪种问题、还要怎么试才能确认。
+
+<details>
+<summary>再看一个例子 · 怎样知道按钮改对了？</summary>
+
+**你发**　`/sharpen` 我的网页有点乱，大家总找不到「开始练习」。怎么改？
+
+> 行家会让新同学试用原网页和改版，比较用时和误点次数。截图看不出实际操作有多快。
+>
+> 改成这样问
+> 「先看我的网页，做一个只改按钮位置的版本。我找两组新同学各试一版，记录找到按钮花的时间和点错的次数。等我把记录给你，再建议用哪版，配色留给我选。」
+
+</details>
+
+需手动输入
+
+[技能全文](skills/sharpen/SKILL.md) · [文件夹](skills/sharpen/) · [回目录](#skills)
+
+---
+
+<a name="deep-research"></a>
+
+### 3.6　查原文，核对说法
+
+找到原始记录，把能证实的事和还不知道的事分开。查网上的资料要能联网搜索，也可以直接交给它材料。
+
+**你发**　`/deep-research` 杨涟弹劾魏忠贤时，天启皇帝听全了那二十四条罪吗？
+
+<p align="center"><img src="assets/skills-illustrations/07-deep-research.png" alt="小黑对照《明史》两处记载，给「漏读关键句」画上红线。" width="380"></p>
+
+> **当时没听全。** [《明史》卷 244](https://zh.wikisource.org/zh-hans/明史/卷244) 记载，杨涟本想当面奏报，碰上免朝，改为递交奏疏。
+>
+> [卷 305](https://zh.wikisource.org/zh-hans/明史/卷305) 还记了一件事。皇帝让王体乾念奏疏，他却跳过了关键的话。搜「切要语不读」能找到这一段。
+>
+> 两段都出自《明史》。皇帝后来有没有读过全文，单凭这两段还不能确定。
+
+<details>
+<summary>再看一个例子 · 怎样背单词记得更久？</summary>
+
+**你发**　`/deep-research` 背日语单词，多看几遍和遮住答案回想，哪种记得更久？
+
+> 可以先遮住答案，自己想一次，再翻面核对。
+>
+> [2008 年的外语词汇实验](https://pubmed.ncbi.nlm.nih.gov/18276894/)发现，答对后继续练习回忆，过一段时间再测，记得更牢。
+>
+> [2006 年的短文实验](https://pubmed.ncbi.nlm.nih.gov/16507066/)里，5 分钟后测，重读更有利。隔 2 天或 1 周再测，练过回忆的人表现更好。
+
+这两个实验用的材料不同。你可以选两组难度接近的词，每组 10 个，用不同方法练，过几天再比。
+
+</details>
+
+也可说「帮我查几份资料，对比不同说法，给我原文链接」
+
+[技能全文](skills/deep-research/SKILL.md) · [文件夹](skills/deep-research/) · [回目录](#skills)
+
+---
+
+<a name="teach"></a>
+
+### 3.7　看懂自己的作品
+
+把现有文件或代码交给 AI。它会沿着你的一次操作，讲清哪里变了、为什么会这样、怎么验证。
+
+假设你正打开自己做的词卡项目。
+
+**你发**　`/teach` 只有 3 张词卡，为什么翻不完？
+
+> 看「下一张」按钮的代码。只要当前是最后一张，下次就从开头取。你看到「鸟」时再翻一次，就会回到「猫」。
+
+<p align="center"><img src="assets/preview/teach.gif" alt="在第 3 张「鸟」点下一张，回到第 1 张「猫」，再翻到狗和鸟。" width="620"></p>
+
+<details>
+<summary>再看一个例子 · 连点正确答案，为什么只加 1 分？</summary>
+
+**你发**　`/teach` 为什么我连点两次「猫」，只加了 1 分？
+
+> 每道题都有个「加过分」的记号。第一次答对，网页加 1 分，顺手做个记号。再点时，它看到记号就不会重复加分。
+
+<p align="center"><img src="assets/preview/score.gif" alt="连点两次猫，只加 1 分。到下一题点狗，得分变成 2。" width="390"></p>
+
+**手边没有项目？** 把下面这段演示代码贴给 AI，再问它为什么不会重复加分。
+
+```js
+let score = 0;
+let credited = false;
+
+function onCorrectAnswer() {
+  if (credited) return;
+  credited = true;
+  score++;
+}
+
+function nextQuestion() {
+  credited = false;
+}
+```
+
+[看小黑插图](assets/skills-illustrations/08-teach.png)
+
+</details>
+
+需手动输入
+
+[技能全文](skills/teach/SKILL.md) · [文件夹](skills/teach/) · [回目录](#skills)
+
+---
+
+<a name="anatomy"></a>
+
+### 3.8　看零件怎么一起动
+
+把机械原理做成能动手试的立体网页。动一个部件，就能看到其他部件怎么跟着变。
+
+**你发**　`/anatomy` 按下开关，灯泡为什么会亮？
+
+> 按住，铜片搭上两根接线柱，灯亮。松手，弹簧把铜片顶回去，灯灭。
+
+<p align="center"><img src="assets/preview/anatomy.gif" alt="按下开关，铜片接通电路，灯泡亮起。松开后弹簧复位，灯灭。" width="520"></p>
+
+想自己按一下？下载后打开 `assets/push-button.html`，用鼠标按住开关，或选中模型后按住空格键。
+
+<details>
+<summary>再看一个例子 · 大齿轮转 1 圈，小齿轮转几圈？</summary>
+
+**你发**　`/anatomy` 24 齿和 12 齿的齿轮咬在一起，大轮转 1 圈，小轮怎么转？
+
+<p align="center"><img src="assets/skills-illustrations/09-anatomy.png" alt="小黑转动摇柄，大轮转 1 圈，小轮就转 2 圈。" width="380"></p>
+
+> 两个外齿轮咬在一起，转向相反。大轮顺时针转半圈，走过 12 个齿，小轮就逆时针转了 1 圈。大轮转满 1 圈，小轮就转了 **2 圈**。
+
+看现成的模型只要浏览器。按这套技能制作新模型，需要 Node.js 20.10 或更高版本，用 Chrome 或 Chromium 检查效果。
+
+</details>
+
+也可说「把机械键盘的按键做成可以按下、松开的立体讲解网页」
+
+[技能全文](skills/anatomy/SKILL.md) · [文件夹](skills/anatomy/) · [回目录](#skills)
+
+---
+
+<a name="reframe"></a>
+
+### 3.9　把「不对劲」说成能改的要求
+
+先区分几种可能，再找专业词、借用别的行业的办法，最后帮你把要求重写一遍。
+
+**你发**　`/reframe` 同学先看到头像和打卡天数，找了半天才看到「开始练习」，一找到就点了。
+
+<p align="center"><img src="assets/skills-illustrations/10-reframe.png" alt="小黑用聚光灯把视线引向「开始练习」，示意怎么安排视觉层级。" width="380"></p>
+
+**先分清问题**　他一找到就能点，先查**视觉层级**，也就是哪个东西最先被看见。如果他早就看见了，却不知道能点，再查**意符**，也就是哪些线索告诉人能点。
+
+**借车站的做法**　在乘客要选方向的位置放路标。换到词卡页，就把能直接开始练习的按钮放在视线落点。
+
+**现在可以这样提要求**
+
+> 请调整首页的视觉层级。「开始练习」做成唯一的主按钮，头像和打卡天数放在一起，缩小但保持清晰。请没用过这页的同学试一次，看他能不能直接开始练习。
+
+<details>
+<summary>展开第 1 个例子的 8 个专业词、2 个跨行业做法和出处</summary>
+
+**[版面设计 · 字号](https://www.nngroup.com/articles/principles-visual-design/)**　头条先抓住视线。借它的大小对比，但网页还要让人看得出哪里能点。
+
+**[车站导向 · 路标](https://content.tfl.gov.uk/tfl-interchange-signs-standard.pdf#page=4)**　在乘客要选方向时给出清楚的指引。把入口放在做决定的地方，网页能直接操作，不必再画一支指路箭头。
+
+- [视觉层级 · Visual Hierarchy](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/)　先看到谁。让「开始练习」比打卡天数更醒目。
+- [意符 · Signifier](https://jnd.org/signifiers-not-affordances/)　什么线索让人知道能点。给入口清楚的按钮外形。
+- [主操作 · Main Call to Action](https://design-system.service.gov.uk/components/button/)　这一屏最想让人做什么。只把「开始练习」做成主按钮。
+- [相对大小 · Scale](https://www.nngroup.com/articles/principles-visual-design/)　大小暗示主次。缩小头像，给按钮多留空间。
+- [接近原则 · Proximity](https://www.nngroup.com/articles/gestalt-proximity/)　靠近的内容容易被看成一组。把头像和打卡放一起，与练习区隔开。
+- [标签 · Label](https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html)　从文字能猜到点了会发生什么。用「开始练习」，比「进入」清楚。
+- [颜色的使用 · Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)　别只靠颜色传递信息。换成灰度看，按钮外形也要认得出。
+- [对比度 · Contrast Ratio](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)　文字和底色要容易分辨。弱化打卡数字时，也要能看清。
+
+</details>
+
+<details>
+<summary>再看一个例子 · 图片加载完，按钮突然跳走了</summary>
+
+**你发**　`/reframe` 封面图一出来，「开始」就往下跑，我差点点错。
+
+> 图来得慢，按钮一直没动，先查加载速度。
+>
+> 你说的是图一出来，按钮就往下跑。这是布局偏移。先查网页有没有提前给图留位置。
+
+**改写后的要求**
+
+> 请修复封面加载时的布局偏移。按封面的宽高比预留位置。用慢网试一次，即使图片没加载成功，「开始」也要留在原地。
+
+**[杂志排版 · 占位框](https://helpx.adobe.com/ca/indesign/desktop/create-lines-and-shapes/draw-lines-and-shapes/draw-placeholder-shapes.html)**　先画图框，等照片送来再放进去，正文就不用挪。手机屏幕宽窄不同，框高要跟着宽度算。
+
+**[视频剪辑 · 代理素材](https://helpx.adobe.com/premiere/desktop/organize-media/ingest-proxy-workflow/create-proxies.html)**　剪辑时可先用低清副本。网页也可以先显示小图，但换成高清图时要保持同样的占位，单靠小图解决不了跳动。
+
+- [布局偏移 · Layout Shift](https://web.dev/articles/cls)　内容挤动了原有元素。先确认封面出现时按钮的位置是否变了。
+- [宽高比 · Aspect Ratio](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/aspect-ratio)　知道图片宽和高的比例，网页就能先算出要留多高。请保留原图比例。
+- [图片尺寸属性 · width / height](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img)　把封面的实际宽高告诉浏览器，让它能在图片到达前就排好位置。
+- [占位元素 · Placeholder](https://web.dev/articles/optimize-cls)　图片没到时，先留出同样大的位置。加载失败也别让按钮忽然上移。
+- [网络限速 · Network Throttling](https://developer.chrome.com/docs/devtools/network/reference)　模拟网慢的环境，重现图片迟到的那一刻。
+- [布局偏移轨道 · Layout Shifts Track](https://developer.chrome.com/docs/devtools/performance/reference)　在浏览器的性能记录里找发生跳动的时刻，检查究竟是哪块内容挤了按钮。
+- [图片适配 · object-fit](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit)　图片和框比例不同时，决定留白还是裁切。先留好框，再选显示方式。
+- [累积布局偏移 · Cumulative Layout Shift](https://web.dev/articles/cls)　衡量一段时间内意外跳动的程度。可以对比改前和改后，还要单独看按钮是否移位。
+
+</details>
+
+需手动输入
+
+[技能全文](skills/reframe/SKILL.md) · [文件夹](skills/reframe/) · [回目录](#skills)
+
+---
+
+<a name="ui-master"></a>
+
+### 3.10　把粗糙的网页做漂亮
+
+打开要改的网页项目。AI 会调整排版、字号、间距和配色，做出能操作的版本，再检查原来的功能。
+
+正在做日语词卡，网页已经能用。你只发 `/ui-master`。
+
+<p align="center"><img src="assets/preview/wordcard.gif" alt="同一张日语词卡，左边是原稿，右边是精修版。两边同时翻面、选择再练一次。" width="620"></p>
+
+**看同一个词**　左边每行差不多大。右边把「ねこ」放大居中，进度收到角落，蓝色告诉你下一步点哪里。两版都能翻面和重新练习。
+
+<details>
+<summary>再看一个例子 · 搜不到笔记，页面一片空白</summary>
+
+**你发**　`/ui-master` 笔记没搜到就白屏，看着像全丢了。
+
+> 把搜索框、结果数量和笔记标题排成一列。没搜到时保留搜索词，告诉你笔记还在，给你一个「显示全部」按钮。
+
+<p align="center"><img src="assets/preview/notes.gif" alt="搜索火星时告诉你原来的笔记都在，点显示全部，再搜魏忠贤。" width="490"></p>
+
+[看小黑插图](assets/skills-illustrations/11-ui-master.png)
+
+</details>
+
+也可说「我的词卡网页能用，但看着像个草稿。帮我重新设计一下」
+
+[技能全文](skills/ui-master/SKILL.md) · [文件夹](skills/ui-master/) · [回目录](#skills)
+
+---
+
+<a name="stop-slop"></a>
+
+### 3.11　去掉 AI 腔，留下自己的口气
+
+把写过的段落交给它。它会删掉套话，把绕口的句子写直，保留你看到的事和你自己的判断。
+
+**你发**　`/stop-slop` 为了提升标题的醒目程度，我将其设置为蓝色。同桌误以为该标题是按钮，对其连续进行了三次点击。此次实训让我受益匪浅。今后我打算仅对可点击的文字使用蓝色。
+
+> 我把标题改成蓝色，只想让它显眼点。同桌以为那是个按钮，连点了三次。
+>
+> 下次，我打算把蓝色留给能点的文字。
+
+<p align="center"><img src="assets/skills-illustrations/12-stop-slop.png" alt="小黑擦掉「受益匪浅」，留下「同桌点了三次标题」。" width="380"></p>
+
+**为什么留着「我打算」？** 那是你做的决定，改成「我们应该」就变成在教别人了。
+
+<details>
+<summary>再看一个例子 · 明史读后感里的疑问</summary>
+
+**你发**　`/stop-slop` 读到杨涟列举魏忠贤二十四条罪状时，我心想，这回总成了吧？然而，事情的发展却出乎我的意料。看到魏忠贤依然没有倒台，我又翻回上一页看了一遍，怀疑自己可能遗漏了什么。历史的复杂性值得我们深思。
+
+> 读到杨涟列了魏忠贤二十四条罪，我心想，这回总成了吧？
+>
+> 翻过一页，魏忠贤还没倒。我又翻回去看了一遍。是不是漏看了什么？
+
+前一句是你读到这里时的期待，后一句是你翻回去的原因。换成「历史值得深思」，就听不出你当时在想什么了。
+
+</details>
+
+也可说「帮我把这段文章的 AI 味去掉，保留我的语气和观点」
+
+[技能全文](skills/stop-slop/SKILL.md) · [文件夹](skills/stop-slop/) · [回目录](#skills)
+
+---
+
+<a name="ian-xiaohei-illustrations"></a>
+
+### 3.12　让小黑把一句话演出来
+
+挑出文章里值得画的地方，想一个小黑能做的动作。可以先要配图方案，生成新图片需要 AI 能调用生图工具。
+
+**你发**　`/ian-xiaohei-illustrations` 「嗯」「就是」能删，「可能会晚到」里的「可能」得留着。画一张。
+
+<p align="center"><img src="assets/skills-illustrations/05-clean-intent.png" alt="小黑剪掉「嗯」「就是」，留下蓝色的「可能」。" width="500"></p>
+
+小黑剪掉「嗯」「就是」，剪到「可能」时停了手。再剪一刀，「可能会晚到」就成了「一定会晚到」。
+
+[看 Ian 的原图和 GitHub 项目](#github-ian-xiaohei-illustrations)
+
+<details>
+<summary>再看一个例子 · 先问怎么画</summary>
+
+**你发**　`/ian-xiaohei-illustrations` 一个技能能把一长串要求缩成一个词。这句怎么配图？
+
+> 把要求写在一条长纸上。小黑踩着纸，把它折进一个 /eli5 键里。
+
+手册封面就用了这个办法。
+
+<p align="center"><img src="assets/skills-illustrations/01-skills.png" alt="小黑把一长串要求折起来，塞进一个写着 /eli5 的按键。" width="465"></p>
+
+</details>
+
+也可说「给这段话配一张小黑插图」
+
+[技能全文](skills/ian-xiaohei-illustrations/SKILL.md) · [文件夹](skills/ian-xiaohei-illustrations/) · [回目录](#skills)
+
+---
+
+<a name="readme-master"></a>
+
+### 3.13　给整个项目存个档
+
+README 是项目的外置记忆。把目标、约定、文件位置、进度和未解决的问题记全。下次换个 AI，读完存档和项目文件就能接着做。
+
+你和 AI 刚做完日语词卡，项目还开着，前面的讨论也都在。**只发 `/readme-master`**。
+
+<p align="center"><img src="assets/skills-illustrations/13-readme-master.png" alt="小黑插入写着「README 项目存档 100%」的存档卡，屏幕亮起「继续项目」。" width="435"></p>
+
+**示例存档节选**
+
+| 要记住什么 | 日语词卡项目 |
+| --- | --- |
+| 目标 | 坐地铁没网时也能背单词。 |
+| 已定 | 免登录，词库留在本机。 |
+| 文件 | `index.html` 打开练习页，`cards.js` 管出词顺序。 |
+| 已测 | 能翻卡。选了「再练一次」的词却没回来。 |
+| 下一步 | 查 `cards.js`，让这个词回到队尾。 |
+
+**换个 AI，告诉它「先读 README，再接着做」。**
+
+> 我先看 `cards.js`。用猫、狗、鸟试一下，把猫放回队尾，接下来应该看到狗、鸟、猫。我会断网再试，保留免登录的做法。
+
+<details>
+<summary>再看一个例子 · 第 2 天怎么更新存档？</summary>
+
+AI 修好了「再练一次」。你自己做了断网测试，只需补上它看不到的结果。
+
+**你发**　`/readme-master` 断网试过了，「再练一次」能把猫排到狗和鸟后面。关掉再开还没试。
+
+> 已定　离线使用，免登录。
+> 已通过　按你的实测，给猫选「再练一次」，断网也能依次看到狗、鸟、猫。
+> 待验证　关掉再打开，还能接着练吗？
+> 下一步　重新打开网页，检查练习顺序。
+
+**新 AI 读档后**
+
+> 新 AI 读完后说「排到队尾已经测过了。我先给猫选『再练一次』，看到狗时关闭网页，再打开看显示哪张卡。结果出来前，先把这项留在待验证里。」
+
+存档里要记全接手需要的信息。源代码和素材仍保存在项目里，接手的 AI 也要能读到。
+
+</details>
+
+也可说「更新项目的 README」
+
+[技能全文](skills/readme-master/SKILL.md) · [文件夹](skills/readme-master/) · [回目录](#skills)
+
+<a name="favorites"></a>
 
 ## 4. GitHub 收藏
 
-- [oil-write](https://github.com/oil-oil/oil-write)　让 AI 采访你，从自己的经历写起。仅收藏。
-- [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)　看看 Ian 怎么把「信任」画成一座桥。原版技能随包安装。
+GitHub 是大家分享项目的地方。下面可以看原作者的做法。标着「仅收藏」的项目不会随技能包安装。
+
+<a name="oil-write"></a>
+
+### 4.1　[oil-write](https://github.com/oil-oil/oil-write) · 让 AI 采访你
+
+**仅收藏**　先聊经历。AI 会沿着你的回答追问细节，记下原话，再跟你确认重点和提纲。
+
+> **你**　我想写一篇明史读后感。有个人我起初很佩服，后来却很失望。
+>
+> **AI**　你读到哪件事，开始对他失望了？
+>
+> **你**　他没替朋友说话。
+>
+> **AI**　书里哪件事让你觉得他会替朋友说话？
+
+<details>
+<summary>再看一个例子 · 写实训复盘</summary>
+
+**你**　想写一段实训复盘。我做的网页自己用着挺顺，同学一上手就卡住了。
+
+**AI**　你同学第一次停下来时，屏幕上有什么？
+
+**你**　他把标题当按钮点了。
+
+**AI**　那个标题长什么样，让他以为能点？
+
+</details>
+
+[读作者的技能原文](https://github.com/oil-oil/oil-write/blob/main/skills/oil-write/SKILL.md) · [回目录](#skills)
+
+<a name="github-ian-xiaohei-illustrations"></a>
+
+### 4.2　[Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) · 小黑配图
+
+**已收进技能包**　手册里的小黑插图就用了 Ian 的方法。下面是他的原图。
+
+**信任桥**　怎样让一个陌生人慢慢相信你？小黑把证据一块块铺在脚下，每多一份，桥就往前长一截。
+
+<p align="center"><img src="skills/ian-xiaohei-illustrations/assets/examples/14-trust-bridge.png" alt="小黑在两座山崖间铺桥，每一块桥板都是一份证据。" width="595"></p>
+
+<details>
+<summary>再看一张 · 想法压机</summary>
+
+小黑把一团想法塞进压机，摇出一把叫「小测试」的钥匙。比如想做背词软件，先做 3 张词卡，看看同桌愿不愿意接着翻。
+
+<p align="center"><img src="skills/ian-xiaohei-illustrations/assets/examples/11-idea-press.png" alt="小黑转动压机，把一团想法压成一把标着「小测试」的钥匙。" width="595"></p>
+
+</details>
+
+[看小黑技能演示](#ian-xiaohei-illustrations) · [读作者的技能原文](https://github.com/helloianneo/ian-xiaohei-illustrations/blob/main/ian-xiaohei-illustrations/SKILL.md) · [回目录](#skills)
+
+<a name="rules"></a>
+
+## 5. 让 AI 按你的习惯做事
+
+[AGENTS.md](AGENTS.md) 记录你希望 AI 平时怎么配合。比如你说「我没头绪」，它会给你几个方向，每个方向都说清第一步怎么试。
+
+安装技能和使用规则是分开的。想在另一个项目用这套规则，把下面这句话发给支持 `AGENTS.md` 的助手。
+
+```text
+把这个仓库里的 AGENTS.md 用到当前项目。
+已有规则时，先给我看合并建议，别覆盖原件。
+https://github.com/hongweiok2021-ai/ai-starter-kit
+```
 
 <details>
 <summary>给 AI 助手看的安装说明</summary>
@@ -102,7 +652,7 @@ python3 skills/install.py --update
 
 没有 Python 3 时，读 `skills/install.py` 里的 `NAMES` 和 `REQUIRED`。先核对 `skills/` 内各目录的 `SKILL.md` 和必需配套文件。缺件时停止并报告路径。只复制缺少的完整技能目录，跳过链接、同名项和异常项。逐项回读核对。更新时也只新增缺少的技能。
 
-报告安装结果和备份位置。提醒用户换个文件夹开新会话，检查技能是否启用。查线上资料需要联网，制作立体图需要 Node.js 20.10 或以上版本。
+报告安装结果和备份位置。提醒用户换个文件夹开新会话，检查技能是否启用。查线上资料需要联网，制作立体图需要 Node.js 20.10 或以上版本。小黑出图需要生图工具。
 
 </details>
 
