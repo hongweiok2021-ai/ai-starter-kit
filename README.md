@@ -1,4 +1,4 @@
-![AI 使用手册 · 把一长串要求，缩成一个词。](assets/preview/cover.png)
+![AI 入门手册 · 我能用 AI 做什么？小黑把书里的草图翻成了网页。](assets/preview/cover.png)
 
 <p align="center">
   <a href="#install"><strong>安装</strong></a> ·
@@ -6,6 +6,8 @@
   <a href="#favorites"><strong>GitHub 收藏</strong></a> ·
   <a href="#rules"><strong>协作规则</strong></a>
 </p>
+
+你可以让 AI 画图讲清一个概念，陪你聊明史读后感，或把背词网页改漂亮。
 
 **什么是技能（Skill）？** 把经常对 AI 说的要求和步骤存起来，下次只要叫出它的名字。
 
@@ -501,8 +503,6 @@ function nextQuestion() {
 **你发**　`/ian-xiaohei-illustrations` 一个技能能把一长串要求缩成一个词。这句怎么配图？
 
 > 把要求写在一条长纸上。小黑踩着纸，把它折进一个 /eli5 键里。
-
-手册封面就用了这个办法。
 
 <p align="center"><img src="assets/skills-illustrations/01-skills.png" alt="小黑把一长串要求折起来，塞进一个写着 /eli5 的按键。" width="465"></p>
 
