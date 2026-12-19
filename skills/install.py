@@ -15,7 +15,7 @@ SOURCE = Path(__file__).resolve().parent
 NAMES = (
     "eli5", "bro", "grill-me", "clean-intent", "sharpen",
     "deep-research", "teach", "anatomy", "reframe", "ui-master",
-    "stop-slop", "readme-master",
+    "stop-slop", "ian-xiaohei-illustrations", "readme-master",
 )
 REQUIRED = {
     "deep-research": ("LICENSE",),
@@ -24,6 +24,19 @@ REQUIRED = {
     "ui-master": ("THIRD_PARTY_NOTICES.md", "licenses/APACHE-2.0.txt",
                   "references/impeccable/craft-floor.md", "scripts/check_ui_craft.py",
                   "scripts/verify_ui_render.py"),
+    "ian-xiaohei-illustrations": (
+        "LICENSE", "NOTICE.md", "agents/openai.yaml",
+        "references/style-dna.md", "references/xiaohei-ip.md",
+        "references/composition-patterns.md", "references/prompt-template.md",
+        "references/qa-checklist.md",
+        *("assets/examples/" + filename for filename in (
+            "01-two-breakpoints.png", "02-minimum-loop.png", "03-sort-by-purpose.png",
+            "04-one-fish-many-uses.png", "05-handoff-path.png", "06-three-sources.png",
+            "07-three-content-jobs.png", "08-handoff-copy-toolbox.png",
+            "09-common-pits-no-title.png", "10-information-well.png", "11-idea-press.png",
+            "12-content-fermentation.png", "13-system-bearing.png", "14-trust-bridge.png",
+        )),
+    ),
 }
 
 

@@ -55,8 +55,8 @@ nav button[aria-pressed=true] small{background:var(--pale)}
 #basics dl{display:grid;grid-template-columns:max-content 1fr;align-items:baseline;margin:0 0 14px;gap:5px 15px;font-size:15px}
 #basics dt{font-weight:600;color:var(--sub)}
 #basics dd{margin:0;overflow-wrap:anywhere}
-#basics code{font-size:15px;font-weight:600;color:var(--blue);white-space:nowrap}
-#basics .short{display:inline-flex;gap:12px;align-items:center;vertical-align:middle;margin-left:12px}
+#basics code{font-size:15px;font-weight:600;color:var(--blue);overflow-wrap:anywhere}
+#basics .short{display:inline-flex;max-width:calc(100% - 12px);gap:12px;align-items:center;vertical-align:middle;margin-left:12px}
 #basics .short svg{width:34px;stroke:#5976a6;stroke-width:1.6;stroke-linecap:round;fill:none}
 #basics .short code{padding:0 8px;background:#eaf1ff;border-radius:4px}
 main.wrap{display:grid;grid-template-columns:342px minmax(0,1fr);gap:36px;align-items:start;padding-block:16px 24px}
@@ -70,6 +70,9 @@ aside{min-width:0}
 .group+.group{margin-top:20px}
 .row{display:grid;align-items:center;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;text-align:left;width:100%;padding:0 14px;min-height:48px;border:1px solid transparent;border-radius:9px;font-size:15px;font-weight:540;transition:background-color .12s}
 .row code{font-size:13px;color:var(--sub);font-weight:450}
+.row.stacked{grid-template-columns:22px minmax(0,1fr);row-gap:0;padding-block:6px}
+.row.stacked .icon{grid-row:span 2}
+.row.stacked code{overflow-wrap:anywhere}
 .row .icon{color:var(--sub)}
 .row[aria-pressed=true]{background:#e3ecff;color:#1544b4;border-color:#d3e1ff;font-weight:650}
 .row[aria-pressed=true] code,.row[aria-pressed=true] .icon{color:inherit}
@@ -77,7 +80,7 @@ aside{min-width:0}
 #reader{position:sticky;top:22px;min-width:0;border-radius:18px;border:1px solid var(--rule);background:var(--paper);overflow:hidden}
 .cover{padding:23px 32px 20px;background:#eef4ff;border-bottom:1px solid #dce6f7}
 .cover h2{display:flex;align-items:center;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;font-size:24px;font-weight:670;letter-spacing:-.5px}
-.cover h2 code{font:600 18px/1.4 var(--mono);color:var(--blue);letter-spacing:0}
+.cover h2 code{font:600 18px/1.4 var(--mono);color:var(--blue);letter-spacing:0;overflow-wrap:anywhere}
 #art{width:96px;height:auto;display:none}
 .body{padding:0 32px 20px}
 h3{font-size:18px;font-weight:640}
@@ -98,7 +101,7 @@ h3{font-size:18px;font-weight:640}
 @media(max-width:1000px){#full .filename{display:none}}
 .prompt{margin:6px 0 16px;border:1px solid #d6dfec;border-radius:12px;padding:4px 16px 13px;background:#f8faff}
 #demoNote{font-size:13px;color:var(--sub);font-weight:440;margin-left:10px;white-space:nowrap}
-#sample code{background:#e5eeff;padding:3px 5px;border-radius:5px;white-space:nowrap}
+#sample code{background:#e5eeff;padding:3px 5px;border-radius:5px;white-space:normal;box-decoration-break:clone}
 mark{background:#e1edff;color:#1647b2;border-radius:3px;font-weight:600}
 #next:empty,.bottom:has(#tip:empty){display:none}
 #copy:not([data-done]):hover,#copyInstall:hover{text-decoration:underline}
@@ -180,6 +183,9 @@ mark{background:#e1edff;color:#1647b2;border-radius:3px;font-weight:600}
  .example:has(#scene:not([hidden])){display:grid;grid-template-columns:minmax(0,1fr) 43%;gap:22px;align-items:center}
  #scene{margin:6px 0 0}
 }
+.example:has(#scene.featured){display:block}
+#scene.featured{max-width:100%;margin:10px auto 0}
+#scene.featured a{display:block;cursor:zoom-in}
 #nextTitle{color:var(--blue);font-size:16px;font-weight:620}
 .choices,.stage{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
 .choices button,.stage button{display:inline-flex;justify-content:center;align-items:center;border:1px solid #cbdafa;color:#1943a6;min-height:44px;border-radius:8px;padding:7px 14px;font-size:15px;line-height:1.5;font-weight:570;background:#f2f6ff}
@@ -201,7 +207,7 @@ mark{background:#e1edff;color:#1647b2;border-radius:3px;font-weight:600}
 .link:hover{text-decoration:underline}
 .link .icon{height:15px;width:15px}
 .credit{font-size:12px;color:var(--sub);margin:12px 0 0;text-align:right}
-#reader[data-kind=repo] .cover{background:#f0f1fa;display:grid;grid-template-columns:1fr 100px;align-items:center;gap:12px}
+#reader[data-kind=repo] .cover{background:#f0f1fa;display:grid;grid-template-columns:minmax(0,1fr) 100px;align-items:center;gap:12px}
 #reader[data-kind=repo] .body{padding-top:12px}
 #repoIntro{margin-top:10px;color:#354765}
 #reader[data-kind=repo] .cover h2 code{color:#34376e}
@@ -318,7 +324,7 @@ dialog button{min-width:40px;min-height:40px;display:grid;place-items:center}
      <dl id="rules"></dl>
     </section>
     <p id="repoIntro" hidden></p>
-    <p id="repoHint" class="hint" hidden>GitHub 是大家分享项目的网站。这里存的是链接，安装技能时不会一起装。</p>
+    <p id="repoHint" class="hint" hidden></p>
     <div id="sources" hidden></div>
    </div>
    <svg id="art" aria-hidden="true" viewBox="0 0 140 136">
@@ -338,6 +344,7 @@ dialog button{min-width:40px;min-height:40px;display:grid;place-items:center}
    <div id="full">
     <a id="readFile" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8zm0 0v5h5M9 12h6m-6 4h4"/></svg>查看技能全文</a>
     <a id="readFolder" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h7l2 3h9v12H3zM3 11h18"/></svg>打开技能文件夹</a>
+    <a id="readRepo" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1-1-1Z"/></svg>看作者的原图</a>
     <code id="sourceName" class="filename"></code>
    </div>
    <div class="line">
@@ -388,9 +395,10 @@ dialog button{min-width:40px;min-height:40px;display:grid;place-items:center}
   <p>在 Droid 命令行输入 <code>/skills</code>。点 User 查看个人技能，在 Effective 里看它是否已启用（Enabled）。</p>
   <a href="https://docs.factory.com/harness/skills" rel="noopener noreferrer" target="_blank">Factory 官方说明</a>
  </details>
- <details><summary>查资料和做立体图需要什么？</summary>
+ <details><summary>查资料、做立体图和画插图需要什么？</summary>
   <p><code>/deep-research</code> 查网上的资料需要联网和搜索工具。没有这些工具时，可以把资料交给它对照。</p>
   <p><code>/anatomy</code> 做立体图需要 Node.js 20.10 或更高版本，检查效果用 Chrome 或 Chromium。安装技能时不会安装这些软件。</p>
+  <p>小黑配图需要 AI 能调用生图工具。没有生图工具时，可以先问「这段怎么配图？」拿到画面方案。</p>
  </details>
  <p class="hint">示例可以离线看。点资料链接才会打开外部网页。把示例粘贴到 AI 助手并发送，AI 才会收到。</p>
  <p class="credit">小黑插图 · Ian Xiaohei Illustrations</p>
@@ -487,6 +495,12 @@ const entries=[
   {scene:"12-stop-slop",alt:"小黑擦掉「受益匪浅」，留下「同桌点了三次标题」。",task:"为了提升标题的醒目程度，我将其设置为蓝色。同桌误以为该标题是按钮，对其连续进行了三次点击。此次实训让我受益匪浅。今后我打算仅对可点击的文字使用蓝色。",answer:"我把标题改成蓝色，只想让它显眼点。同桌以为那是个按钮，连点了三次。\n\n下次，我打算把蓝色留给能点的文字。",highlights:["连点了三次","我打算把蓝色留给能点的文字"],choices:[["看看改了哪儿","「对其连续进行了三次点击」改成「连点了三次」。「受益匪浅」删了。最后一句留下来，因为它说清了你下次会怎么做。"]],tip:"去掉 AI 味也要保留原意。「我打算」是你的选择，不能改成别人都得遵守的设计规则。"},
   {task:"读到杨涟列举魏忠贤二十四条罪状时，我心想，这回总成了吧？然而，事情的发展却出乎我的意料。看到魏忠贤依然没有倒台，我又翻回上一页看了一遍，怀疑自己可能遗漏了什么。历史的复杂性值得我们深思。",answer:"读到杨涟列了魏忠贤二十四条罪，我心想，这回总成了吧？\n\n翻过一页，魏忠贤还没倒。我又翻回去看了一遍。是不是漏看了什么？",highlights:["这回总成了吧？","是不是漏看了什么？"],choices:[["为什么留这两句？","前一句是你读到这里时的期待，后一句是你翻回去的原因。换成「历史值得深思」，就听不出你当时在想什么了。"]],tip:"成稿保留了你的疑问。你只是怀疑漏看了，不能写成「果然漏看了一段」。"}
  ]},
+ {id:'ian-xiaohei-illustrations',group:3,icon:'eli5',label:'用小黑给文章配图',intro:'让小黑把一句话演出来',featured:true,
+  request:'读完文章，挑出最值得画的一句。想一个小黑能做的动作，把这句话画成白底手绘插图。检查图里的字有没有写错。',trigger:'给这段话配一张小黑插图。',
+  rules:[['target','挑一句','哪句值得画'],['light','想动作','小黑怎么演'],['eli5','画出来','一张图讲一件事']],result:'手册里的配图',samples:[
+  {scene:'05-clean-intent',alt:'小黑剪掉「嗯」「就是」，留下蓝色的「可能」。',task:'「嗯」「就是」能删，「可能会晚到」里的「可能」得留着。画一张。',answer:'小黑拿起剪刀，把「嗯」「就是」剪了下来。剪到「可能」时，他停手了。',highlights:['停手了'],tip:'剪掉「可能」，就成了一定会晚到。这里展示手册已有的插图。自己画需要 AI 能调用生图工具。'},
+  {scene:'01-skills',alt:'小黑把一长串要求折起来，塞进一个写着 /eli5 的按键。',task:'一个技能能把一长串要求缩成一个词。这句怎么配图？',result:'配图方案',answer:'把要求写在一条长纸上。小黑踩着纸，把它折进一个 /eli5 键里。',highlights:['折进一个 /eli5 键'],tip:'问「怎么配图」可以先拿到方案。下图是手册已有的插图，想按方案出图时再说「画出来」。'}
+ ]},
  {id:'readme-master',group:3,icon:'pen',label:"给项目存个档",intro:"README 是项目的存档，换个 AI 也能继续",
   request:"核对原件，把目标、约定、文件位置、做法和进度记进 README.md。检查没有旧聊天时，另一个 AI 能否接上。",trigger:"更新项目的 README。",
   rules:[["target","核对原件","目标和约定"],["pen","存档","文件、做法、进度"],["result","读档","接着上次做"]],result:"示例项目 · README.md 节选",samples:[
@@ -496,6 +510,11 @@ const entries=[
  {id:'oil-write',group:4,label:'采访式写作',url:'https://github.com/oil-oil/oil-write',source:'/blob/main/skills/oil-write/SKILL.md',intro:'你讲自己的经历，AI 顺着细节采访你。谈清楚后，再用你的原话整理提纲和文章。',result:'AI 采访你',samples:[
   {task:'我想写一篇明史读后感。有个人我起初很佩服，后来却很失望。',answer:'你读到哪件事，开始对他失望了？',choices:[['我说“他没替朋友说话”','书里哪件事让你觉得他会替朋友说话？']],tip:'这是采访方式的示例。项目仅收藏，未安装。使用原技能时，它会把回答记进本地底稿。'},
   {task:'想写一段实训复盘。我做的网页自己用着挺顺，同学一上手就卡住了。',answer:'你同学第一次停下来时，屏幕上有什么？',choices:[['我说“他把标题当按钮点了”','那个标题长什么样，让他以为能点？']],tip:'这里演示它如何追问细节。原技能还会请你确认文章重点和提纲。'}
+ ]},
+ {id:'github-ian-xiaohei-illustrations',group:4,skill:'ian-xiaohei-illustrations',label:'小黑配图 · Ian',url:'https://github.com/helloianneo/ian-xiaohei-illustrations',source:'/blob/main/ian-xiaohei-illustrations/SKILL.md',
+  intro:'这本手册里的小黑插图就用了 Ian 的方法。看看他怎么把「信任」画成一座桥，把「想法」画成一团纸。',tryTitle:'Ian 的原图',inputTitle:'图里讲的事',result:'看看小黑在做什么',samples:[
+  {artwork:'14-trust-bridge',alt:'小黑在两座山崖间铺桥，每一块桥板都是一份证据。',task:'怎样让一个陌生人慢慢相信你？',answer:'小黑把做过的事一件件摆出来。每多一份证据，脚下的桥就往前长一截。',tip:'Ian 原图《信任桥》。点图可以放大，看桥板上都写了什么。'},
+  {artwork:'11-idea-press',alt:'小黑转动压机，把一团想法压成一把标着「小测试」的钥匙。',task:'脑子里只有个模糊的想法，怎么知道有没有人愿意试？',answer:'小黑把一团想法塞进压机，摇出一把叫「小测试」的钥匙。',tip:'Ian 原图《想法压机》。比如想做背词软件，先做 3 张词卡，看看同桌愿不愿意接着翻。'}
  ]}
 ];
 const byId=id=>document.getElementById(id);
@@ -503,6 +522,8 @@ const small=matchMedia('(max-width:790px)');
 let current=entries[0], lastSkill=current, example=0, timeout, version=0;
 const reader=byId('reader'), buttons=new Map();
 const repo=e=>Boolean(e.url);
+const displayName=e=>e.skill||e.id;
+let lastRepo=entries.find(repo);
 byId('skillCount').textContent=entries.filter(e=>!repo(e)).length;
 byId('repoCount').textContent=entries.filter(repo).length;
 groups.forEach((name,index)=>{
@@ -512,11 +533,11 @@ groups.forEach((name,index)=>{
   byId('catalog').append(group);
   entries.filter(e=>e.group===index).forEach(e=>{
     const button=document.createElement('button');
-    button.className='row';
+    button.className=displayName(e).length>18?'row stacked':'row';
     button.id='pick-'+e.id;
     button.setAttribute('aria-controls','reader');
     button.title=e.intro;
-    button.innerHTML='<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[repo(e)?'bookmark':(e.icon||e.id)]+'"/></svg><span>'+e.label+'</span><code>'+(repo(e)?'':'/')+e.id+'</code>';
+    button.innerHTML='<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[repo(e)?'bookmark':(e.icon||e.id)]+'"/></svg><span>'+e.label+'</span><code>'+(repo(e)?'':'/')+displayName(e)+'</code>';
     button.onclick=()=>choose(e,true);
     group.append(button);
     buttons.set(e.id,button);
@@ -526,7 +547,7 @@ function place(expanded=false){
   const open=small.matches&&expanded===true;
   byId('catalog').hidden=small.matches&&!open;
   byId('menu').setAttribute('aria-expanded',String(open));
-  byId('switchLabel').firstChild.textContent=open?'收起目录':'换个技能';
+  byId('switchLabel').firstChild.textContent=open?'收起目录':repo(current)?'换个项目':'换个技能';
 }
 function toggleMenu(){
   const open=byId('catalog').hidden;
@@ -578,6 +599,10 @@ function showSkill(item){
     rules.append(row);
   }
   const folder='./skills/'+encodeURIComponent(item.id)+'/';
+  const project=entries.find(e=>e.skill===item.id);
+  byId('readRepo').hidden=!project;
+  if(project)byId('readRepo').href='#'+project.id;
+  byId('sourceName').hidden=Boolean(project);
   byId('sourceName').textContent=item.id+'/SKILL.md';
   const online=location.hostname==='hongweiok2021-ai.github.io';
   const github='https://github.com/hongweiok2021-ai/ai-starter-kit/';
@@ -867,12 +892,22 @@ function showDemo(data){
 function showScene(data){
   const scene=byId('scene');
   scene.replaceChildren();
-  scene.hidden=!data.scene;
-  if(!data.scene)return;
+  scene.hidden=!(data.scene||data.artwork);
+  const featured=Boolean(data.artwork||current.featured);
+  scene.classList.toggle('featured',featured);
+  if(scene.hidden)return;
   const image=new Image(1672,941);
   image.alt=data.alt;
-  image.src='./assets/skills-illustrations/'+data.scene+'.png';
-  if(data.demo==='circle'){
+  image.src=data.artwork?'./skills/'+current.skill+'/assets/examples/'+data.artwork+'.png':'./assets/skills-illustrations/'+data.scene+'.png';
+  if(featured){
+    const link=document.createElement('a');
+    link.href=image.src;
+    link.target='_blank';
+    link.rel='noopener';
+    link.title='打开原图';
+    link.append(image);
+    scene.append(link);
+  }else if(data.demo==='circle'){
     const button=document.createElement('button');
     button.title='点插图，切换下方蓝圆的大小';
     button.setAttribute('aria-label',button.title);
@@ -925,33 +960,37 @@ function choose(item,scroll){
   if(current!==item)example=0;
   current=item;
   const isRepo=repo(item);
-  if(!isRepo)lastSkill=item;
+  if(isRepo)lastRepo=item;
+  else lastSkill=item;
   for(const [key,b] of buttons)pressed(b,key===item.id);
   pressed(byId('showSkills'),!isRepo);
   pressed(byId('showRepos'),isRepo);
   reader.dataset.kind=isRepo?'repo':'skill';
-  byId('name').textContent=(isRepo?'':'/')+item.id;
+  byId('name').textContent=(isRepo?'':'/')+displayName(item);
   byId('situation').textContent=item.label;
   byId('basics').hidden=isRepo;
   byId('intro').textContent=isRepo?item.label:item.intro;
   byId('repoHint').hidden=byId('repoIntro').hidden=!isRepo;
   byId('repoIntro').textContent=isRepo?item.intro:'';
+  byId('repoHint').textContent=item.skill?'技能包已包含原版技能。生成新图片需要 AI 能调用生图工具。':'GitHub 是大家分享项目的网站。这里只收藏了链接，安装技能包时会跳过它。';
   byId('symbol').innerHTML='<path d="'+icons[isRepo?'bookmark':(item.icon||item.id)]+'"/>';
-  byId('tryTitle').textContent=isRepo?'采访演示':'功能演示';
-  byId('inputTitle').textContent=isRepo?'你想写':'你只需输入';
+  byId('tryTitle').textContent=item.tryTitle||(isRepo?'采访演示':'功能演示');
+  byId('inputTitle').textContent=item.inputTitle||(isRepo?'你想写':'你只需输入');
   showSkill(item);
   const sources=byId('sources');
   sources.replaceChildren();
   sources.hidden=!isRepo;
   const links=[['查看 GitHub 项目','']];
   if(item.source)links.push(['读技能原文',item.source]);
+  if(item.skill)links.push(['看技能演示','#'+item.skill]);
   if(isRepo)for(const [label,path] of links){
     const link=document.createElement('a');
     link.className='link';
-    link.href=item.url+path;
-    link.target='_blank';
+    const local=path.startsWith('#');
+    link.href=local?path:item.url+path;
+    if(!local)link.target='_blank';
     link.rel='noreferrer noopener';
-    link.innerHTML=label+'<svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M5 19 19 5H7m12 0v12"/></svg>';
+    link.innerHTML=label+(local?'':'<svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M5 19 19 5H7m12 0v12"/></svg>');
     sources.append(link);
   }
   showExample();
@@ -992,7 +1031,10 @@ for(const [button,label,manual,,target] of copyTargets)byId(button).onclick=asyn
   timeout=setTimeout(resetCopy,1800);
 };
 byId('swap').onclick=()=>{example=(example+1)%current.samples.length;showExample()};
-byId('showRepos').onclick=()=>choose(entries.find(repo),true);
+byId('showRepos').onclick=()=>{
+  if(small.matches&&repo(current))toggleMenu();
+  else choose(lastRepo,true);
+};
 byId('showSkills').onclick=()=>{
   if(small.matches&&!repo(current))toggleMenu();
   else choose(lastSkill,true);

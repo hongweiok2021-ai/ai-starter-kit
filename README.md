@@ -72,7 +72,15 @@ AI 已经知道你在做什么时，只输入技能名就行。开始新话题�
 | 把一个想法问透，把散乱的话理顺，把问题问深 | [/grill-me](https://hongweiok2021-ai.github.io/ai-starter-kit/#grill-me) · [/clean-intent](https://hongweiok2021-ai.github.io/ai-starter-kit/#clean-intent) · [/sharpen](https://hongweiok2021-ai.github.io/ai-starter-kit/#sharpen) |
 | 查原文、读懂作品、做可操作的立体图 | [/deep-research](https://hongweiok2021-ai.github.io/ai-starter-kit/#deep-research) · [/teach](https://hongweiok2021-ai.github.io/ai-starter-kit/#teach) · [/anatomy](https://hongweiok2021-ai.github.io/ai-starter-kit/#anatomy) |
 | 用专业词说准要求、打磨界面、去掉文章里的 AI 腔 | [/reframe](https://hongweiok2021-ai.github.io/ai-starter-kit/#reframe) · [/ui-master](https://hongweiok2021-ai.github.io/ai-starter-kit/#ui-master) · [/stop-slop](https://hongweiok2021-ai.github.io/ai-starter-kit/#stop-slop) |
+| 给文章配图，让小黑把一句话演出来 | [/ian-xiaohei-illustrations](https://hongweiok2021-ai.github.io/ai-starter-kit/#ian-xiaohei-illustrations) · [看 Ian 的原图](https://hongweiok2021-ai.github.io/ai-starter-kit/#github-ian-xiaohei-illustrations) |
 | 给项目存档，换个 AI 接着做 | [/readme-master](https://hongweiok2021-ai.github.io/ai-starter-kit/#readme-master) |
+
+小黑配图已收进技能包。问「这段怎么配图？」能拿到画面方案。想直接画出来，AI 助手还得能调用生图工具。
+
+## 4. GitHub 收藏
+
+- [oil-write](https://github.com/oil-oil/oil-write)　让 AI 采访你，从自己的经历写起。仅收藏。
+- [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)　看看 Ian 怎么把「信任」画成一座桥。原版技能随包安装。
 
 <details>
 <summary>给 AI 助手看的安装说明</summary>
@@ -80,7 +88,7 @@ AI 已经知道你在做什么时，只输入技能名就行。开始新话题�
 只有用户要求安装或更新时才操作。浏览手册或试用技能时，不改个人目录。只为当前助手安装，先确认它的个人技能目录。无法确认时先问用户。
 
 1. 下载或更新仓库时，先核对来源和现有工作副本。只做快进更新。遇到本地修改或来源不符时保留原件，另取干净副本。
-2. 先读最新版说明和安装脚本。下载完成后离线安装。只安装清单里的技能，跳过 GitHub 收藏。不运行技能示例，不安装额外依赖，不改模型、密钥、设置或个人规则。
+2. 先读最新版说明和安装脚本。下载完成后离线安装。只安装清单里的技能，不从收藏链接另行下载。不运行技能示例，不安装额外依赖，不改模型、密钥、设置或个人规则。
 3. 初次安装用第 1 条命令。用户要求更新时用第 2 条。只更新本工具有安装记录且本地未改动的技能。
 
 在本地仓库目录执行 [skills/install.py](skills/install.py)。Factory Droid 默认安装到 `~/.factory/skills`。Windows 可把 `python3` 换成 `py -3`。
@@ -107,7 +115,7 @@ python3 skills/install.py --update
 4. deep-research 改编自 [Gemini DemoLab](https://github.com/google-gemini/demolab/tree/main/skills/deep-research)，针对中文资料核对和助手的联网条件做了调整。见 [Apache 2.0 许可](skills/deep-research/LICENSE)。
 5. ui-master 收录 [Impeccable](https://github.com/pbakaus/impeccable) 的设计参考。见[来源、版本及许可](skills/ui-master/THIRD_PARTY_NOTICES.md)。
 6. eli5 参考社区通俗讲解方法，增加离线 HTML 图解。clean-intent 和 readme-master 来自个人技能库。stop-slop 的写作方法来源见[技能原文](skills/stop-slop/SKILL.md)。
-7. 手册插图由 AI 生成，绘图方法参考 [ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)。收藏区只链接外部项目。
+7. [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations/tree/0741fd1a914883e2e3b39233d046310b8ac11193/ian-xiaohei-illustrations) 由 Ian 创作。随包保留[原版技能](skills/ian-xiaohei-illustrations/)、[MIT 许可](skills/ian-xiaohei-illustrations/LICENSE)和[作者说明](skills/ian-xiaohei-illustrations/NOTICE.md)。收藏区展示 Ian 的原图。技能演示用的是手册按这套方法生成的插图。
 
 **pstack**
 
