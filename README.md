@@ -79,24 +79,26 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 ### [/eli5](skills/eli5/SKILL.md) · 把难题画成图解网页
 
-<p align="center"><img src="assets/preview/eli5.gif" alt="蓝圆画出来后，点击让直径从 40 像素变成 80 像素，再点恢复。" width="620"></p>
+<p align="center"><img src="assets/skills-illustrations/02-eli5.png" alt="问「像素是什么」，小黑在图解网页里从爱心上取下一格，指出这一格就是一个像素。" width="520"></p>
 
-想看懂一个概念？AI 会把答案放在网页开头，用大图和例子讲清原因，再给你一个能自己试的办法。保存的网页断网也能打开。
+想看懂一个概念？AI 会做一页能离线打开的网页，用大图和短句讲清楚，再给你一个能自己试的办法。
 
-**你发**　`/eli5` 渲染和交互有什么区别？
+**你发**　`/eli5` 像素是什么？
 
-> 网页把蓝圆画出来，叫**渲染**。你点一下，它就变大，叫**交互**。
+> 看这颗蓝心。把它放大，能看到一格格的小方块。每一格就是这张图里的一个像素。
 
-<details>
-<summary>再看一个例子 · 为什么圆的边缘有小台阶？</summary>
-
-**你发**　`/eli5` 为什么像素越多，圆边看着越平滑？
-
-> 把画面分成小格，每格只能填一种颜色。格子越小，就越能贴近弯曲的圆边。
+**试试看**　画同样大的圆，用 8 × 8 个格子和 32 × 32 个格子，哪边的台阶更小？
 
 <p align="center"><img src="assets/preview/pixels.gif" alt="同样大的圆用 8 × 8 和 32 × 32 个格子来画。格子越小，圆边的台阶越小。" width="390"></p>
 
-[看小黑插图](assets/skills-illustrations/02-eli5.png)
+<details>
+<summary>再看一个例子 · 渲染和交互有什么区别？</summary>
+
+**你发**　`/eli5` 渲染和交互有什么区别？
+
+<p align="center"><img src="assets/preview/eli5.gif" alt="蓝圆画出来后，点击让直径从 40 像素变成 80 像素，再点恢复。" width="620"></p>
+
+> 网页把蓝圆画出来，叫**渲染**。你点一下，它就变大，叫**交互**。
 
 </details>
 
@@ -110,20 +112,22 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 ### [/bro](skills/bro/SKILL.md) · 让 AI 用大白话重讲一遍
 
-<p align="center"><img src="assets/skills-illustrations/03-bro.png" alt="小黑把「尚未同步」翻成「别的设备还看不到」。" width="435"></p>
+<p align="center"><img src="assets/skills-illustrations/03-bro.png" alt="小黑踩下 /bro 键，把保存超时的提示换成「没收到回信，不知道存上没」。" width="520"></p>
 
 AI 会用几句短话重讲上一条回答，保留关键数字、条件和没把握的地方。也能只讲你点名的那一句。
+
+AI 刚说「保存请求超时，写入状态未知」。你回 `/bro`。
+
+> 没收到回信，不知道存上没。
+
+这里的「不知道」很重要。超时后，东西可能已经存好了。
+
+<details>
+<summary>再看一个例子 · 另一台设备怎么看不到？</summary>
 
 AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取最新版本」。你回 `/bro`。
 
 > 你刚改的内容还只在这台设备上。换台设备，暂时看不到新版。
-
-<details>
-<summary>再看一个例子 · 超时就等于没存上吗？</summary>
-
-AI 刚说「保存请求已超时，无法确认数据是否写入成功」。你回 `/bro`。
-
-> 等了太久，没收到回信。东西可能存好了，也可能没存上。
 
 </details>
 
@@ -241,9 +245,11 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 ### [/deep-research](skills/deep-research/SKILL.md) · 对照几份原文，查清哪种说法可信
 
-<p align="center"><img src="assets/skills-illustrations/07-deep-research.png" alt="小黑对照《明史》两处记载，给「漏读关键句」画上红线。" width="435"></p>
+<p align="center"><img src="assets/skills-illustrations/07-deep-research.png" alt="运动会哪天开？小黑对照原海报和延期通知，查到日期已从周五改到周一。" width="520"></p>
 
-看到几种说法，拿不准该信谁？AI 会追到原文，把证据放在结论旁边，指出哪儿还说不准。可以交给它材料，也可以让能联网的助手去查。
+图里的海报写着周五，为什么小黑说周一开？它还查到了学校后来发的延期通知。
+
+碰到不同说法，AI 会对照原文，把证据放在结论旁边，指出哪儿还说不准。可以把材料交给它，也可以让能联网的助手去查。
 
 **你发**　`/deep-research` 杨涟弹劾魏忠贤时，天启皇帝听全了那二十四条罪吗？
 
@@ -278,11 +284,15 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 ### [/teach](skills/teach/SKILL.md) · 看懂这段代码在干什么
 
-<p align="center"><img src="assets/preview/teach.gif" alt="在第 3 张「鸟」点下一张，回到第 1 张「猫」，再翻到狗和鸟。" width="620"></p>
+<p align="center"><img src="assets/skills-illustrations/08-teach.png" alt="小黑掀开答题网页，露出 score++。正是这行代码让分数从 6 变成 7。" width="520"></p>
 
 打开正在做的项目，指给 AI 看你没弄懂的地方。它会沿着一次操作，找到起作用的代码，讲清原理，再教你怎么亲手验证。只讲解，不改文件。
 
-假设你正打开自己做的词卡项目。
+**你发**　`/teach` 答对时，哪行代码让分数从 6 变成了 7？
+
+> 看答对时执行的 `score++`。`score` 存着分数，`++` 让它加 1。试试再答对下一题，分数会变成 8。展开下面的例子就能看到这行代码。
+
+<p align="center"><img src="assets/preview/teach.gif" alt="在第 3 张「鸟」点下一张，回到第 1 张「猫」，再翻到狗和鸟。" width="620"></p>
 
 **你发**　`/teach` 只有 3 张词卡，为什么翻不完？
 
@@ -313,8 +323,6 @@ function nextQuestion() {
   credited = false;
 }
 ```
-
-[看小黑插图](assets/skills-illustrations/08-teach.png)
 
 </details>
 
@@ -361,50 +369,22 @@ function nextQuestion() {
 
 ### [/reframe](skills/reframe/SKILL.md) · 用行家的话说准你的要求
 
-<p align="center"><img src="assets/skills-illustrations/10-reframe.png" alt="小黑用聚光灯把视线引向「开始练习」，示意怎么安排视觉层级。" width="435"></p>
+<p align="center"><img src="assets/skills-illustrations/10-reframe.png" alt="按钮被突然载入的图片挤走。小黑给出专业说法「布局偏移」，把要求改成「先给图片留位置」。" width="520"></p>
 
 你看得出哪里别扭，却不知道叫什么。AI 会对照你的作品，教你辨别相近的专业词，借别的行业的做法，帮你重写要求。
 
-**你发**　`/reframe` 同学先看到头像和打卡天数，找了半天才看到「开始练习」，一找到就点了。
-
-**先分清问题**　他一找到就能点，先查**视觉层级**，也就是哪个东西最先被看见。如果他早就看见了，却不知道能点，再查**意符**，也就是哪些线索告诉人能点。
-
-**借车站的做法**　在乘客要选方向的位置放路标。换到词卡页，就把能直接开始练习的按钮放在视线落点。
-
-**现在可以这样提要求**
-
-> 请调整首页的视觉层级。「开始练习」做成唯一的主按钮，头像和打卡天数放在一起，缩小但保持清晰。请没用过这页的同学试一次，看他能不能直接开始练习。
-
-<details>
-<summary>展开第 1 个例子的 8 个专业词、2 个跨行业做法和出处</summary>
-
-**[版面设计 · 字号](https://www.nngroup.com/articles/principles-visual-design/)**　头条先抓住视线。借它的大小对比，但网页还要让人看得出哪里能点。
-
-**[车站导向 · 路标](https://content.tfl.gov.uk/tfl-interchange-signs-standard.pdf#page=4)**　在乘客要选方向时给出清楚的指引。把入口放在做决定的地方，网页能直接操作，不必再画一支指路箭头。
-
-- [视觉层级 · Visual Hierarchy](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/)　先看到谁。让「开始练习」比打卡天数更醒目。
-- [意符 · Signifier](https://jnd.org/signifiers-not-affordances/)　什么线索让人知道能点。给入口清楚的按钮外形。
-- [主操作 · Main Call to Action](https://design-system.service.gov.uk/components/button/)　这一屏最想让人做什么。只把「开始练习」做成主按钮。
-- [相对大小 · Scale](https://www.nngroup.com/articles/principles-visual-design/)　大小暗示主次。缩小头像，给按钮多留空间。
-- [接近原则 · Proximity](https://www.nngroup.com/articles/gestalt-proximity/)　靠近的内容容易被看成一组。把头像和打卡放一起，与练习区隔开。
-- [标签 · Label](https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html)　从文字能猜到点了会发生什么。用「开始练习」，比「进入」清楚。
-- [颜色的使用 · Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)　别只靠颜色传递信息。换成灰度看，按钮外形也要认得出。
-- [对比度 · Contrast Ratio](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)　文字和底色要容易分辨。弱化打卡数字时，也要能看清。
-
-</details>
-
-<details>
-<summary>再看一个例子 · 图片加载完，按钮突然跳走了</summary>
-
 **你发**　`/reframe` 封面图一出来，「开始」就往下跑，我差点点错。
 
-> 图来得慢，按钮一直没动，先查加载速度。
->
-> 你说的是图一出来，按钮就往下跑。这是布局偏移。先查网页有没有提前给图留位置。
+**先分清问题**　图片来得慢，按钮没动，先查加载速度。图片一出来，按钮就被挤走，这叫**布局偏移**。
+
+**借杂志排版的办法**　照片没送来，编辑先给它留个框，旁边的字就不用搬家。网页也能先给封面留位置。
 
 **改写后的要求**
 
 > 请修复封面加载时的布局偏移。按封面的宽高比预留位置。用慢网试一次，即使图片没加载成功，「开始」也要留在原地。
+
+<details>
+<summary>展开第 1 个例子的 8 个专业词、2 个跨行业做法和出处</summary>
 
 **[杂志排版 · 占位框](https://helpx.adobe.com/ca/indesign/desktop/create-lines-and-shapes/draw-lines-and-shapes/draw-placeholder-shapes.html)**　先画图框，等照片送来再放进去，正文就不用挪。手机屏幕宽窄不同，框高要跟着宽度算。
 
@@ -418,6 +398,34 @@ function nextQuestion() {
 - [布局偏移轨道 · Layout Shifts Track](https://developer.chrome.com/docs/devtools/performance/reference)　在浏览器的性能记录里找发生跳动的时刻，检查究竟是哪块内容挤了按钮。
 - [图片适配 · object-fit](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit)　图片和框比例不同时，决定留白还是裁切。先留好框，再选显示方式。
 - [累积布局偏移 · Cumulative Layout Shift](https://web.dev/articles/cls)　衡量一段时间内意外跳动的程度。可以对比改前和改后，还要单独看按钮是否移位。
+
+</details>
+
+<details>
+<summary>再看一个例子 · 同学找了半天才看见「开始练习」</summary>
+
+**你发**　`/reframe` 同学先看到头像和打卡天数，找了半天才看到「开始练习」，一找到就点了。
+
+**先分清问题**　他一找到就能点，先查**视觉层级**，也就是哪个东西最先被看见。如果他早就看见了，却不知道能点，再查**意符**，也就是哪些线索告诉人能点。
+
+**借车站的做法**　在乘客要选方向的位置放路标。换到词卡页，就把能直接开始练习的按钮放在视线落点。
+
+**现在可以这样提要求**
+
+> 请调整首页的视觉层级。「开始练习」做成唯一的主按钮，头像和打卡天数放在一起，缩小但保持清晰。请没用过这页的同学试一次，看他能不能直接开始练习。
+
+**[版面设计 · 字号](https://www.nngroup.com/articles/principles-visual-design/)**　头条先抓住视线。借它的大小对比，但网页还要让人看得出哪里能点。
+
+**[车站导向 · 路标](https://content.tfl.gov.uk/tfl-interchange-signs-standard.pdf#page=4)**　在乘客要选方向时给出清楚的指引。把入口放在做决定的地方，网页能直接操作，不必再画一支指路箭头。
+
+- [视觉层级 · Visual Hierarchy](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/)　先看到谁。让「开始练习」比打卡天数更醒目。
+- [意符 · Signifier](https://jnd.org/signifiers-not-affordances/)　什么线索让人知道能点。给入口清楚的按钮外形。
+- [主操作 · Main Call to Action](https://design-system.service.gov.uk/components/button/)　这一屏最想让人做什么。只把「开始练习」做成主按钮。
+- [相对大小 · Scale](https://www.nngroup.com/articles/principles-visual-design/)　大小暗示主次。缩小头像，给按钮多留空间。
+- [接近原则 · Proximity](https://www.nngroup.com/articles/gestalt-proximity/)　靠近的内容容易被看成一组。把头像和打卡放一起，与练习区隔开。
+- [标签 · Label](https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html)　从文字能猜到点了会发生什么。用「开始练习」，比「进入」清楚。
+- [颜色的使用 · Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)　别只靠颜色传递信息。换成灰度看，按钮外形也要认得出。
+- [对比度 · Contrast Ratio](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)　文字和底色要容易分辨。弱化打卡数字时，也要能看清。
 
 </details>
 
@@ -462,17 +470,15 @@ function nextQuestion() {
 
 ### [/stop-slop](skills/stop-slop/SKILL.md) · 去掉文章里的 AI 腔
 
-<p align="center"><img src="assets/skills-illustrations/12-stop-slop.png" alt="小黑擦掉「受益匪浅」，留下「同桌点了三次标题」。" width="435"></p>
+<p align="center"><img src="assets/skills-illustrations/12-stop-slop.png" alt="小黑骑着车说「我终于会骑车了！」，把「掌握了自行车骑行技能」换成了平时说的话。" width="520"></p>
 
 把写好的段落交给它。AI 会删掉套话，把绕口的句子写直，保留你看到的事、自己的判断和还没想明白的地方。
 
-**你发**　`/stop-slop` 为了提升标题的醒目程度，我将其设置为蓝色。同桌误以为该标题是按钮，对其连续进行了三次点击。此次实训让我受益匪浅。今后我打算仅对可点击的文字使用蓝色。
+**你发**　`/stop-slop` 我终于掌握了自行车骑行技能。
 
-> 我把标题改成蓝色，只想让它显眼点。同桌以为那是个按钮，连点了三次。
->
-> 下次，我打算把蓝色留给能点的文字。
+> 我终于会骑车了！
 
-**为什么留着「我打算」？** 那是你做的决定，改成「我们应该」就变成在教别人了。
+**为什么留着「终于」？** 「终于」里有总算学会的那股高兴劲儿。删了就听不出来了。
 
 <details>
 <summary>再看一个例子 · 明史读后感里的疑问</summary>
@@ -578,17 +584,17 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 ### [/in-your-own-words](skills/in-your-own-words/SKILL.md) · 让 AI 复述你的目标，听听它懂没懂
 
-<p align="center"><img src="assets/skills-illustrations/14-in-your-own-words.png" alt="你说看见猫想不起词，小黑问你是不是想练看图说词。" width="435"></p>
+<p align="center"><img src="assets/skills-illustrations/14-in-your-own-words.png" alt="学生说教室没网又要演示网页，小黑复述目标「你想让网页离线也能用，对吗？」" width="520"></p>
 
 担心 AI 会错意？让它用自己的话说出**你遇到了什么问题、想要什么结果**。动手前，先听听它理解得对不对。
 
-你刚说「我背日语的时候，看着『ねこ』知道是猫。可一看到猫的图，脑子里就空了。词卡能不能换个练法？」
+你刚说「明天要给同学演示网页，可教室里没网。」
 
 **只发 `/in-your-own-words`**
 
-> 你看到日语能认出来，看到图片却想不起日语。我猜你想练的是看图说出日语，对吗？
+> 你担心演示时网页打不开。你想让它断网也能用，对吗？
 
-如果你想练的是**写出来**，这时就能纠正它。想让 AI 帮你整理成能发给别人的话，用 [`/clean-intent`](#clean-intent)。
+如果你想的是录段视频到教室里放，这时就能告诉它。要是它理解对了，接着看 [`/your-call`](#your-call)。
 
 <details>
 <summary>再看一个例子 · 和整理口述有什么区别？</summary>
@@ -610,17 +616,17 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 ### [/your-call](skills/your-call/SKILL.md) · 让 AI 拿主意并做完
 
-<p align="center"><img src="assets/skills-illustrations/15-your-call.png" alt="小黑自己验证修复效果。连按 3 次，记分牌上只有 1 分。" width="435"></p>
+<p align="center"><img src="assets/skills-illustrations/15-your-call.png" alt="你说「办法你定」，小黑把图片存到本机，断网后亲自验证网页能用。" width="520"></p>
 
 你定好目标后，能撤回、有把握的事交给 AI 选办法、做完、自测。遇到删原件这样的风险，或两种做法各有代价、只有你能选时，它会停下来问你。
 
-你让 AI 修复小测重复加分。它问「把按钮锁住，还是记住这题已经给过分了？」
+接着[上一段对话](#in-your-own-words)，你已经确定要让网页在没网的教室里也能用。
 
 **只发 `/your-call`**
 
-> 我让每道题只记一次分。第一题连点 3 次，还是 1 分。答对第二题，总分变成 2 分。
+> 我发现图片原来要从网上加载，就把它们存到项目里，改成从本机读取。断网后重新打开网页，图片都能看到。
 
-**你定怎么算分，AI 选做法并验证。**
+**你定的是「断网能用」，怎么改、怎么试交给 AI。**
 
 <details>
 <summary>再看一个例子 · 哪些事还得问你？</summary>
@@ -643,9 +649,9 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 ### [/max](skills/max/SKILL.md) · 让 AI 挑战极限，提速 100 倍或把步骤减半
 
-<p align="center"><img src="assets/skills-illustrations/16-max.png" alt="左边每次翻卡都重画整叠，右边小黑保留一张卡，只换里面的字。" width="435"></p>
+<p align="center"><img src="assets/skills-illustrations/16-max.png" alt="同样的起点和终点，小黑尝试穿山直达。挑战快 100 倍，示例中实测更新卡片的速度约为原来的 9 倍。" width="520"></p>
 
-小修小改没用？让 AI 跳出原来的做法，想想哪一步能整个省掉。成本不能加，功能不能少。**100 倍是挑战目标，能快多少要实测。**
+终点没变，小黑把翻山路改成了直路。用 `/max` 时，AI 也会重新想办法，看看哪一步能整个省掉。成本不能加，功能不能少。**100 倍是挑战目标，图里的 9 倍来自下面这次词卡实验。**
 
 **你发**　`/max` 词库一大，翻到下一张就卡。
 
@@ -681,7 +687,7 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 ### [/ketchup](skills/ketchup/SKILL.md) · 看进展，找出要我定的事
 
-<p align="center"><img src="assets/skills-illustrations/17-ketchup.png" alt="小黑从长长的对话里抽出等你决定的一件事。错词隔几张再练？" width="435"></p>
+<p align="center"><img src="assets/skills-illustrations/17-ketchup.png" alt="学生回来问进展。小黑指着简报，计分正常、断网能用，错词隔几张再练还等他决定。" width="520"></p>
 
 聊天已经刷了好几屏？AI 会从你上次发言往后查，把变化画成码图。所有还等你决定的事，连同建议和理由，也会一起列出来。
 
@@ -724,9 +730,11 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 ### [/ascii-board](skills/ascii-board/SKILL.md) · 把答案画给你看
 
-<p align="center"><img src="assets/skills-illustrations/18-ascii-board.png" alt="小黑用井号拼出动物和食物两组词的练习进度。" width="435"></p>
+<p align="center"><img src="assets/skills-illustrations/18-ascii-board.png" alt="小黑把长回答理成树状码图。想听白话选 /bro，想看图解选 /eli5。" width="520"></p>
 
-不管问什么，都可以在问题前加 `/ascii-board`。AI 会直接在聊天里用文字和符号画出重点，这就叫**码图**。已经有一大段回答？只回 `/ascii-board` 就行。
+不管问什么，都可以在问题前加 `/ascii-board`。AI 会直接在聊天里用文字和符号画出重点，这就叫**码图**。像上图，一大段解释变成两条路，想听白话用 [`/bro`](#bro)，想看图解用 [`/eli5`](#eli5)。
+
+已经有一大段回答？只回 `/ascii-board` 就行。
 
 **常用搭配**　[`/ketchup`](#ketchup) 找出你错过的进展和要做的选择，`/ascii-board` 把它们画出来。只发 `/ketchup` 就够了。
 
