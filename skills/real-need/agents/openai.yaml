@@ -1,0 +1,7 @@
+interface:
+  display_name: "real-need（本质需求）"
+  short_description: "穿透字面需求挖本质，站在真实最终使用者视角给出更优解法与贴心交互方案"
+  default_prompt: "用 $real-need 先用自己的话挖清真需求与真实使用者，再用第一性原理对比字面方案与更优解，并站在最终使用者的真实处境给出贴心设计与交互方案，等我拍板后再动手。"
+
+policy:
+  allow_implicit_invocation: true

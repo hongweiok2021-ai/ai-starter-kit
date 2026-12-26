@@ -16,11 +16,12 @@ NAMES = (
     "eli5", "bro", "grill-me", "clean-intent", "sharpen",
     "deep-research", "teach", "anatomy", "reframe", "ui-master",
     "stop-slop", "ian-xiaohei-illustrations", "readme-master",
-    "in-your-own-words", "your-call", "max", "ascii-board", "ketchup",
+    "real-need", "in-your-own-words", "you-decide", "max", "ascii-board", "ketchup",
 )
 REQUIRED = {
     "in-your-own-words": ("agents/openai.yaml",),
-    "your-call": ("agents/openai.yaml",),
+    "real-need": ("agents/openai.yaml",),
+    "you-decide": ("agents/openai.yaml",),
     "max": ("agents/openai.yaml",),
     "ascii-board": ("agents/openai.yaml", "references/templates.md", "scripts/check_ascii_board.py"),
     "ketchup": ("agents/openai.yaml",),
@@ -149,6 +150,30 @@ def install_one(folder, source, state, update):
     return "新增", ""
 
 
+def archive_old_name(base, state, ready):
+    """新版和调用方就绪后，只移走本工具安装且未经改动的旧版。"""
+    old = base / "your-call"
+    record = state / "your-call.json"
+    if not old.exists() and not old.is_symlink():
+        return True
+    if not {"you-decide", "max"} <= ready:
+        print("旧版保留  /your-call  请先核对 /you-decide 和 /max")
+        return False
+    if (linked(old) or not old.is_dir() or not record.is_file() or linked(record)
+            or fingerprint(files(old)) != json.loads(record.read_text(encoding="utf-8"))):
+        print("旧版保留  /your-call  无法确认是本工具安装且未改动的版本")
+        return False
+    backup = Path(tempfile.mkdtemp(prefix="your-call-", dir=state))
+    old.rename(backup / "backup")
+    try:
+        record.rename(backup / record.name)
+    except OSError:
+        (backup / "backup").rename(old)
+        raise
+    print(f"更名备份  /your-call → /you-decide  {backup / 'backup'}")
+    return True
+
+
 def main():
     parser = argparse.ArgumentParser(description="安装 AI 入门包，保留手工改动")
     parser.add_argument("--skills-dir", type=Path, default=Path.home()/".factory"/"skills",
@@ -171,16 +196,25 @@ def main():
 
     print(f"个人技能目录 {base}")
     counts = {"新增": 0, "已更新": 0, "已有一致": 0, "同名保留": 0, "失败": 0}
+    ready = set()
     for name, source in pack.items():
         try:
             status, note = install_one(base / name, source, state, args.update)
         except (OSError, ValueError) as error:
             status, note = "失败", str(error)
         counts[status] += 1
+        if status in {"新增", "已更新", "已有一致"}:
+            ready.add(name)
         print(f"{status}  /{name}  {note}".rstrip())
+    try:
+        if args.update and not archive_old_name(base, state, ready):
+            counts["旧版保留"] = 1
+    except (OSError, ValueError) as error:
+        print(f"旧版备份失败  /your-call  {error}", file=sys.stderr)
+        counts["失败"] += 1
     print("，".join(f"{tag} {count}" for tag, count in counts.items()))
     print("请在其他文件夹开新会话，检查技能是否已启用。")
-    return 1 if counts["失败"] else 2 if counts["同名保留"] else 0
+    return 1 if counts["失败"] else 2 if counts["同名保留"] or counts.get("旧版保留") else 0
 
 
 if __name__ == "__main__":

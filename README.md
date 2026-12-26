@@ -38,6 +38,8 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 安装工具会备份要更新的旧版。自己改过的技能和原来就有的同名技能都会保留。
 
+`/your-call` 已改名为 [`/you-decide`](#you-decide)。更新成功后，安装工具会把旧版移到备份里。没有安装记录或自己改过的旧版会留在原处。
+
 - 已经下载了整个文件夹？用 AI 打开它，发「帮我安装这套技能」。
 - 在 Droid 命令行输入 `/skills`，在 User 找个人技能，在 Effective 看它是否已启用。[查看官方说明](https://docs.factory.com/harness/skills)
 - 离线阅读时保留整个文件夹，用支持 Markdown 预览的编辑器打开 `README.md`。
@@ -65,8 +67,9 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 | [`/stop-slop`](#stop-slop) | 去 AI 味 |
 | [`/ian-xiaohei-illustrations`](#ian-xiaohei-illustrations) | 小黑配图 |
 | [`/readme-master`](#readme-master) | 项目存档 |
+| [`/real-need`](#real-need) | 找准需求 |
 | [`/in-your-own-words`](#in-your-own-words) | 复述目标 |
-| [`/your-call`](#your-call) | 自主执行 |
+| [`/you-decide`](#you-decide) | 自主执行 |
 | [`/max`](#max) | 大幅提速 |
 | [`/ketchup`](#ketchup) | 补看进展 |
 | [`/ascii-board`](#ascii-board) | 画图回答 |
@@ -580,6 +583,43 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 ---
 
+<a name="real-need"></a>
+
+### [/real-need](skills/real-need/SKILL.md) · 弄清用户到底需要什么
+
+<p align="center"><img src="assets/skills-illustrations/19-real-need.png" alt="你想给课表加搜索框。抱着书赶路的同学想知道下节课在哪，小黑直接亮出「302 教室」。" width="520"></p>
+
+你想加一个功能。AI 会先弄清**谁在用、当时遇到了什么麻烦**，再比较你的办法和其他做法。默认先给建议，等你选好再动手。
+
+**你发**　`/real-need` 给课表加个搜索框。
+
+> **AI**　同学一般在什么时候查课表？最想查什么？
+
+**你说**　下课换教室，大家抱着书赶路，老问下节课去哪儿。
+
+> **AI**　他们想一眼看到教室号。用搜索框还得腾出手打字，我建议打开课表就显示下一节课。
+>
+> 1. 按上课时间自动选出下一节，省得翻整周课表。
+> 2. 把「302 教室」写大，课程名和上课时间放在下面。
+> 3. 最后一节课结束后，显示「今天没课了」，免得有人跑去明天的教室。
+>
+> 按这个办法做吗？
+
+<details>
+<summary>换个人用，搜索框还有用吗？</summary>
+
+**你说**　老师要查这周哪几个班在 302 上课。
+
+> **AI**　那就保留搜索框。老师输入「302」，能一次看到这周在这里上课的班级和时间。只显示下一节就不够了。
+
+</details>
+
+想听 AI 复述你的意思，用 [`/in-your-own-words`](#in-your-own-words)。想让它帮你判断办法合不合适，用 `/real-need`。
+
+[技能全文](skills/real-need/SKILL.md) · [文件夹](skills/real-need/) · [回目录](#skills)
+
+---
+
 <a name="in-your-own-words"></a>
 
 ### [/in-your-own-words](skills/in-your-own-words/SKILL.md) · 让 AI 复述你的目标，听听它懂没懂
@@ -594,7 +634,7 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 > 你担心演示时网页打不开。你想让它断网也能用，对吗？
 
-如果你想的是录段视频到教室里放，这时就能告诉它。要是它理解对了，接着看 [`/your-call`](#your-call)。
+如果你想的是录段视频到教室里放，这时就能告诉它。要是它理解对了，接着看 [`/you-decide`](#you-decide)。
 
 <details>
 <summary>再看一个例子 · 和整理口述有什么区别？</summary>
@@ -613,16 +653,17 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 ---
 
 <a name="your-call"></a>
+<a name="you-decide"></a>
 
-### [/your-call](skills/your-call/SKILL.md) · 让 AI 拿主意并做完
+### [/you-decide](skills/you-decide/SKILL.md) · 让 AI 拿主意并做完
 
-<p align="center"><img src="assets/skills-illustrations/15-your-call.png" alt="你说「办法你定」，小黑把图片存到本机，断网后亲自验证网页能用。" width="520"></p>
+<p align="center"><img src="assets/skills-illustrations/15-you-decide.png" alt="你说「办法你定」，小黑把图片存到本机，断网后亲自验证网页能用。" width="520"></p>
 
 你定好目标后，能撤回、有把握的事交给 AI 选办法、做完、自测。遇到删原件这样的风险，或两种做法各有代价、只有你能选时，它会停下来问你。
 
 接着[上一段对话](#in-your-own-words)，你已经确定要让网页在没网的教室里也能用。
 
-**只发 `/your-call`**
+**只发 `/you-decide`**
 
 > 我发现图片原来要从网上加载，就把它们存到项目里，改成从本机读取。断网后重新打开网页，图片都能看到。
 
@@ -631,7 +672,7 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 <details>
 <summary>再看一个例子 · 哪些事还得问你？</summary>
 
-你说「词库里有好多重复的，帮我整理一下」，接着发 `/your-call`。
+你说「词库里有好多重复的，帮我整理一下」，接着发 `/you-decide`。
 
 > 我把重复项列出来了。有两张卡都写着「はし」，一张是桥，一张是筷子。按读音去重会丢掉一个意思。我建议两张都留。要删掉其他完全相同的卡吗？
 
@@ -639,9 +680,9 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 </details>
 
-也可说「办法你定，做好试一下」
+也可以直接说「你决定」或「you decide」。
 
-[技能全文](skills/your-call/SKILL.md) · [文件夹](skills/your-call/) · [回目录](#skills)
+[技能全文](skills/you-decide/SKILL.md) · [文件夹](skills/you-decide/) · [回目录](#skills)
 
 ---
 
@@ -677,7 +718,7 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 </details>
 
-手动调用。要把改进做出来时，它会配合 [`/your-call`](#your-call) 自己试办法、测结果。
+手动调用。要把改进做出来时，它会配合 [`/you-decide`](#you-decide) 自己试办法、测结果。
 
 [技能全文](skills/max/SKILL.md) · [文件夹](skills/max/) · [回目录](#skills)
 
@@ -908,7 +949,7 @@ python3 skills/install.py
 python3 skills/install.py --update
 ```
 
-其他兼容助手需在命令后追加 `--skills-dir` 和已核实的个人技能目录。安装记录和备份在该目录同级的 `.ai-starter-kit`。退出码 2 表示有同名项保留，1 表示出错。
+其他兼容助手需在命令后追加 `--skills-dir` 和已核实的个人技能目录。安装记录和备份在该目录同级的 `.ai-starter-kit`。更新时只在新版 `you-decide` 和 `max` 都就绪后，将有安装记录且未改动的 `your-call` 移到备份。退出码 2 表示有保留项，1 表示出错。
 
 没有 Python 3 时，读 `skills/install.py` 里的 `NAMES` 和 `REQUIRED`。先核对 `skills/` 内各目录的 `SKILL.md` 和必需配套文件。缺件时停止并报告路径。只复制缺少的完整技能目录，跳过链接、同名项和异常项。逐项回读核对。更新时也只新增缺少的技能。
 
@@ -926,7 +967,7 @@ python3 skills/install.py --update
 5. ui-master 收录 [Impeccable](https://github.com/pbakaus/impeccable) 的设计参考。见[来源、版本及许可](skills/ui-master/THIRD_PARTY_NOTICES.md)。
 6. eli5 参考社区通俗讲解方法，增加离线 HTML 图解。clean-intent 和 readme-master 来自个人技能库。stop-slop 的写作方法来源见[技能原文](skills/stop-slop/SKILL.md)。
 7. [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations/tree/0741fd1a914883e2e3b39233d046310b8ac11193/ian-xiaohei-illustrations) 由 Ian 创作。随包保留[原版技能](skills/ian-xiaohei-illustrations/)、[MIT 许可](skills/ian-xiaohei-illustrations/LICENSE)和[作者说明](skills/ian-xiaohei-illustrations/NOTICE.md)。收藏区展示 Ian 的原图。技能演示用的是手册按这套方法生成的插图。
-8. max、your-call 和 ascii-board 来自个人技能库。这里用通用协作规则和词卡示例，保留码图模板与检查工具。
+8. real-need、you-decide、max 和 ascii-board 来自个人技能库。这里用通用协作规则和词卡示例，保留码图模板与检查工具。
 9. [PawCursor 动作演示](https://github.com/miniongk/PawCursor/blob/main/docs/actions.gif) 来自 miniongk 的 [PawCursor](https://github.com/miniongk/PawCursor)，保留原图和下方 MIT 许可。
 
 **pstack**
