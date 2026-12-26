@@ -16,8 +16,14 @@ NAMES = (
     "eli5", "bro", "grill-me", "clean-intent", "sharpen",
     "deep-research", "teach", "anatomy", "reframe", "ui-master",
     "stop-slop", "ian-xiaohei-illustrations", "readme-master",
+    "in-your-own-words", "your-call", "max", "ascii-board", "ketchup",
 )
 REQUIRED = {
+    "in-your-own-words": ("agents/openai.yaml",),
+    "your-call": ("agents/openai.yaml",),
+    "max": ("agents/openai.yaml",),
+    "ascii-board": ("agents/openai.yaml", "references/templates.md", "scripts/check_ascii_board.py"),
+    "ketchup": ("agents/openai.yaml",),
     "deep-research": ("LICENSE",),
     "anatomy": ("LICENSE", "kit/iso-kit.mjs", "kit/turn.mjs", "scripts/inline-kit.mjs",
                 "references/kit.md", "examples/dial-indicator/build.mjs"),

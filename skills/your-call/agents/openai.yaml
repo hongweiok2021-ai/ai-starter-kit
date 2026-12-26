@@ -1,0 +1,4 @@
+interface:
+  display_name: "your-call（你拿主意）"
+  short_description: "能退回且非真分叉的事直接拿主意做完自测，拿不准先会诊不卡用户"
+  default_prompt: "用 $your-call 在授权内自主拿主意选最优可撤回方案做到自测通过，拿不准先查看板或拉协作 Agent 会诊，不甩伪选择题。"

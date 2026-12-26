@@ -1,0 +1,7 @@
+interface:
+  display_name: "max（拉满破局）"
+  short_description: "拉到 120%-200% 顶级专家标尺冲质变，守五不牺牲底线并用硬实测打服基线"
+  default_prompt: "用 $max 彻底放开手脚，守住五不牺牲底线，用第一性原理与真实数据冲质变并用前后实测赢过基线。"
+
+policy:
+  allow_implicit_invocation: false

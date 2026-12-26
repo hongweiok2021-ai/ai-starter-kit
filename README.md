@@ -57,6 +57,9 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 | 想弄清楚为什么 | [查证据](#deep-research) · [读懂自己的代码](#teach) · [看立体模型](#anatomy) |
 | 作品总觉得差点意思 | [说准哪里不对](#reframe) · [把界面做漂亮](#ui-master) |
 | 想写点东西 | [改掉 AI 腔](#stop-slop) · [让小黑来配图](#ian-xiaohei-illustrations) |
+| 怕 AI 理解错了 | [让它说说听懂了什么](#in-your-own-words) |
+| 卡在怎么做 | [让 AI 拿主意并自测](#your-call) · [换个做法比效果](#max) |
+| 消息太多，想一眼看明白 | [看刚才的进展](#ketchup) · [画成码图](#ascii-board) |
 | 明天换个 AI 接着做 | [给项目存档](#readme-master) |
 
 ## 3. 看技能怎么用
@@ -562,6 +565,176 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 [技能全文](skills/readme-master/SKILL.md) · [文件夹](skills/readme-master/) · [回目录](#skills)
 
+---
+
+<a name="in-your-own-words"></a>
+
+### 3.14　让 AI 说说它听懂了什么
+
+怕 AI 会错意？让它用自己的话说出**你遇到了什么问题，想要什么结果**。听完就知道它理解得对不对。
+
+你刚说「我背日语的时候，看着『ねこ』知道是猫。可一看到猫的图，脑子里就空了。词卡能不能换个练法？」
+
+**只发 `/in-your-own-words`**
+
+> 你看到日语能认出来，看到图片却想不起日语。你想先看图，自己说出单词，再翻卡核对。
+
+如果你想练的是**写出来**，这时就能纠正它。
+
+<details>
+<summary>再看一个例子 · 和整理口述有什么区别？</summary>
+
+你刚说「明天我去啊，就是可能晚到，你们该练就练，别都在门口等我。」
+
+- `/in-your-own-words` 说出它的理解。「你想让大家放心开练，也让他们知道你肯定会去。」
+- [`/clean-intent`](#clean-intent) 整理出能发给同学的消息。「我明天肯定去，可能会晚到。你们先练，别在门口等我。」
+
+</details>
+
+也可说「你先说说，你觉得我想解决什么？」
+
+[技能全文](skills/in-your-own-words/SKILL.md) · [文件夹](skills/in-your-own-words/) · [回目录](#skills)
+
+---
+
+<a name="your-call"></a>
+
+### 3.15　让 AI 自己选办法，做完再试
+
+目标已经说清楚了。遇到有把握、能撤回的技术选择，AI 自己选办法，动手做完，再试给你看。
+
+你让 AI 修复小测重复加分。它问「把按钮锁住，还是记住这题已经给过分了？」
+
+**只发 `/your-call`**
+
+> 我让每道题只记一次分。第一题连点 3 次，还是 1 分。答对第二题，总分变成 2 分。
+
+**你定怎么算分，AI 选做法并验证。**
+
+<details>
+<summary>再看一个例子 · 哪些事还得问你？</summary>
+
+你说「词库里有好多重复的，帮我整理一下」，接着发 `/your-call`。
+
+> 我把重复项列出来了。有两张卡都写着「はし」，一张是桥，一张是筷子。按读音去重会丢掉一个意思。我建议两张都留。要删掉其他完全相同的卡吗？
+
+删除原始记录前要先问。能先做的比对已经做完。
+
+</details>
+
+也可说「办法你定，做好试一下」
+
+[技能全文](skills/your-call/SKILL.md) · [文件夹](skills/your-call/) · [回目录](#skills)
+
+---
+
+<a name="max"></a>
+
+### 3.16　换个做法，实测能好多少
+
+一个办法改了几次，还是慢。用 `/max` 让 AI 找出最费劲的那一步，试试能不能省掉，再拿同一批材料对比。
+
+**你发**　`/max` 词库一大，翻到下一张就卡。
+
+**词卡小实验**　准备 1,000 个词。打开第 1 张后，连翻 10 次。
+
+| 做法 | 翻页时新建了多少张卡片 |
+| --- | ---: |
+| 每次重画全部卡片，再藏起其余的 | 10,000 张 |
+| 留着屏幕上这张卡，只换文字 | 0 张 |
+
+两版翻出的单词和顺序一样。再用 1 个词、3 个词试，翻到末尾都能回到开头。
+
+这里数的是浏览器新建的卡片。要知道快了几秒，还得在你的设备上计时。
+
+<details>
+<summary>再看一个例子 · 为了提速，能把功能砍掉吗？</summary>
+
+你已经说过词卡要能离线用。**你发**　`/max` 词卡第一次打开太慢。
+
+> 我会先查打开第一张卡时，网页都读了什么。如果它把整本词库的录音全读了一遍，就试试先读第一张的录音。用同一台设备、同一份词库比打开时间，再断网试试每张卡还能不能发音。
+
+改进要用现有资源，保留功能、正确性和稳定性，代码也要容易维护。要换掉整套做法或核心工具，AI 会先说明证据、收益和验证办法，等你同意。
+
+</details>
+
+手动调用。它会配合 [`/your-call`](#your-call) 推进能撤回的改动。目标可以定得很高，实际提升看测试结果。
+
+[技能全文](skills/max/SKILL.md) · [文件夹](skills/max/) · [回目录](#skills)
+
+---
+
+<a name="ketchup"></a>
+
+### 3.17　刚回来，看看进展
+
+你离开前让 AI 检查词卡。回来看到满屏消息，**在同一个对话里只发 `/ketchup`**。
+
+> 有 1 件事等你定。错词隔多久再出现？
+
+```text
+刚才检查了什么
+──────────────────────────
+重复加分 │ 🟢 连点只算 1 分
+离线翻卡 │ 🟢 断网也能翻
+```
+
+> 现在答错了马上重来，容易靠刚才的印象答对。建议隔 3 张再问，更能看出还记不记得，但要等一会儿。你想选哪种？
+
+它只汇报你上次发言之后的变化，也会捞出之前还等你决定的事。**这一轮只看进展，不改文件。**
+
+<details>
+<summary>再看一个例子 · 没有事情等你定呢？</summary>
+
+你让 AI 检查读后感里的引文，回来发 `/ketchup`。
+
+> 现在不用你做决定。我核过 2 处引文，和原文一致。还有 1 处没核完，我可以继续查。
+
+想让新对话接手整个项目，用 [`/readme-master`](#readme-master) 留下项目存档。
+
+</details>
+
+[技能全文](skills/ketchup/SKILL.md) · [文件夹](skills/ketchup/) · [回目录](#skills)
+
+---
+
+<a name="ascii-board"></a>
+
+### 3.18　在聊天里画一张码图
+
+把你给的数字、步骤或选项，用文字和符号排成一张小图。直接在聊天里看。
+
+**你发**　`/ascii-board` 日语每组 10 个词，动物记住 10 个，食物 6 个，天气还没练。
+
+```text
+每格代表 2 个词
+──────────────────────────
+动物 │ 🟢 [#####] 10/10
+食物 │ 🟡 [###--]  6/10
+天气 │ ⚪ [-----]  0/10
+```
+
+<details>
+<summary>再看一个例子 · 为什么同一道题得了 2 分？</summary>
+
+AI 刚讲完重复加分的原因，你还是没跟上。**只发 `/ascii-board`**。
+
+```text
+同一道题得了 2 分
+──────────────────────────
+第一次点 │ 🟢 答对，加 1 分
+按钮状态 │ 🔴 还可以再点
+第二次点 │ 🔴 又加了 1 分
+```
+
+[`/ketchup`](#ketchup) 帮你找出刚才发生了什么。`/ascii-board` 把已经知道的事画清楚。
+
+</details>
+
+也可说「把刚才那段画成码图」
+
+[技能全文](skills/ascii-board/SKILL.md) · [文件夹](skills/ascii-board/) · [回目录](#skills)
+
 <a name="favorites"></a>
 
 ## 4. GitHub 收藏
@@ -659,13 +832,14 @@ python3 skills/install.py --update
 <details>
 <summary>来源与许可</summary>
 
-1. [pstack](https://github.com/backnotprop/pstack) 提供了 sharpen、reframe 的正文和 bro、teach 的改编基础。teach 也借鉴了 how 和 why。下方保留 MIT 许可。
+1. [pstack](https://github.com/backnotprop/pstack) 提供了 sharpen、reframe 的正文和 bro、teach 的改编基础。teach 也借鉴了 how 和 why。[in-your-own-words](https://github.com/backnotprop/pstack/blob/main/skills/in-your-own-words/SKILL.md) 保留原文，补充中文触发说明。[ketchup](https://github.com/backnotprop/pstack/blob/main/skills/ketchup/SKILL.md) 改用码图展示进度。下方保留 MIT 许可。
 2. grill-me 改编自 [Matt Pocock 的 skills](https://github.com/mattpocock/skills)，增加了中文引导和分轮提问。下方保留 MIT 许可。
 3. [Anatomy](https://github.com/wheresryan22/anatomy) 的[许可](skills/anatomy/LICENSE)随技能保留。开关演示取自 [push-button](skills/anatomy/examples/push-button/build.mjs)，调整了配色、中文提示和自动播放。
 4. deep-research 改编自 [Gemini DemoLab](https://github.com/google-gemini/demolab/tree/main/skills/deep-research)，针对中文资料核对和助手的联网条件做了调整。见 [Apache 2.0 许可](skills/deep-research/LICENSE)。
 5. ui-master 收录 [Impeccable](https://github.com/pbakaus/impeccable) 的设计参考。见[来源、版本及许可](skills/ui-master/THIRD_PARTY_NOTICES.md)。
 6. eli5 参考社区通俗讲解方法，增加离线 HTML 图解。clean-intent 和 readme-master 来自个人技能库。stop-slop 的写作方法来源见[技能原文](skills/stop-slop/SKILL.md)。
 7. [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations/tree/0741fd1a914883e2e3b39233d046310b8ac11193/ian-xiaohei-illustrations) 由 Ian 创作。随包保留[原版技能](skills/ian-xiaohei-illustrations/)、[MIT 许可](skills/ian-xiaohei-illustrations/LICENSE)和[作者说明](skills/ian-xiaohei-illustrations/NOTICE.md)。收藏区展示 Ian 的原图。技能演示用的是手册按这套方法生成的插图。
+8. max、your-call 和 ascii-board 来自个人技能库。这里用通用协作规则和词卡示例，保留码图模板与检查工具。
 
 **pstack**
 

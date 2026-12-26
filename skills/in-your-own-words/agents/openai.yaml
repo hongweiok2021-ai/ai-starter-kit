@@ -1,0 +1,7 @@
+interface:
+  display_name: "in-your-own-words（用你的话复述一遍）"
+  short_description: "让 AI 用自己的话完整复述你的真实目标和正在解决的问题，对齐后再动手"
+  default_prompt: "Use $in-your-own-words to restate in your own words what my goals are and what problem I'm trying to solve."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "ascii-board（码图 · ASCII 视觉仪表盘）"
+  short_description: "在聊天里用文字画出进度、对比或排查过程"
+  default_prompt: "用 $ascii-board 把当前状态、对比、进度或因果链路画成对齐的码图。"
+
+policy:
+  allow_implicit_invocation: true
