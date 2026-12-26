@@ -36,7 +36,7 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 https://github.com/hongweiok2021-ai/ai-starter-kit
 ```
 
-安装工具会备份要更新的旧版。自己改过的技能和原来就有的同名技能都会保留。
+安装时会一起装好 [`/teach` 的配套技能](#teach) `how`、`why` 和 `unslop`。安装工具会备份要更新的旧版。自己改过的技能和原来就有的同名技能都会保留。
 
 `/your-call` 已改名为 [`/you-decide`](#you-decide)。更新成功后，安装工具会把旧版移到备份里。没有安装记录或自己改过的旧版会留在原处。
 
@@ -57,13 +57,13 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 | [`/eli5`](#eli5) | 图解网页 |
 | [`/bro`](#bro) | 白话重讲 |
 | [`/grill-me`](#grill-me) | 多轮追问 |
-| [`/clean-intent`](#clean-intent) | 理顺口述 |
+| [`/clean-intent`](#clean-intent) | 说清原意 |
 | [`/sharpen`](#sharpen) | 改写提问 |
-| [`/deep-research`](#deep-research) | 查证说法 |
-| [`/teach`](#teach) | 看懂代码 |
+| [`/deep-research`](#deep-research) | 多方查证 |
+| [`/teach`](#teach) | 讲透原理 |
 | [`/anatomy`](#anatomy) | 立体模型 |
 | [`/reframe`](#reframe) | 学专业词 |
-| [`/ui-master`](#ui-master) | 美化网页 |
+| [`/ui-master`](#ui-master) | 设计界面 |
 | [`/stop-slop`](#stop-slop) | 去 AI 味 |
 | [`/ian-xiaohei-illustrations`](#ian-xiaohei-illustrations) | 小黑配图 |
 | [`/readme-master`](#readme-master) | 项目存档 |
@@ -76,7 +76,7 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 ## 3. 看技能怎么用
 
-点标题里的技能名可以读原文。AI 已经知道你在说什么时，通常只发技能名就行。下面的对话是用法示例。
+点标题里的技能名可以读原文。AI 已经知道你在说什么时，通常只发技能名就行。下面的对话是中文示例。`/teach` 和 `/deep-research` 的原文要求用英语回答。
 
 <a name="eli5"></a>
 
@@ -84,7 +84,7 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 <p align="center"><img src="assets/skills-illustrations/02-eli5.png" alt="问「像素是什么」，小黑在图解网页里从爱心上取下一格，指出这一格就是一个像素。" width="520"></p>
 
-想看懂一个概念？AI 会做一页能离线打开的网页，用大图和短句讲清楚，再给你一个能自己试的办法。
+想看懂一个概念？AI 会用大图和短句做一页图解。默认把网页放进「下载」文件夹，用 Chrome 打开。
 
 **你发**　`/eli5` 像素是什么？
 
@@ -117,7 +117,7 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 <p align="center"><img src="assets/skills-illustrations/03-bro.png" alt="小黑踩下 /bro 键，把保存超时的提示换成「没收到回信，不知道存上没」。" width="520"></p>
 
-AI 会用几句短话重讲上一条回答，保留关键数字、条件和没把握的地方。也能只讲你点名的那一句。
+AI 上一句说得太绕？发 `/bro`，它就把刚才那条回答换成简短的大白话。
 
 AI 刚说「保存请求超时，写入状态未知」。你回 `/bro`。
 
@@ -185,22 +185,22 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 
 <a name="clean-intent"></a>
 
-### [/clean-intent](skills/clean-intent/SKILL.md) · 把口述整理成消息
+### [/clean-intent](skills/clean-intent/SKILL.md) · 用更少的话，说清你真正的意思
 
 <p align="center"><img src="assets/skills-illustrations/05-clean-intent.png" alt="小黑剪掉「嗯」「就是」，保留「可能会晚到」里的「可能」。" width="435"></p>
 
-口述里有重复、停顿，重点藏在最后？AI 会把重点放到前面，保留你的语气和原意。发不发由你决定。
+说了一大段，怕别人听岔了？它会结合上下文找准你想说的事，换成对方听得懂的说法。能省掉的是废话，「可能」「只有……才……」这些影响判断的词得留下。
 
 **你发**　`/clean-intent` 明天我去啊，就是我可能晚到 10 分钟，嗯，你们先别等我，我肯定去。
 
 > 我明天肯定去，可能会晚到 10 分钟，你们先别等我。
 
 <details>
-<summary>再看一个例子 · 还没想清楚的看法</summary>
+<summary>再看一个例子 · 说给做网页的同学听</summary>
 
-**你发**　`/clean-intent` 我觉得他胆小，刚开始是这么想的。后来吧，也许他是想保护别人，我也没想清楚。
+**你发**　`/clean-intent` 那个搜索啊，每打一个字它都查一遍。能不能等我停一下，差不多半秒吧，再查？点搜索按钮还是得马上查。
 
-> 我起初觉得他胆小。后来又想，也许他想保护别人。我还没想清楚。
+> 搜索框能加个**防抖**吗？停下输入约半秒再查。点「搜索」仍然立即查。
 
 </details>
 
@@ -246,13 +246,13 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 
 <a name="deep-research"></a>
 
-### [/deep-research](skills/deep-research/SKILL.md) · 对照几份原文，查清哪种说法可信
+### [/deep-research](skills/deep-research/SKILL.md) · 分头查资料，核对证据和出处
 
 <p align="center"><img src="assets/skills-illustrations/07-deep-research.png" alt="运动会哪天开？小黑对照原海报和延期通知，查到日期已从周五改到周一。" width="520"></p>
 
 图里的海报写着周五，为什么小黑说周一开？它还查到了学校后来发的延期通知。
 
-碰到不同说法，AI 会对照原文，把证据放在结论旁边，指出哪儿还说不准。可以把材料交给它，也可以让能联网的助手去查。
+大问题可以拆开查。能同时派出几个助手时，它们分头找原始资料。只有一个助手时，它就自己分别查。最后把结论和出处放在一起，标出还没查清的地方。
 
 **你发**　`/deep-research` 杨涟弹劾魏忠贤时，天启皇帝听全了那二十四条罪吗？
 
@@ -285,11 +285,11 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 
 <a name="teach"></a>
 
-### [/teach](skills/teach/SKILL.md) · 看懂这段代码在干什么
+### [/teach](skills/teach/SKILL.md) · 看懂代码怎么运行，为什么这样写
 
 <p align="center"><img src="assets/skills-illustrations/08-teach.png" alt="小黑掀开答题网页，露出 score++。正是这行代码让分数从 6 变成 7。" width="520"></p>
 
-打开正在做的项目，指给 AI 看你没弄懂的地方。它会沿着一次操作，找到起作用的代码，讲清原理，再教你怎么亲手验证。只讲解，不改文件。
+打开项目，指给 AI 看哪里没懂。它会顺着代码讲清一次操作怎么完成，再查当初为什么这样设计。查不到的原因会说明。你追问，它再往下讲。
 
 **你发**　`/teach` 答对时，哪行代码让分数从 6 变成了 7？
 
@@ -329,7 +329,11 @@ function nextQuestion() {
 
 </details>
 
-需手动输入
+需手动输入。下面的配套技能随 `/teach` 一起安装，不用挨个发。
+
+- [`/how`](skills/how/SKILL.md) 追踪代码怎么运行。[文件夹](skills/how/)
+- [`/why`](skills/why/SKILL.md) 查改动记录，找出当时的理由。[文件夹](skills/why/)
+- [`/unslop`](skills/unslop/SKILL.md) 删掉解释里的套话。[文件夹](skills/unslop/)
 
 [技能全文](skills/teach/SKILL.md) · [文件夹](skills/teach/) · [回目录](#skills)
 
@@ -440,11 +444,11 @@ function nextQuestion() {
 
 <a name="ui-master"></a>
 
-### [/ui-master](skills/ui-master/SKILL.md) · 把网页改得好看又好用
+### [/ui-master](skills/ui-master/SKILL.md) · 把粗糙的网页和 App 改得好看又好用
 
 <p align="center"><img src="assets/preview/wordcard.gif" alt="同一张日语词卡，左边是原稿，右边是精修版。两边同时翻面、选择再练一次。" width="620"></p>
 
-打开网页项目，AI 会调整文字、颜色、留白和按钮，做出能操作的版本。有浏览器时，它还会在电脑和手机宽度下试用。只有截图，也可以先问怎么改。
+打开网页或 App 项目，AI 会调整文字、颜色、留白和按钮，做出能操作的版本。有浏览器时，它还会在电脑和手机宽度下试用。只有截图，也可以先问怎么改。
 
 正在做日语词卡，网页已经能用。你只发 `/ui-master`。
 
@@ -943,7 +947,7 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 只有用户要求安装或更新时才操作。浏览手册或试用技能时，不改个人目录。只为当前助手安装，先确认它的个人技能目录。无法确认时先问用户。
 
 1. 下载或更新仓库时，先核对来源和现有工作副本。只做快进更新。遇到本地修改或来源不符时保留原件，另取干净副本。
-2. 先读最新版说明和安装脚本。下载完成后离线安装。只安装清单里的技能，不从收藏链接另行下载。不运行技能示例，不安装额外依赖，不改模型、密钥、设置或个人规则。
+2. 先读最新版说明和安装脚本。下载完成后离线安装。只安装清单里的技能。技能正文可能提到包外工具，按实际可用情况说明，不从收藏链接另行下载。不运行技能示例，不安装额外依赖，不改模型、密钥、设置或个人规则。
 3. 初次安装用第 1 条命令。用户要求更新时用第 2 条。只更新本工具有安装记录且本地未改动的技能。
 
 在本地仓库目录执行 [skills/install.py](skills/install.py)。Factory Droid 默认安装到 `~/.factory/skills`。Windows 可把 `python3` 换成 `py -3`。
@@ -964,14 +968,14 @@ python3 skills/install.py --update
 <details>
 <summary>来源与许可</summary>
 
-1. [pstack](https://github.com/backnotprop/pstack) 提供了 sharpen、reframe 的正文和 bro、teach 的改编基础。teach 也借鉴了 how 和 why。[in-your-own-words](https://github.com/backnotprop/pstack/blob/main/skills/in-your-own-words/SKILL.md) 保留原文，补充中文触发说明。[ketchup](https://github.com/backnotprop/pstack/blob/main/skills/ketchup/SKILL.md) 用 ascii-board 的码图展示变化和待选方案。下方保留 MIT 许可。
+1. [pstack](https://github.com/backnotprop/pstack) 提供了 sharpen、reframe、bro、teach 和配套的 how、why、unslop。[in-your-own-words](https://github.com/backnotprop/pstack/blob/main/skills/in-your-own-words/SKILL.md) 保留原文，补充中文触发说明。[ketchup](https://github.com/backnotprop/pstack/blob/main/skills/ketchup/SKILL.md) 用 ascii-board 的码图展示变化和待选方案。下方保留 MIT 许可。
 2. grill-me 改编自 [Matt Pocock 的 skills](https://github.com/mattpocock/skills)，增加了中文引导和分轮提问。下方保留 MIT 许可。
 3. [Anatomy](https://github.com/wheresryan22/anatomy) 的[许可](skills/anatomy/LICENSE)随技能保留。开关演示取自 [push-button](skills/anatomy/examples/push-button/build.mjs)，调整了配色、中文提示和自动播放。
-4. deep-research 改编自 [Gemini DemoLab](https://github.com/google-gemini/demolab/tree/main/skills/deep-research)，针对中文资料核对和助手的联网条件做了调整。见 [Apache 2.0 许可](skills/deep-research/LICENSE)。
-5. ui-master 收录 [Impeccable](https://github.com/pbakaus/impeccable) 的设计参考。见[来源、版本及许可](skills/ui-master/THIRD_PARTY_NOTICES.md)。
+4. deep-research 来自 [Gemini DemoLab](https://github.com/google-gemini/demolab/tree/main/skills/deep-research)，保留英文原文。见 [Apache 2.0 许可](skills/deep-research/LICENSE)。
+5. ui-master 收录 [Impeccable](https://github.com/pbakaus/impeccable)、[Emil Kowalski](https://github.com/emilkowalski/skills) 等设计资料。个人称呼和专用项目路径已换成通用说法。见[来源、版本及许可](skills/ui-master/THIRD_PARTY_NOTICES.md)。
 6. eli5 参考社区通俗讲解方法，增加离线 HTML 图解。clean-intent 和 readme-master 来自个人技能库。stop-slop 的写作方法来源见[技能原文](skills/stop-slop/SKILL.md)。
 7. [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations/tree/0741fd1a914883e2e3b39233d046310b8ac11193/ian-xiaohei-illustrations) 由 Ian 创作。随包保留[原版技能](skills/ian-xiaohei-illustrations/)、[MIT 许可](skills/ian-xiaohei-illustrations/LICENSE)和[作者说明](skills/ian-xiaohei-illustrations/NOTICE.md)。收藏区展示 Ian 的原图。技能演示用的是手册按这套方法生成的插图。
-8. real-need、you-decide、max 和 ascii-board 来自个人技能库。这里用通用协作规则和词卡示例，保留码图模板与检查工具。
+8. real-need、you-decide、max 和 ascii-board 来自个人技能库。you-decide 去掉了对私人规则文档的引用，ascii-board 的模板隐去了项目和人员信息。
 9. [PawCursor 动作演示](https://github.com/miniongk/PawCursor/blob/main/docs/actions.gif) 来自 miniongk 的 [PawCursor](https://github.com/miniongk/PawCursor)，保留原图和下方 MIT 许可。
 
 **pstack**

@@ -34,14 +34,14 @@ For a call between options, give every option the work weighed, each with what i
 
 ## Visuals (Default: `ascii-board` Style)
 
-**Default presentation style:** Use the formatting rules in [ascii-board](../ascii-board/SKILL.md) and its [templates](../ascii-board/references/templates.md) to present what changed, progress, root-cause chains, and waiting calls as crisp, zero-misalignment `text` ASCII visual boards right inside the chat.
+**Default presentation style:** Read and apply the sibling `ascii-board` skill (`ascii-board/SKILL.md`, plus `ascii-board/references/templates.md` when choosing a template) to present what changed, progress, root-cause chains, and waiting calls as crisp, zero-misalignment `text` ASCII visual boards right inside the chat.
 
 Follow `ascii-board`'s 5 alignment & aesthetics iron rules:
 1. **No cages, light line only**: never draw closed boxes (`+---+`, `┌──┐`, `└──┘`) or `┼` intersections; use a single horizontal divider (`─`) between header and rows.
 2. **Identical left-column geometry**: every row with `│` in the same block must have the exact same `(CJK count, ASCII count)` to the left of `│` (use full-width space `　` `U+3000` to pad missing CJK chars; never mix CJK and English in the left column).
 3. **Pure ASCII progress bars**: use fixed-width ASCII bars (`[#####]`, `[====-]`, `[-----]`), never mixed block glyphs that drift across fonts.
 4. **Status lights on the right, max 4 colors**: never put emoji to the left of `│`; place status lights directly to the right of `│`, using only `🟢` (done/ok), `🟡` (in progress/waiting on user), `🔴` (failed/blocked), `⚪` (parked/empty).
-5. **Narrow-screen & chunk limits**: visual width ≤ 44 columns per line (CJK = 2, ASCII = 1), ≤ 12 lines per block, and at most **2 ASCII blocks** stacked per reply (e.g. a progress/change board + a decision fork card). When unsure of alignment or width, pass only the board to [the checker](../ascii-board/scripts/check_ascii_board.py) with `--stdin` if Python 3 is available. Resolve its path relative to this file. Otherwise, check the five rules above by hand.
+5. **Narrow-screen & chunk limits**: visual width ≤ 44 columns per line (CJK = 2, ASCII = 1), ≤ 12 lines per block, and at most **2 ASCII blocks** stacked per reply (e.g. a progress/change board + a decision fork card). When unsure of alignment or width, verify with `python3 ../ascii-board/scripts/check_ascii_board.py --stdin`.
 
 How visuals and text work together in `/ketchup`:
 - Embed real screenshots and videos inline first whenever the change is visible on screen (if a visible change has none, note "No screenshot yet" and state what changed on screen).

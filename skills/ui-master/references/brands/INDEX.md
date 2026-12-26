@@ -1,0 +1,18 @@
+# Reference Design Systems Index (`references/brands/`)
+
+> **Rule**: Load **at most ONE** brand sheet per task (only when the user names one or when anchoring a brand-new visual direction). Where present, the Rank 2 project design guide owns colors/tokens — use these sheets for **layout density, neutral layering, component anatomy, and proportion** only.
+> **Anti-Empty-Frame Warning**: Never copy just the background color and border radius while stripping out real content, typographic hierarchy, semantic states, and interactive feedback.
+
+| File | System | Best Fit | Default Tone | Defining Superpower | Main Failure Mode If Copied Blindly |
+| --- | --- | --- | --- | --- | --- |
+| `adobe-spectrum.md` | **Adobe Spectrum 2 (S2)** | Pro PC web systems, GIS/creative tools, cross-platform enterprise apps | Light + Dark adaptive | `gray-25→100` perceptual ramp, 2-track geometric spacing, App Frame, desktop↔touch density | Flat gray boxes without sharp data hierarchy or interactive states |
+| `apple.md` | **Apple (Ive-era / HIG)** | Native iOS/macOS apps, clean light tools, Settings/Notes/Maps feel | Light default | Reduction, material honesty, concentric radii, effortless scanability | Skipping depth/feedback until page feels bare; copying iOS 26 Liquid Glass blur (overridden by `taste-profile.md`) |
+| `linear.md` | **Linear** | Keyboard-first PC SaaS, issue trackers, precision workflows | Dark (or crisp light) | Surgical density, instant `⌘K`, 1px translucent hairlines, calm status micro-icons | Pure-black void + white text with zero surface steps or real workflow density |
+| `github.md` | **GitHub Primer** | High-density ops consoles, diff/audit tables, admin systems | Light + Dark | Maximum scanable density, `system-ui`, zero ornament, crisp rectangular hairline panes | Over-bordering every sub-element into noisy spreadsheet wireframes |
+| `ibm-carbon.md` | **IBM Carbon** | Structured enterprise data platforms, B2B ERP, compliance forms | Light default (`#FFF` + `#F4F4F4`) | Strict 2x Swiss grid, 8px cadence, borderless surface tint layering, `--cds-*` semantic tokens | Looking stiff/bureaucratic if applied to consumer mobile apps |
+| `figma.md` | **Figma** | Spatial/canvas editors, map workbenches where user content IS the color | Colorless chrome + vibrant canvas | Gallery-wall neutral chrome letting user artifacts shine; tight pill/circle toolbars | Copying hero rainbow gradients onto a data workspace |
+| `raycast.md` | **Raycast** | Fast desktop utilities, command launchers, keyboard power tools | Dark near-black (`#07080a`) | Zero-ms `⌘K` speed, positive dark tracking (`+0.2px`), keycap hierarchy | Overusing dark glow/shadows on daytime field tools |
+| `stripe.md` | **Stripe** | Fintech/billing dashboards, SaaS pricing, developer docs | Light crisp | Generous confidence, razor-sharp typography, trustworthy financial tables & `tnum` | Copying marketing diagonal mesh gradients into an admin dashboard |
+| `notion.md` | **Notion** | Knowledge bases, `Read` docs, flexible block editors, team wikis | Light airy | Calm content-first chrome, invisible editing affordances, clean hierarchy | Too faint/low-contrast for bright outdoor agricultural mobile apps |
+| `vercel.md` | **Vercel (Geist)** | Developer consoles, deployment logs, crisp monochrome web apps | High-contrast B&W | Monochrome rigor, tight grid discipline, crisp monospace telemetry | Turning plain product copy into fake terminal cosplay |
+| `airbnb.md` | **Airbnb** | Consumer mobile cards, photo-heavy marketplaces, booking flows | Warm light | Photography framing, friendly touch cards, clear price/rating anchors | Losing density on enterprise PC tables |

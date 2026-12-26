@@ -87,7 +87,7 @@ STRICT_LINE_RULES = [
         "no-unconverted-android-8hex",
         "error",
         re.compile(r"#(?:4D000000|660E1712|A8121B15|1A000000|0E000000)\b", re.I),
-        "检测到未转换的 Android #AARRGGBB 8 位色值（CSS 会误解析为 #RRGGBBAA），请转换为 rgba()（见 code/DESIGN.md §5）",
+        "检测到未转换的 Android #AARRGGBB 8 位色值（CSS 会误解析为 #RRGGBBAA），请转换为 rgba()",
     ),
     (
         "no-lorem-ipsum",

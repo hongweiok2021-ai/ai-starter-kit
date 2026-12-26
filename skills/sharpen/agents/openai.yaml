@@ -1,0 +1,7 @@
+interface:
+  display_name: "sharpen（把模糊需求挖深）"
+  short_description: "按专家标准追问一手材料、工具与客观验收，再重写提示词"
+  default_prompt: "Use $sharpen to make my task deeper (not bigger) and rewrite the prompt."
+
+policy:
+  allow_implicit_invocation: true

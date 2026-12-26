@@ -1,17 +1,11 @@
 ---
 name: anatomy
-description: 请求做可操作的立体机械讲解图、等轴测器物图、拆解网页，或指定 /anatomy 时使用。用代码把动作、零件和读数组合成网页。只问概念或只要文字方案时不绘图。
+description: Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of drawers, a plotter, a lock), with many small precise solid parts, four-tone shading, correct painter's order, a framed card with title, hint and live readout, and calm eased motion. Use this whenever someone wants an isometric illustration, an explanatory diagram or figure for docs, a blog post, a landing page or an article, a "Linear-style" or "premium" technical drawing, an interactive explainer, or an SVG that shows how a system, algorithm or component works, even if they never say "isometric". Works framework-free (TypeScript/JS that writes SVG and HTML) and in React/Next.js, and can add realistic WebGL shaders (fire, exhaust, water, caustics, lamp light) that live inside the drawing in the same isometric perspective. Also prints a figure as an A4 PDF (poster, drawing or handout) and publishes it to the Anatomy community gallery when asked.
 license: MIT
+compatibility: Written for Claude Code; also runs in Antigravity, OpenCode, Codex and MiniMax Code. Needs Node.js 20.10+, and Chrome or Chromium for the checks.
+metadata:
+  opencode/slash: "true"
 ---
-
-# 可操作的立体讲解图
-
-改编自 Ryan 的 [Anatomy](https://github.com/wheresryan22/anatomy)。保留原版制作规范、工具和示例源码。下面的英文规范供 AI 查阅，向用户用中文讲解。
-
-1. 先弄清想观察的现象。说清楚用户动哪里、什么跟着动、读数如何验证。指定只出文字或等确认时，写清动作和结果就停。
-2. 做图需要 Node.js 20.10 或更高版本。用 Chrome 或 Chromium 检查成品。先检查环境，缺什么说明白，不自动安装。不能运行时标明未验证。
-3. 下文中的路径相对本技能文件夹。先读最接近的示例源码，参考它的做法，在用户的项目目录中新建作品，保留已有文件。示例只带源文件，没有预渲染网页、图片或海报。需要构建时，在项目工作副本中保留相对路径。
-4. 默认交付能在本机打开的独立 HTML，写清打开位置和操作方式。实测主要动作、键盘操作、手机布局和读数。用户要求转动零件时才启用实验性 3D。未经要求不发布、不上传。
 
 # Anatomy
 

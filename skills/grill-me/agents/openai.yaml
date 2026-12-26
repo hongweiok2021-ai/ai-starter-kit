@@ -1,0 +1,7 @@
+interface:
+  display_name: "grill-me（深度拷问与方案对齐）"
+  short_description: "动工前按设计树前沿逐轮追问所有待拍板取舍（每题给推荐答案、回行即采纳），彻底对齐后再开工"
+  default_prompt: "Use $grill-me to interview me relentlessly along the design decision tree before building anything."
+
+policy:
+  allow_implicit_invocation: true

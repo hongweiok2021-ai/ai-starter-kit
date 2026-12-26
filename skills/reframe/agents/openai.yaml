@@ -1,0 +1,7 @@
+interface:
+  display_name: "reframe（白话翻行业专业词）"
+  short_description: "把白话需求反推出精准行业术语与相邻解法，再重写需求"
+  default_prompt: "Use $reframe to translate my plain-language description into accurate domain terms and rewrite the request."
+
+policy:
+  allow_implicit_invocation: true

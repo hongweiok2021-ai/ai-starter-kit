@@ -14,11 +14,15 @@ from pathlib import Path
 SOURCE = Path(__file__).resolve().parent
 NAMES = (
     "eli5", "bro", "grill-me", "clean-intent", "sharpen",
-    "deep-research", "teach", "anatomy", "reframe", "ui-master",
+    "deep-research", "how", "why", "unslop", "teach",
+    "anatomy", "reframe", "ui-master",
     "stop-slop", "ian-xiaohei-illustrations", "readme-master",
     "real-need", "in-your-own-words", "you-decide", "max", "ascii-board", "ketchup",
 )
 REQUIRED = {
+    **{name: ("agents/openai.yaml",) for name in (
+        "bro", "grill-me", "sharpen", "how", "why", "unslop", "teach", "reframe",
+    )},
     "in-your-own-words": ("agents/openai.yaml",),
     "real-need": ("agents/openai.yaml",),
     "you-decide": ("agents/openai.yaml",),
@@ -26,10 +30,20 @@ REQUIRED = {
     "ascii-board": ("agents/openai.yaml", "references/templates.md", "scripts/check_ascii_board.py"),
     "ketchup": ("agents/openai.yaml",),
     "deep-research": ("LICENSE",),
-    "anatomy": ("LICENSE", "kit/iso-kit.mjs", "kit/turn.mjs", "scripts/inline-kit.mjs",
+    "anatomy": ("LICENSE", "agents/openai.yaml", "references/3d.md", "references/verify.md",
+                "examples/push-button/build.mjs", "examples/push-button/push-button.html",
+                "scripts/capture.mjs", "scripts/drive.mjs", "scripts/turn-check.mjs",
+                "kit/iso-kit.mjs", "kit/turn.mjs", "scripts/inline-kit.mjs",
                 "references/kit.md", "examples/dial-indicator/build.mjs"),
     "ui-master": ("THIRD_PARTY_NOTICES.md", "licenses/APACHE-2.0.txt",
-                  "references/impeccable/craft-floor.md", "scripts/check_ui_craft.py",
+                  "references/impeccable/craft-floor.md", "references/brands/INDEX.md",
+                  "references/emil/animate/playbook.md", "references/foundations/laws-of-ux.md",
+                  *("references/" + stem + ".md" for stem in (
+                      "app-pre-delivery", "design-dials-and-gates", "mobile-app-craft",
+                      "pc-web-systems", "polish-checklist", "quick-reference",
+                      "taste-profile", "timeless-foundations", "web-layout-craft",
+                  )),
+                  "scripts/check_ui_craft.py",
                   "scripts/verify_ui_render.py"),
     "ian-xiaohei-illustrations": (
         "LICENSE", "NOTICE.md", "agents/openai.yaml",

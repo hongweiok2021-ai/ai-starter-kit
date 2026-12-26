@@ -1,6 +1,6 @@
 interface:
   display_name: "ketchup（离开回来接进度）"
-  short_description: "用大白话和码图讲清刚才改了什么、还有哪些事等你决定"
+  short_description: "用大白话和 ascii-board 零错位小图板一屏讲清刚才改了啥、还卡哪几件事等你拍板"
   default_prompt: "Use $ketchup to catch me up on what changed since my last message and list every item waiting on me."
 
 policy:
