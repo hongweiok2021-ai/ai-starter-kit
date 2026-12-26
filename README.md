@@ -48,37 +48,44 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 ## 2. 你现在想做什么？
 
-点下面的链接看例子。**不知道从哪儿开始？** 就挑一句今天没听懂的话，试试 [画给我看](#eli5)。
+点技能名看图和用法。**不知道从哪儿开始？** 挑一句今天没听懂的话，试试 [画成图解](#eli5)。
 
-| 遇到的事 | 点一个试试 |
+| 技能原名 | 用途 |
 | --- | --- |
-| AI 说的我没听懂 | [画成图解](#eli5) · [换成大白话](#bro) |
-| 有个想法，说不清楚 | [让 AI 追问](#grill-me) · [整理口述](#clean-intent) · [把问题问深](#sharpen) |
-| 想弄清楚为什么 | [查证据](#deep-research) · [读懂自己的代码](#teach) · [看立体模型](#anatomy) |
-| 作品总觉得差点意思 | [说准哪里不对](#reframe) · [把界面做漂亮](#ui-master) |
-| 想写点东西 | [改掉 AI 腔](#stop-slop) · [让小黑来配图](#ian-xiaohei-illustrations) |
-| 怕 AI 理解错了 | [让它说说听懂了什么](#in-your-own-words) |
-| 卡在怎么做 | [让 AI 拿主意并自测](#your-call) · [换个做法比效果](#max) |
-| 消息太多，想一眼看明白 | [看刚才的进展](#ketchup) · [画成码图](#ascii-board) |
-| 明天换个 AI 接着做 | [给项目存档](#readme-master) |
+| [`/eli5`](#eli5) | 交互图解 |
+| [`/bro`](#bro) | 讲大白话 |
+| [`/grill-me`](#grill-me) | 多轮追问 |
+| [`/clean-intent`](#clean-intent) | 整理口述 |
+| [`/sharpen`](#sharpen) | 深入提问 |
+| [`/deep-research`](#deep-research) | 查证原文 |
+| [`/teach`](#teach) | 看懂代码 |
+| [`/anatomy`](#anatomy) | 拆解零件 |
+| [`/reframe`](#reframe) | 说清需求 |
+| [`/ui-master`](#ui-master) | 美化网页 |
+| [`/stop-slop`](#stop-slop) | 删掉套话 |
+| [`/ian-xiaohei-illustrations`](#ian-xiaohei-illustrations) | 小黑配图 |
+| [`/readme-master`](#readme-master) | 项目存档 |
+| [`/in-your-own-words`](#in-your-own-words) | 复述目标 |
+| [`/your-call`](#your-call) | 自主执行 |
+| [`/max`](#max) | 实测改进 |
+| [`/ketchup`](#ketchup) | 回顾进展 |
+| [`/ascii-board`](#ascii-board) | 画码图 |
 
 ## 3. 看技能怎么用
 
-AI 已经看过材料时，可以只发技能名。换个话题，就把这次的问题或原文接在后面。
-
-下面的动图会自己播放。示例里的回答会随你给的材料变化。
+标题里的蓝色技能名可以打开原文。AI 已经看过材料时，可以只发技能名。换个话题，就把这次的问题或原文接在后面。
 
 <a name="eli5"></a>
 
-### 3.1　画给我看
+### [/eli5](skills/eli5/SKILL.md) · 把难题画成能动手试的图解
+
+<p align="center"><img src="assets/preview/eli5.gif" alt="蓝圆画出来后，点击让直径从 40 像素变成 80 像素，再点恢复。" width="620"></p>
 
 先用一句话讲明白，再做一个能离线打开的图解网页，让你自己试。
 
 **你发**　`/eli5` 渲染和交互有什么区别？
 
 > 网页把蓝圆画出来，叫**渲染**。你点一下，它就变大，叫**交互**。
-
-<p align="center"><img src="assets/preview/eli5.gif" alt="蓝圆画出来后，点击让直径从 40 像素变成 80 像素，再点恢复。" width="620"></p>
 
 <details>
 <summary>再看一个例子 · 为什么圆的边缘有小台阶？</summary>
@@ -101,15 +108,15 @@ AI 已经看过材料时，可以只发技能名。换个话题，就把这次�
 
 <a name="bro"></a>
 
-### 3.2　上一句没听懂
+### [/bro](skills/bro/SKILL.md) · 把上一条回答讲成大白话
+
+<p align="center"><img src="assets/skills-illustrations/03-bro.png" alt="小黑把「尚未同步」翻成「别的设备还看不到」。" width="435"></p>
 
 在原对话里发，AI 会重讲上一条回答。数字、条件和没把握的地方都要留着。
 
 AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取最新版本」。你回 `/bro`。
 
 > 你刚改的内容还只在这台设备上。换台设备，暂时看不到新版。
-
-<p align="center"><img src="assets/skills-illustrations/03-bro.png" alt="小黑把「尚未同步」翻成「别的设备还看不到」。" width="380"></p>
 
 <details>
 <summary>再看一个例子 · 超时就等于没存上吗？</summary>
@@ -128,13 +135,13 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 <a name="grill-me"></a>
 
-### 3.3　让 AI 把想法问透
+### [/grill-me](skills/grill-me/SKILL.md) · 一轮轮追问，把想法问透
+
+<p align="center"><img src="assets/skills-illustrations/04-grill-me.png" alt="小黑手举两张词卡，问你想先练认词还是先练拼写。" width="435"></p>
 
 一轮可以问好几件事，每个问题都给建议。你怎么答，决定下一轮怎么问。最后由你确认方案。
 
 **你发**　`/grill-me` 我想做一个背日语单词的小网页。
-
-<p align="center"><img src="assets/skills-illustrations/04-grill-me.png" alt="小黑手举两张词卡，问你想先练认词还是先练拼写。" width="380"></p>
 
 | 轮 | AI 问，也给建议 | 你答 |
 | --- | --- | --- |
@@ -171,15 +178,15 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 <a name="clean-intent"></a>
 
-### 3.4　把口述理成能发的消息
+### [/clean-intent](skills/clean-intent/SKILL.md) · 把口述理成能发的消息
+
+<p align="center"><img src="assets/skills-illustrations/05-clean-intent.png" alt="小黑剪掉「嗯」「就是」，保留「可能会晚到」里的「可能」。" width="435"></p>
 
 删掉口头停顿和重复，保留你的语气、犹豫和承诺。整理好交给你，发不发由你决定。
 
 **你发**　`/clean-intent` 明天我去啊，就是我可能晚到 10 分钟，嗯，你们先别等我，我肯定去。
 
 > 我明天肯定去，可能会晚到 10 分钟，你们先别等我。
-
-<p align="center"><img src="assets/skills-illustrations/05-clean-intent.png" alt="小黑剪掉「嗯」「就是」，保留「可能会晚到」里的「可能」。" width="380"></p>
 
 <details>
 <summary>再看一个例子 · 还没想清楚的看法</summary>
@@ -198,13 +205,13 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 <a name="sharpen"></a>
 
-### 3.5　把问题问得更深
+### [/sharpen](skills/sharpen/SKILL.md) · 把问题问得更深
+
+<p align="center"><img src="assets/skills-illustrations/06-sharpen.png" alt="小黑用放大镜看「好卡啊」，把问题改成「画面卡还是网慢？」" width="435"></p>
 
 先找出行家会看什么原始材料、用什么办法验证，再替你改写提问。
 
 **你发**　`/sharpen` 玩游戏很卡，怎么办？
-
-<p align="center"><img src="assets/skills-illustrations/06-sharpen.png" alt="小黑用放大镜看「好卡啊」，把问题改成「画面卡还是网慢？」" width="380"></p>
 
 **先补上判断依据**　卡的时候，画面每秒能画几帧？网络传消息要等多久？把同一局里流畅和卡顿的两段录下来对照。
 
@@ -232,13 +239,13 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 <a name="deep-research"></a>
 
-### 3.6　查原文，核对说法
+### [/deep-research](skills/deep-research/SKILL.md) · 查原文，核对说法
+
+<p align="center"><img src="assets/skills-illustrations/07-deep-research.png" alt="小黑对照《明史》两处记载，给「漏读关键句」画上红线。" width="435"></p>
 
 找到原始记录，把能证实的事和还不知道的事分开。查网上的资料要能联网搜索，也可以直接交给它材料。
 
 **你发**　`/deep-research` 杨涟弹劾魏忠贤时，天启皇帝听全了那二十四条罪吗？
-
-<p align="center"><img src="assets/skills-illustrations/07-deep-research.png" alt="小黑对照《明史》两处记载，给「漏读关键句」画上红线。" width="380"></p>
 
 > **当时没听全。** [《明史》卷 244](https://zh.wikisource.org/zh-hans/明史/卷244) 记载，杨涟本想当面奏报，碰上免朝，改为递交奏疏。
 >
@@ -269,7 +276,9 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 <a name="teach"></a>
 
-### 3.7　看懂自己的作品
+### [/teach](skills/teach/SKILL.md) · 看懂自己的代码
+
+<p align="center"><img src="assets/preview/teach.gif" alt="在第 3 张「鸟」点下一张，回到第 1 张「猫」，再翻到狗和鸟。" width="620"></p>
 
 把现有文件或代码交给 AI。它会沿着你的一次操作，讲清哪里变了、为什么会这样、怎么验证。
 
@@ -278,8 +287,6 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 **你发**　`/teach` 只有 3 张词卡，为什么翻不完？
 
 > 看「下一张」按钮的代码。只要当前是最后一张，下次就从开头取。你看到「鸟」时再翻一次，就会回到「猫」。
-
-<p align="center"><img src="assets/preview/teach.gif" alt="在第 3 张「鸟」点下一张，回到第 1 张「猫」，再翻到狗和鸟。" width="620"></p>
 
 <details>
 <summary>再看一个例子 · 连点正确答案，为什么只加 1 分？</summary>
@@ -319,15 +326,15 @@ function nextQuestion() {
 
 <a name="anatomy"></a>
 
-### 3.8　看零件怎么一起动
+### [/anatomy](skills/anatomy/SKILL.md) · 看零件怎么一起动
+
+<p align="center"><img src="assets/preview/anatomy.gif" alt="按下开关，铜片接通电路，灯泡亮起。松开后弹簧复位，灯灭。" width="520"></p>
 
 把机械原理做成能动手试的立体网页。动一个部件，就能看到其他部件怎么跟着变。
 
 **你发**　`/anatomy` 按下开关，灯泡为什么会亮？
 
 > 按住，铜片搭上两根接线柱，灯亮。松手，弹簧把铜片顶回去，灯灭。
-
-<p align="center"><img src="assets/preview/anatomy.gif" alt="按下开关，铜片接通电路，灯泡亮起。松开后弹簧复位，灯灭。" width="520"></p>
 
 想自己按一下？下载后打开 `assets/push-button.html`，用鼠标按住开关，或选中模型后按住空格键。
 
@@ -352,13 +359,13 @@ function nextQuestion() {
 
 <a name="reframe"></a>
 
-### 3.9　把「不对劲」说成能改的要求
+### [/reframe](skills/reframe/SKILL.md) · 把「不对劲」说成能改的要求
+
+<p align="center"><img src="assets/skills-illustrations/10-reframe.png" alt="小黑用聚光灯把视线引向「开始练习」，示意怎么安排视觉层级。" width="435"></p>
 
 先区分几种可能，再找专业词、借用别的行业的办法，最后帮你把要求重写一遍。
 
 **你发**　`/reframe` 同学先看到头像和打卡天数，找了半天才看到「开始练习」，一找到就点了。
-
-<p align="center"><img src="assets/skills-illustrations/10-reframe.png" alt="小黑用聚光灯把视线引向「开始练习」，示意怎么安排视觉层级。" width="380"></p>
 
 **先分清问题**　他一找到就能点，先查**视觉层级**，也就是哪个东西最先被看见。如果他早就看见了，却不知道能点，再查**意符**，也就是哪些线索告诉人能点。
 
@@ -422,15 +429,15 @@ function nextQuestion() {
 
 <a name="ui-master"></a>
 
-### 3.10　把粗糙的网页做漂亮
+### [/ui-master](skills/ui-master/SKILL.md) · 把粗糙的网页做漂亮
+
+<p align="center"><img src="assets/preview/wordcard.gif" alt="同一张日语词卡，左边是原稿，右边是精修版。两边同时翻面、选择再练一次。" width="620"></p>
 
 打开要改的网页项目。AI 会调整排版、字号、间距和配色，做出能操作的版本，再检查原来的功能。
 
 正在做日语词卡，网页已经能用。你只发 `/ui-master`。
 
-<p align="center"><img src="assets/preview/wordcard.gif" alt="同一张日语词卡，左边是原稿，右边是精修版。两边同时翻面、选择再练一次。" width="620"></p>
-
-**看同一个词**　左边每行差不多大。右边把「ねこ」放大居中，进度收到角落，蓝色告诉你下一步点哪里。两版都能翻面和重新练习。
+**看上图的同一个词**　左边每行差不多大。右边把「ねこ」放大居中，进度收到角落，蓝色告诉你下一步点哪里。两版都能翻面和重新练习。
 
 <details>
 <summary>再看一个例子 · 搜不到笔记，页面一片空白</summary>
@@ -453,7 +460,9 @@ function nextQuestion() {
 
 <a name="stop-slop"></a>
 
-### 3.11　去掉 AI 腔，留下自己的口气
+### [/stop-slop](skills/stop-slop/SKILL.md) · 去掉套话，保留你的口气
+
+<p align="center"><img src="assets/skills-illustrations/12-stop-slop.png" alt="小黑擦掉「受益匪浅」，留下「同桌点了三次标题」。" width="435"></p>
 
 把写过的段落交给它。它会删掉套话，把绕口的句子写直，保留你看到的事和你自己的判断。
 
@@ -462,8 +471,6 @@ function nextQuestion() {
 > 我把标题改成蓝色，只想让它显眼点。同桌以为那是个按钮，连点了三次。
 >
 > 下次，我打算把蓝色留给能点的文字。
-
-<p align="center"><img src="assets/skills-illustrations/12-stop-slop.png" alt="小黑擦掉「受益匪浅」，留下「同桌点了三次标题」。" width="380"></p>
 
 **为什么留着「我打算」？** 那是你做的决定，改成「我们应该」就变成在教别人了。
 
@@ -488,26 +495,26 @@ function nextQuestion() {
 
 <a name="ian-xiaohei-illustrations"></a>
 
-### 3.12　让小黑把一句话演出来
+### [/ian-xiaohei-illustrations](skills/ian-xiaohei-illustrations/SKILL.md) · 小黑配图
+
+<p align="center"><img src="assets/skills-illustrations/01-skills.png" alt="小黑把一长串要求折起来，塞进一个写着 /eli5 的按键。" width="465"></p>
 
 挑出文章里值得画的地方，想一个小黑能做的动作。可以先要配图方案，生成新图片需要 AI 能调用生图工具。
+
+**你发**　`/ian-xiaohei-illustrations` 一个技能能把一长串要求缩成一个词。这句怎么配图？
+
+> 把要求写在一条长纸上。小黑踩着纸，把它折进一个 /eli5 键里。
+
+[看 Ian 的原图和 GitHub 项目](#github-ian-xiaohei-illustrations)
+
+<details>
+<summary>再看一个例子 · 哪些词能剪，哪些词得留？</summary>
 
 **你发**　`/ian-xiaohei-illustrations` 「嗯」「就是」能删，「可能会晚到」里的「可能」得留着。画一张。
 
 <p align="center"><img src="assets/skills-illustrations/05-clean-intent.png" alt="小黑剪掉「嗯」「就是」，留下蓝色的「可能」。" width="500"></p>
 
 小黑剪掉「嗯」「就是」，剪到「可能」时停了手。再剪一刀，「可能会晚到」就成了「一定会晚到」。
-
-[看 Ian 的原图和 GitHub 项目](#github-ian-xiaohei-illustrations)
-
-<details>
-<summary>再看一个例子 · 先问怎么画</summary>
-
-**你发**　`/ian-xiaohei-illustrations` 一个技能能把一长串要求缩成一个词。这句怎么配图？
-
-> 把要求写在一条长纸上。小黑踩着纸，把它折进一个 /eli5 键里。
-
-<p align="center"><img src="assets/skills-illustrations/01-skills.png" alt="小黑把一长串要求折起来，塞进一个写着 /eli5 的按键。" width="465"></p>
 
 </details>
 
@@ -519,13 +526,13 @@ function nextQuestion() {
 
 <a name="readme-master"></a>
 
-### 3.13　给整个项目存个档
+### [/readme-master](skills/readme-master/SKILL.md) · 给整个项目存个档
+
+<p align="center"><img src="assets/skills-illustrations/13-readme-master.png" alt="小黑插入写着「README 项目存档 100%」的存档卡，屏幕亮起「继续项目」。" width="435"></p>
 
 README 是项目的外置记忆。把目标、约定、文件位置、进度和未解决的问题记全。下次换个 AI，读完存档和项目文件就能接着做。
 
 你和 AI 刚做完日语词卡，项目还开着，前面的讨论也都在。**只发 `/readme-master`**。
-
-<p align="center"><img src="assets/skills-illustrations/13-readme-master.png" alt="小黑插入写着「README 项目存档 100%」的存档卡，屏幕亮起「继续项目」。" width="435"></p>
 
 **示例存档节选**
 
@@ -569,7 +576,9 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 <a name="in-your-own-words"></a>
 
-### 3.14　让 AI 说说它听懂了什么
+### [/in-your-own-words](skills/in-your-own-words/SKILL.md) · 复述你的目标
+
+<p align="center"><img src="assets/skills-illustrations/14-in-your-own-words.png" alt="你说看见猫想不起词，小黑问你是不是想练看图说词。" width="435"></p>
 
 怕 AI 会错意？让它用自己的话说出**你遇到了什么问题，想要什么结果**。听完就知道它理解得对不对。
 
@@ -599,7 +608,9 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 <a name="your-call"></a>
 
-### 3.15　让 AI 自己选办法，做完再试
+### [/your-call](skills/your-call/SKILL.md) · 让 AI 选办法，做完自测
+
+<p align="center"><img src="assets/skills-illustrations/15-your-call.png" alt="小黑自己验证修复效果。连按 3 次，记分牌上只有 1 分。" width="435"></p>
 
 目标已经说清楚了。遇到有把握、能撤回的技术选择，AI 自己选办法，动手做完，再试给你看。
 
@@ -630,15 +641,17 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 <a name="max"></a>
 
-### 3.16　换个做法，实测能好多少
+### [/max](skills/max/SKILL.md) · 找出瓶颈，实测改进效果
 
-一个办法改了几次，还是慢。用 `/max` 让 AI 找出最费劲的那一步，试试能不能省掉，再拿同一批材料对比。
+<p align="center"><img src="assets/skills-illustrations/16-max.png" alt="左边每次翻卡都重画整叠，右边小黑保留一张卡，只换里面的字。" width="435"></p>
+
+让 AI 找出最拖慢速度的那一步，换个做法，再用同一批材料测一次。目标是用现有资源做到更好，原有功能都得保留。
 
 **你发**　`/max` 词库一大，翻到下一张就卡。
 
 **词卡小实验**　准备 1,000 个词。打开第 1 张后，连翻 10 次。
 
-| 做法 | 翻页时新建了多少张卡片 |
+| 做法 | 新建卡片数 |
 | --- | ---: |
 | 每次重画全部卡片，再藏起其余的 | 10,000 张 |
 | 留着屏幕上这张卡，只换文字 | 0 张 |
@@ -666,7 +679,11 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 <a name="ketchup"></a>
 
-### 3.17　刚回来，看看进展
+### [/ketchup](skills/ketchup/SKILL.md) · 离开后回来，快速看进展
+
+<p align="center"><img src="assets/skills-illustrations/17-ketchup.png" alt="小黑从长长的对话里抽出等你决定的一件事。错词隔几张再练？" width="435"></p>
+
+上次发完消息后，事情进展到哪了？它会把变化和还等你决定的事列出来。**只看进展，不改文件。**
 
 你离开前让 AI 检查词卡。回来看到满屏消息，**在同一个对话里只发 `/ketchup`**。
 
@@ -680,8 +697,6 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 ```
 
 > 现在答错了马上重来，容易靠刚才的印象答对。建议隔 3 张再问，更能看出还记不记得，但要等一会儿。你想选哪种？
-
-它只汇报你上次发言之后的变化，也会捞出之前还等你决定的事。**这一轮只看进展，不改文件。**
 
 <details>
 <summary>再看一个例子 · 没有事情等你定呢？</summary>
@@ -700,7 +715,9 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 <a name="ascii-board"></a>
 
-### 3.18　在聊天里画一张码图
+### [/ascii-board](skills/ascii-board/SKILL.md) · 在聊天里画码图
+
+<p align="center"><img src="assets/skills-illustrations/18-ascii-board.png" alt="小黑用井号拼出动物和食物两组词的练习进度。" width="435"></p>
 
 把你给的数字、步骤或选项，用文字和符号排成一张小图。直接在聊天里看。
 
@@ -735,15 +752,21 @@ AI 刚讲完重复加分的原因，你还是没跟上。**只发 `/ascii-board`
 
 [技能全文](skills/ascii-board/SKILL.md) · [文件夹](skills/ascii-board/) · [回目录](#skills)
 
+---
+
 <a name="favorites"></a>
 
 ## 4. GitHub 收藏
 
-GitHub 是大家分享项目的地方。下面可以看原作者的做法。标着「仅收藏」的项目不会随技能包安装。
+GitHub 是大家分享项目的地方。标着「仅收藏」的项目不会随技能包安装。
+
+[采访写作](#oil-write) · [小黑配图](#github-ian-xiaohei-illustrations) · [桌面小猫](#pawcursor) · [单词卡片](#word-card)
 
 <a name="oil-write"></a>
 
-### 4.1　[oil-write](https://github.com/oil-oil/oil-write) · 让 AI 采访你
+### [oil-write](https://github.com/oil-oil/oil-write) · 让 AI 采访你
+
+<p align="center"><img src="assets/preview/oil-write.png" alt="小黑把话筒递给读者，追问哪件事让他失望。" width="435"></p>
 
 **仅收藏**　先聊经历。AI 会沿着你的回答追问细节，记下原话，再跟你确认重点和提纲。
 
@@ -770,15 +793,17 @@ GitHub 是大家分享项目的地方。下面可以看原作者的做法。标�
 
 [读作者的技能原文](https://github.com/oil-oil/oil-write/blob/main/skills/oil-write/SKILL.md) · [回目录](#skills)
 
+---
+
 <a name="github-ian-xiaohei-illustrations"></a>
 
-### 4.2　[Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) · 小黑配图
-
-**已收进技能包**　手册里的小黑插图就用了 Ian 的方法。下面是他的原图。
-
-**信任桥**　怎样让一个陌生人慢慢相信你？小黑把证据一块块铺在脚下，每多一份，桥就往前长一截。
+### [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) · 小黑配图
 
 <p align="center"><img src="skills/ian-xiaohei-illustrations/assets/examples/14-trust-bridge.png" alt="小黑在两座山崖间铺桥，每一块桥板都是一份证据。" width="595"></p>
+
+**已收进技能包**　手册里的小黑插图就用了 Ian 的方法。上图是他的原作。
+
+**信任桥**　怎样让一个陌生人慢慢相信你？小黑把证据一块块铺在脚下，每多一份，桥就往前长一截。
 
 <details>
 <summary>再看一张 · 想法压机</summary>
@@ -790,6 +815,38 @@ GitHub 是大家分享项目的地方。下面可以看原作者的做法。标�
 </details>
 
 [看小黑技能演示](#ian-xiaohei-illustrations) · [读作者的技能原文](https://github.com/helloianneo/ian-xiaohei-illustrations/blob/main/ian-xiaohei-illustrations/SKILL.md) · [回目录](#skills)
+
+---
+
+<a name="pawcursor"></a>
+
+### [PawCursor](https://github.com/miniongk/PawCursor) · 追着鼠标跑的桌面小猫
+
+<p align="center"><img src="assets/preview/pawcursor.gif" alt="作者的动作演示。小猫追着指针跑，抬爪拍它，还会蹭手。" width="620"></p>
+
+**仅收藏 · Windows 10 / 11（64 位）**　把鼠标移远，小猫会追过去。指针在它头顶轻轻来回移动，它会眯起眼睛蹭你。
+
+**观察一下**　你突然把鼠标移到另一边，小猫是整个身子一起转，还是先转头？上面是作者的动作演示，镜头跟着小猫走。实际使用时桌面不动。
+
+[看作者的玩法说明](https://github.com/miniongk/PawCursor#readme) · [回到收藏](#favorites)
+
+---
+
+<a name="word-card"></a>
+
+### [单词卡片](https://github.com/lijigang/write-prompt/blob/main/claude-prompt-%E5%8D%95%E8%AF%8D%E5%8D%A1%E7%89%87.org) · 李继刚的英文记忆卡
+
+<p align="center"><img src="assets/preview/word-card.png" alt="示例词卡。小黑把太阳装进花心。sun 加 flower 组成 sunflower，向日葵。" width="480"></p>
+
+**仅收藏 · 提示词**　输入一个英文单词，让 AI 拆开讲意思，再把联想故事、图和例句放到一张卡上。上图是手册自制的示例。
+
+**试试看**　打开[李继刚的原文](https://github.com/lijigang/write-prompt/blob/main/claude-prompt-%E5%8D%95%E8%AF%8D%E5%8D%A1%E7%89%87.org)，把代码框里的提示词复制给 AI。等它问你想记哪个词，发 `sunflower`。
+
+> `sun` 是太阳，`flower` 是花。想象小黑把太阳装进花心，一朵向日葵就开了。
+>
+> I planted a sunflower. 我种了一棵向日葵。
+
+[回到收藏](#favorites)
 
 <a name="rules"></a>
 
@@ -840,6 +897,7 @@ python3 skills/install.py --update
 6. eli5 参考社区通俗讲解方法，增加离线 HTML 图解。clean-intent 和 readme-master 来自个人技能库。stop-slop 的写作方法来源见[技能原文](skills/stop-slop/SKILL.md)。
 7. [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations/tree/0741fd1a914883e2e3b39233d046310b8ac11193/ian-xiaohei-illustrations) 由 Ian 创作。随包保留[原版技能](skills/ian-xiaohei-illustrations/)、[MIT 许可](skills/ian-xiaohei-illustrations/LICENSE)和[作者说明](skills/ian-xiaohei-illustrations/NOTICE.md)。收藏区展示 Ian 的原图。技能演示用的是手册按这套方法生成的插图。
 8. max、your-call 和 ascii-board 来自个人技能库。这里用通用协作规则和词卡示例，保留码图模板与检查工具。
+9. [PawCursor 动作演示](https://github.com/miniongk/PawCursor/blob/main/docs/actions.gif) 来自 miniongk 的 [PawCursor](https://github.com/miniongk/PawCursor)，保留原图和下方 MIT 许可。
 
 **pstack**
 
@@ -870,6 +928,30 @@ SOFTWARE.
 MIT License
 
 Copyright (c) 2026 Matt Pocock
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+**PawCursor**
+
+MIT License
+
+Copyright (c) 2026 miniongk
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
