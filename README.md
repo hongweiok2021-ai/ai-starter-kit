@@ -9,7 +9,7 @@
 
 你可以让 AI 画图讲清一个概念，陪你聊明史读后感，或把背词网页改漂亮。
 
-**什么是技能（Skill）？** 把经常对 AI 说的要求和步骤存起来，下次只要叫出它的名字。
+**什么是技能（Skill）？** 把经常对 AI 说的一长串要求和步骤存起来，给它取个名字。以后一个词就能让 AI 照着做。
 
 **手动使用**　AI 说了一大段你没听懂的话。发 `/bro`，它就会把刚才那段话换成几句大白话。
 
@@ -48,40 +48,40 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 ## 2. 你现在想做什么？
 
-点技能名看图和用法。**不知道从哪儿开始？** 挑一句今天没听懂的话，试试 [画成图解](#eli5)。
+**没听懂 AI 刚才说的话？** 想听几句大白话，发 [`/bro`](#bro)。想在聊天里看图，发 [`/ascii-board`](#ascii-board)。想留一页图解慢慢看，用 [`/eli5`](#eli5)。
 
 | 技能原名 | 用途 |
 | --- | --- |
-| [`/eli5`](#eli5) | 交互图解 |
-| [`/bro`](#bro) | 讲大白话 |
-| [`/grill-me`](#grill-me) | 多轮追问 |
-| [`/clean-intent`](#clean-intent) | 整理口述 |
-| [`/sharpen`](#sharpen) | 深入提问 |
-| [`/deep-research`](#deep-research) | 查证原文 |
+| [`/eli5`](#eli5) | 图解网页 |
+| [`/bro`](#bro) | 白话重讲 |
+| [`/grill-me`](#grill-me) | 让 AI 追问 |
+| [`/clean-intent`](#clean-intent) | 理顺口述 |
+| [`/sharpen`](#sharpen) | 改写提问 |
+| [`/deep-research`](#deep-research) | 查证说法 |
 | [`/teach`](#teach) | 看懂代码 |
-| [`/anatomy`](#anatomy) | 拆解零件 |
-| [`/reframe`](#reframe) | 说清需求 |
+| [`/anatomy`](#anatomy) | 立体模型 |
+| [`/reframe`](#reframe) | 学专业词 |
 | [`/ui-master`](#ui-master) | 美化网页 |
-| [`/stop-slop`](#stop-slop) | 删掉套话 |
+| [`/stop-slop`](#stop-slop) | 去掉 AI 腔 |
 | [`/ian-xiaohei-illustrations`](#ian-xiaohei-illustrations) | 小黑配图 |
 | [`/readme-master`](#readme-master) | 项目存档 |
-| [`/in-your-own-words`](#in-your-own-words) | 复述目标 |
-| [`/your-call`](#your-call) | 自主执行 |
-| [`/max`](#max) | 实测改进 |
-| [`/ketchup`](#ketchup) | 回顾进展 |
-| [`/ascii-board`](#ascii-board) | 画码图 |
+| [`/in-your-own-words`](#in-your-own-words) | 让 AI 复述 |
+| [`/your-call`](#your-call) | 让 AI 做主 |
+| [`/max`](#max) | 提速减步骤 |
+| [`/ketchup`](#ketchup) | 补看进展 |
+| [`/ascii-board`](#ascii-board) | 画图回答 |
 
 ## 3. 看技能怎么用
 
-标题里的蓝色技能名可以打开原文。AI 已经看过材料时，可以只发技能名。换个话题，就把这次的问题或原文接在后面。
+点标题里的技能名可以读原文。AI 已经知道你在说什么时，通常只发技能名就行。下面的对话是用法示例。
 
 <a name="eli5"></a>
 
-### [/eli5](skills/eli5/SKILL.md) · 把难题画成能动手试的图解
+### [/eli5](skills/eli5/SKILL.md) · 把难题画成图解网页
 
 <p align="center"><img src="assets/preview/eli5.gif" alt="蓝圆画出来后，点击让直径从 40 像素变成 80 像素，再点恢复。" width="620"></p>
 
-先用一句话讲明白，再做一个能离线打开的图解网页，让你自己试。
+想看懂一个概念？AI 会把答案放在网页开头，用大图和例子讲清原因，再给你一个能自己试的办法。保存的网页断网也能打开。
 
 **你发**　`/eli5` 渲染和交互有什么区别？
 
@@ -108,11 +108,11 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 <a name="bro"></a>
 
-### [/bro](skills/bro/SKILL.md) · 把上一条回答讲成大白话
+### [/bro](skills/bro/SKILL.md) · 让 AI 用大白话重讲一遍
 
 <p align="center"><img src="assets/skills-illustrations/03-bro.png" alt="小黑把「尚未同步」翻成「别的设备还看不到」。" width="435"></p>
 
-在原对话里发，AI 会重讲上一条回答。数字、条件和没把握的地方都要留着。
+AI 会用几句短话重讲上一条回答，保留关键数字、条件和没把握的地方。也能只讲你点名的那一句。
 
 AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取最新版本」。你回 `/bro`。
 
@@ -135,11 +135,11 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 <a name="grill-me"></a>
 
-### [/grill-me](skills/grill-me/SKILL.md) · 一轮轮追问，把想法问透
+### [/grill-me](skills/grill-me/SKILL.md) · 让 AI 追问你，把想法问透
 
 <p align="center"><img src="assets/skills-illustrations/04-grill-me.png" alt="小黑手举两张词卡，问你想先练认词还是先练拼写。" width="435"></p>
 
-一轮可以问好几件事，每个问题都给建议。你怎么答，决定下一轮怎么问。最后由你确认方案。
+你有个想法，却不知道还漏了什么。AI 每轮把现在能问的事一起问，每题给个建议。你答完，它再顺着答案往下问，最后等你确认。
 
 **你发**　`/grill-me` 我想做一个背日语单词的小网页。
 
@@ -178,11 +178,11 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 <a name="clean-intent"></a>
 
-### [/clean-intent](skills/clean-intent/SKILL.md) · 把口述理成能发的消息
+### [/clean-intent](skills/clean-intent/SKILL.md) · 把口述整理成能发的消息
 
 <p align="center"><img src="assets/skills-illustrations/05-clean-intent.png" alt="小黑剪掉「嗯」「就是」，保留「可能会晚到」里的「可能」。" width="435"></p>
 
-删掉口头停顿和重复，保留你的语气、犹豫和承诺。整理好交给你，发不发由你决定。
+口述里有重复、停顿，重点藏在最后？AI 会把重点放到前面，保留你的语气和原意。发不发由你决定。
 
 **你发**　`/clean-intent` 明天我去啊，就是我可能晚到 10 分钟，嗯，你们先别等我，我肯定去。
 
@@ -205,19 +205,19 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 <a name="sharpen"></a>
 
-### [/sharpen](skills/sharpen/SKILL.md) · 把问题问得更深
+### [/sharpen](skills/sharpen/SKILL.md) · 帮你像行家一样提问
 
 <p align="center"><img src="assets/skills-illustrations/06-sharpen.png" alt="小黑用放大镜看「好卡啊」，把问题改成「画面卡还是网慢？」" width="435"></p>
 
-先找出行家会看什么原始材料、用什么办法验证，再替你改写提问。
+想让 AI 查得更深，却不知道怎么问？它会找出行家会看什么、怎么试、凭什么判断，再把你的问题改写成能直接用的提问。
 
 **你发**　`/sharpen` 玩游戏很卡，怎么办？
 
-**先补上判断依据**　卡的时候，画面每秒能画几帧？网络传消息要等多久？把同一局里流畅和卡顿的两段录下来对照。
+**行家会先分清**　是画面跟不上，还是按了键要等半天才有反应？对照同一局里流畅和卡顿两段的画面、帧率和网络延迟，比只听一句「好卡」更容易判断。
 
 **改写后的问题**
 
-> 教我打开游戏里的帧率和网络延迟显示。我会录下同一局里流畅和卡顿的片段。请对比两段的读数，告诉我更像哪种问题、还要怎么试才能确认。
+> 我会录下同一局里流畅和卡顿的片段，画面里有帧率和网络延迟。先对比两段读数，再设计一个只改一个条件的小实验。根据实测结果建议我先改哪项设置，画质降到哪档由我选。
 
 <details>
 <summary>再看一个例子 · 怎样知道按钮改对了？</summary>
@@ -239,11 +239,11 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 <a name="deep-research"></a>
 
-### [/deep-research](skills/deep-research/SKILL.md) · 查原文，核对说法
+### [/deep-research](skills/deep-research/SKILL.md) · 对照几份原文，查清哪种说法可信
 
 <p align="center"><img src="assets/skills-illustrations/07-deep-research.png" alt="小黑对照《明史》两处记载，给「漏读关键句」画上红线。" width="435"></p>
 
-找到原始记录，把能证实的事和还不知道的事分开。查网上的资料要能联网搜索，也可以直接交给它材料。
+看到几种说法，拿不准该信谁？AI 会追到原文，把证据放在结论旁边，指出哪儿还说不准。可以交给它材料，也可以让能联网的助手去查。
 
 **你发**　`/deep-research` 杨涟弹劾魏忠贤时，天启皇帝听全了那二十四条罪吗？
 
@@ -276,24 +276,24 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 <a name="teach"></a>
 
-### [/teach](skills/teach/SKILL.md) · 看懂自己的代码
+### [/teach](skills/teach/SKILL.md) · 看懂这段代码在干什么
 
 <p align="center"><img src="assets/preview/teach.gif" alt="在第 3 张「鸟」点下一张，回到第 1 张「猫」，再翻到狗和鸟。" width="620"></p>
 
-把现有文件或代码交给 AI。它会沿着你的一次操作，讲清哪里变了、为什么会这样、怎么验证。
+打开正在做的项目，指给 AI 看你没弄懂的地方。它会沿着一次操作，找到起作用的代码，讲清原理，再教你怎么亲手验证。只讲解，不改文件。
 
 假设你正打开自己做的词卡项目。
 
 **你发**　`/teach` 只有 3 张词卡，为什么翻不完？
 
-> 看「下一张」按钮的代码。只要当前是最后一张，下次就从开头取。你看到「鸟」时再翻一次，就会回到「猫」。
+> 看「下一张」按钮的代码。如果你已经在最后一张，再点一次，它就把位置调回开头。所以你看到的是**猫 → 狗 → 鸟 → 猫**。试试在「鸟」那张再点一下。
 
 <details>
 <summary>再看一个例子 · 连点正确答案，为什么只加 1 分？</summary>
 
 **你发**　`/teach` 为什么我连点两次「猫」，只加了 1 分？
 
-> 每道题都有个「加过分」的记号。第一次答对，网页加 1 分，顺手做个记号。再点时，它看到记号就不会重复加分。
+> 每道题都有个叫 `credited` 的记号，意思是「加过分了」。第一次答对，网页加 1 分，顺手做个记号。再点时，`if (credited) return` 让它看到记号就停下。换一道题，记号才会清掉。
 
 <p align="center"><img src="assets/preview/score.gif" alt="连点两次猫，只加 1 分。到下一题点狗，得分变成 2。" width="390"></p>
 
@@ -326,11 +326,11 @@ function nextQuestion() {
 
 <a name="anatomy"></a>
 
-### [/anatomy](skills/anatomy/SKILL.md) · 看零件怎么一起动
+### [/anatomy](skills/anatomy/SKILL.md) · 做个能动手试的立体模型
 
 <p align="center"><img src="assets/preview/anatomy.gif" alt="按下开关，铜片接通电路，灯泡亮起。松开后弹簧复位，灯灭。" width="520"></p>
 
-把机械原理做成能动手试的立体网页。动一个部件，就能看到其他部件怎么跟着变。
+想知道按下开关时，里面的零件怎么动？AI 会用代码做一个立体网页模型。你可以一边操作，一边观察里面发生了什么。
 
 **你发**　`/anatomy` 按下开关，灯泡为什么会亮？
 
@@ -359,11 +359,11 @@ function nextQuestion() {
 
 <a name="reframe"></a>
 
-### [/reframe](skills/reframe/SKILL.md) · 把「不对劲」说成能改的要求
+### [/reframe](skills/reframe/SKILL.md) · 用行家的话说准你的要求
 
 <p align="center"><img src="assets/skills-illustrations/10-reframe.png" alt="小黑用聚光灯把视线引向「开始练习」，示意怎么安排视觉层级。" width="435"></p>
 
-先区分几种可能，再找专业词、借用别的行业的办法，最后帮你把要求重写一遍。
+你看得出哪里别扭，却不知道叫什么。AI 会对照你的作品，教你辨别相近的专业词，借别的行业的做法，帮你重写要求。
 
 **你发**　`/reframe` 同学先看到头像和打卡天数，找了半天才看到「开始练习」，一找到就点了。
 
@@ -429,11 +429,11 @@ function nextQuestion() {
 
 <a name="ui-master"></a>
 
-### [/ui-master](skills/ui-master/SKILL.md) · 把粗糙的网页做漂亮
+### [/ui-master](skills/ui-master/SKILL.md) · 把网页改得好看又好用
 
 <p align="center"><img src="assets/preview/wordcard.gif" alt="同一张日语词卡，左边是原稿，右边是精修版。两边同时翻面、选择再练一次。" width="620"></p>
 
-打开要改的网页项目。AI 会调整排版、字号、间距和配色，做出能操作的版本，再检查原来的功能。
+打开网页项目，AI 会调整文字、颜色、留白和按钮，做出能操作的版本。有浏览器时，它还会在电脑和手机宽度下试用。只有截图，也可以先问怎么改。
 
 正在做日语词卡，网页已经能用。你只发 `/ui-master`。
 
@@ -460,11 +460,11 @@ function nextQuestion() {
 
 <a name="stop-slop"></a>
 
-### [/stop-slop](skills/stop-slop/SKILL.md) · 去掉套话，保留你的口气
+### [/stop-slop](skills/stop-slop/SKILL.md) · 去掉文章里的 AI 腔
 
 <p align="center"><img src="assets/skills-illustrations/12-stop-slop.png" alt="小黑擦掉「受益匪浅」，留下「同桌点了三次标题」。" width="435"></p>
 
-把写过的段落交给它。它会删掉套话，把绕口的句子写直，保留你看到的事和你自己的判断。
+把写好的段落交给它。AI 会删掉套话，把绕口的句子写直，保留你看到的事、自己的判断和还没想明白的地方。
 
 **你发**　`/stop-slop` 为了提升标题的醒目程度，我将其设置为蓝色。同桌误以为该标题是按钮，对其连续进行了三次点击。此次实训让我受益匪浅。今后我打算仅对可点击的文字使用蓝色。
 
@@ -495,11 +495,11 @@ function nextQuestion() {
 
 <a name="ian-xiaohei-illustrations"></a>
 
-### [/ian-xiaohei-illustrations](skills/ian-xiaohei-illustrations/SKILL.md) · 小黑配图
+### [/ian-xiaohei-illustrations](skills/ian-xiaohei-illustrations/SKILL.md) · 给文章配小黑插图
 
 <p align="center"><img src="assets/skills-illustrations/01-skills.png" alt="小黑把一长串要求折起来，塞进一个写着 /eli5 的按键。" width="465"></p>
 
-挑出文章里值得画的地方，想一个小黑能做的动作。可以先要配图方案，生成新图片需要 AI 能调用生图工具。
+给它一段文章，它会挑出最值得画的地方，想一个小黑能做的动作。问「怎么配图」会得到方案，想拿到插图就说「画一张」，需要助手能生图。
 
 **你发**　`/ian-xiaohei-illustrations` 一个技能能把一长串要求缩成一个词。这句怎么配图？
 
@@ -526,13 +526,13 @@ function nextQuestion() {
 
 <a name="readme-master"></a>
 
-### [/readme-master](skills/readme-master/SKILL.md) · 给整个项目存个档
+### [/readme-master](skills/readme-master/SKILL.md) · 给项目存档，换个 AI 也能接着做
 
 <p align="center"><img src="assets/skills-illustrations/13-readme-master.png" alt="小黑插入写着「README 项目存档 100%」的存档卡，屏幕亮起「继续项目」。" width="435"></p>
 
-README 是项目的外置记忆。把目标、约定、文件位置、进度和未解决的问题记全。下次换个 AI，读完存档和项目文件就能接着做。
+AI 会核对项目文件，把目标、定好的事、不能改的地方、进度和下一步写进 README。这是项目的外置记忆。旧聊天清空了，新 AI 也能顺着它找到文件，接着做。
 
-你和 AI 刚做完日语词卡，项目还开着，前面的讨论也都在。**只发 `/readme-master`**。
+日语词卡今天先做到这儿。项目还开着，**只发 `/readme-master`**。
 
 **示例存档节选**
 
@@ -562,7 +562,7 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 **新 AI 读档后**
 
-> 新 AI 读完后说「排到队尾已经测过了。我先给猫选『再练一次』，看到狗时关闭网页，再打开看显示哪张卡。结果出来前，先把这项留在待验证里。」
+> 排到队尾已经测过了。我先给猫选「再练一次」，看到狗时关闭网页，再打开看显示哪张卡。
 
 存档里要记全接手需要的信息。源代码和素材仍保存在项目里，接手的 AI 也要能读到。
 
@@ -576,19 +576,19 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 <a name="in-your-own-words"></a>
 
-### [/in-your-own-words](skills/in-your-own-words/SKILL.md) · 复述你的目标
+### [/in-your-own-words](skills/in-your-own-words/SKILL.md) · 让 AI 复述你的目标，听听它懂没懂
 
 <p align="center"><img src="assets/skills-illustrations/14-in-your-own-words.png" alt="你说看见猫想不起词，小黑问你是不是想练看图说词。" width="435"></p>
 
-怕 AI 会错意？让它用自己的话说出**你遇到了什么问题，想要什么结果**。听完就知道它理解得对不对。
+担心 AI 会错意？让它用自己的话说出**你遇到了什么问题、想要什么结果**。动手前，先听听它理解得对不对。
 
 你刚说「我背日语的时候，看着『ねこ』知道是猫。可一看到猫的图，脑子里就空了。词卡能不能换个练法？」
 
 **只发 `/in-your-own-words`**
 
-> 你看到日语能认出来，看到图片却想不起日语。你想先看图，自己说出单词，再翻卡核对。
+> 你看到日语能认出来，看到图片却想不起日语。我猜你想练的是看图说出日语，对吗？
 
-如果你想练的是**写出来**，这时就能纠正它。
+如果你想练的是**写出来**，这时就能纠正它。想让 AI 帮你整理成能发给别人的话，用 [`/clean-intent`](#clean-intent)。
 
 <details>
 <summary>再看一个例子 · 和整理口述有什么区别？</summary>
@@ -608,11 +608,11 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 <a name="your-call"></a>
 
-### [/your-call](skills/your-call/SKILL.md) · 让 AI 选办法，做完自测
+### [/your-call](skills/your-call/SKILL.md) · 你定目标，AI 想办法做完
 
 <p align="center"><img src="assets/skills-illustrations/15-your-call.png" alt="小黑自己验证修复效果。连按 3 次，记分牌上只有 1 分。" width="435"></p>
 
-目标已经说清楚了。遇到有把握、能撤回的技术选择，AI 自己选办法，动手做完，再试给你看。
+你定好目标后，能撤回、有把握的事交给 AI 选办法、做完、自测。遇到删原件这样的风险，或两种做法各有代价、只有你能选时，它会停下来问你。
 
 你让 AI 修复小测重复加分。它问「把按钮锁住，还是记住这题已经给过分了？」
 
@@ -641,24 +641,24 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 <a name="max"></a>
 
-### [/max](skills/max/SKILL.md) · 找出瓶颈，实测改进效果
+### [/max](skills/max/SKILL.md) · 让 AI 挑战极限，提速 100 倍或把步骤减半
 
 <p align="center"><img src="assets/skills-illustrations/16-max.png" alt="左边每次翻卡都重画整叠，右边小黑保留一张卡，只换里面的字。" width="435"></p>
 
-让 AI 找出最拖慢速度的那一步，换个做法，再用同一批材料测一次。目标是用现有资源做到更好，原有功能都得保留。
+小修小改没用？让 AI 跳出原来的做法，想想哪一步能整个省掉。成本不能加，功能不能少。**100 倍是挑战目标，能快多少要实测。**
 
 **你发**　`/max` 词库一大，翻到下一张就卡。
 
-**词卡小实验**　准备 1,000 个词。打开第 1 张后，连翻 10 次。
+**AI 换了个问法**　屏幕上只看得见一张卡，为什么每翻一次，都要重做 1,000 张？
 
-| 做法 | 新建卡片数 |
-| --- | ---: |
-| 每次重画全部卡片，再藏起其余的 | 10,000 张 |
-| 留着屏幕上这张卡，只换文字 | 0 张 |
+| 连翻 10 次 | 新建卡片 | 更新用时 |
+| --- | ---: | ---: |
+| 每次重做整叠 | 10,000 张 | 24.2 毫秒 |
+| 留下这张，只换字 | 0 张 | 2.65 毫秒 |
 
-两版翻出的单词和顺序一样。再用 1 个词、3 个词试，翻到末尾都能回到开头。
+**更新卡片这一步，速度约为原来的 9 倍。** 两版翻出来的词和顺序一样，只有 1 个词或 3 个词时，翻到末尾也能回到开头。
 
-这里数的是浏览器新建的卡片。要知道快了几秒，还得在你的设备上计时。
+这次用 1,000 个模拟单词，在同一台电脑的 Chrome 里各测 20 轮，取中间值。表里只算更新卡片的时间，整页的速度还得另测。
 
 <details>
 <summary>再看一个例子 · 为了提速，能把功能砍掉吗？</summary>
@@ -671,7 +671,7 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 </details>
 
-手动调用。它会配合 [`/your-call`](#your-call) 推进能撤回的改动。目标可以定得很高，实际提升看测试结果。
+手动调用。要把改进做出来时，它会配合 [`/your-call`](#your-call) 自己试办法、测结果。
 
 [技能全文](skills/max/SKILL.md) · [文件夹](skills/max/) · [回目录](#skills)
 
@@ -679,31 +679,38 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 <a name="ketchup"></a>
 
-### [/ketchup](skills/ketchup/SKILL.md) · 离开后回来，快速看进展
+### [/ketchup](skills/ketchup/SKILL.md) · 看进展，知道哪些事等你定
 
 <p align="center"><img src="assets/skills-illustrations/17-ketchup.png" alt="小黑从长长的对话里抽出等你决定的一件事。错词隔几张再练？" width="435"></p>
 
-上次发完消息后，事情进展到哪了？它会把变化和还等你决定的事列出来。**只看进展，不改文件。**
+聊天已经刷了好几屏？AI 会从你上次发言往后查，把变化画成码图。所有还等你决定的事，连同建议和理由，也会一起列出来。
 
-你离开前让 AI 检查词卡。回来看到满屏消息，**在同一个对话里只发 `/ketchup`**。
+你离开前让 AI 检查词卡，回来在原对话**只发 `/ketchup`**。它默认用 [`/ascii-board`](#ascii-board) 的画法，只汇报，不改文件。
 
-> 有 1 件事等你定。错词隔多久再出现？
+> 有 1 件事等你定。答错的词，隔几张再练？
 
 ```text
-刚才检查了什么
-──────────────────────────
+刚才的检查
+──────────────────────
 重复加分 │ 🟢 连点只算 1 分
 离线翻卡 │ 🟢 断网也能翻
 ```
 
-> 现在答错了马上重来，容易靠刚才的印象答对。建议隔 3 张再问，更能看出还记不记得，但要等一会儿。你想选哪种？
+```text
+答错了「猫」
+──────────────────────
+马上再练 │ 猫 → 猫 → 狗 → 鸟 → 鱼
+隔开再练 │ 猫 → 狗 → 鸟 → 鱼 → 猫
+```
+
+> 现在马上再练，能立刻纠错，也容易靠刚看过的答案过关。建议隔 3 张，虽然多等一会儿，更能看出你还记不记得。这样改吗？
 
 <details>
-<summary>再看一个例子 · 没有事情等你定呢？</summary>
+<summary>如果没有事情等你决定呢？</summary>
 
 你让 AI 检查读后感里的引文，回来发 `/ketchup`。
 
-> 现在不用你做决定。我核过 2 处引文，和原文一致。还有 1 处没核完，我可以继续查。
+> 现在不用你做决定。2 处引文和原文一致，剩下 1 处我还在查。
 
 想让新对话接手整个项目，用 [`/readme-master`](#readme-master) 留下项目存档。
 
@@ -715,40 +722,55 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 <a name="ascii-board"></a>
 
-### [/ascii-board](skills/ascii-board/SKILL.md) · 在聊天里画码图
+### [/ascii-board](skills/ascii-board/SKILL.md) · 把答案画出来，一眼看懂
 
 <p align="center"><img src="assets/skills-illustrations/18-ascii-board.png" alt="小黑用井号拼出动物和食物两组词的练习进度。" width="435"></p>
 
-把你给的数字、步骤或选项，用文字和符号排成一张小图。直接在聊天里看。
+不管问什么，都可以在问题前加 `/ascii-board`。AI 会直接在聊天里用文字和符号画出重点，这就叫**码图**。已经有一大段回答？只回 `/ascii-board` 就行。
 
-**你发**　`/ascii-board` 日语每组 10 个词，动物记住 10 个，食物 6 个，天气还没练。
+**常用搭配**　[`/ketchup`](#ketchup) 找出你错过的进展和要做的选择，`/ascii-board` 把它们画出来。只发 `/ketchup` 就够了。
+
+**单独用也行**　`/ascii-board` 10 秒动画，每秒 30 帧。电脑一张接一张地画，每张要 2 秒，得等多久？
+
+```text
+10 秒动画要画多久？
+──────────────────────
+每秒 30 张 × 10 秒
+     ↓
+总共 300 张 × 每张 2 秒
+     ↓
+需要 600 秒 = 10 分钟
+```
+
+> 电脑画完一张要 2 秒，播放时一秒却要放 30 张。
+
+<details>
+<summary>怎么选？用一张图看清 2 种练法的区别</summary>
+
+**你发**　`/ascii-board` 明天看日语选中文，今晚怎么练词卡？
+
+```text
+先看词卡的哪面？
+──────────────────────
+先看日语 │ ねこ → 猫　 练认词
+先看中文 │ 猫 → ねこ　 练回想
+```
+
+> 明天考的是认词，今晚先看日语，遮住中文自己想。
+
+**想看哪组还得练？** 告诉 AI「每组 10 个词。动物记住了 10 个，食物 6 个，天气还没练」，再发 `/ascii-board`。
 
 ```text
 每格代表 2 个词
-──────────────────────────
+──────────────────────
 动物 │ 🟢 [#####] 10/10
 食物 │ 🟡 [###--]  6/10
 天气 │ ⚪ [-----]  0/10
 ```
 
-<details>
-<summary>再看一个例子 · 为什么同一道题得了 2 分？</summary>
-
-AI 刚讲完重复加分的原因，你还是没跟上。**只发 `/ascii-board`**。
-
-```text
-同一道题得了 2 分
-──────────────────────────
-第一次点 │ 🟢 答对，加 1 分
-按钮状态 │ 🔴 还可以再点
-第二次点 │ 🔴 又加了 1 分
-```
-
-[`/ketchup`](#ketchup) 帮你找出刚才发生了什么。`/ascii-board` 把已经知道的事画清楚。
-
 </details>
 
-也可说「把刚才那段画成码图」
+也可以直接说「把刚才那段画成码图」。
 
 [技能全文](skills/ascii-board/SKILL.md) · [文件夹](skills/ascii-board/) · [回目录](#skills)
 
@@ -889,7 +911,7 @@ python3 skills/install.py --update
 <details>
 <summary>来源与许可</summary>
 
-1. [pstack](https://github.com/backnotprop/pstack) 提供了 sharpen、reframe 的正文和 bro、teach 的改编基础。teach 也借鉴了 how 和 why。[in-your-own-words](https://github.com/backnotprop/pstack/blob/main/skills/in-your-own-words/SKILL.md) 保留原文，补充中文触发说明。[ketchup](https://github.com/backnotprop/pstack/blob/main/skills/ketchup/SKILL.md) 改用码图展示进度。下方保留 MIT 许可。
+1. [pstack](https://github.com/backnotprop/pstack) 提供了 sharpen、reframe 的正文和 bro、teach 的改编基础。teach 也借鉴了 how 和 why。[in-your-own-words](https://github.com/backnotprop/pstack/blob/main/skills/in-your-own-words/SKILL.md) 保留原文，补充中文触发说明。[ketchup](https://github.com/backnotprop/pstack/blob/main/skills/ketchup/SKILL.md) 用 ascii-board 的码图展示变化和待选方案。下方保留 MIT 许可。
 2. grill-me 改编自 [Matt Pocock 的 skills](https://github.com/mattpocock/skills)，增加了中文引导和分轮提问。下方保留 MIT 许可。
 3. [Anatomy](https://github.com/wheresryan22/anatomy) 的[许可](skills/anatomy/LICENSE)随技能保留。开关演示取自 [push-button](skills/anatomy/examples/push-button/build.mjs)，调整了配色、中文提示和自动播放。
 4. deep-research 改编自 [Gemini DemoLab](https://github.com/google-gemini/demolab/tree/main/skills/deep-research)，针对中文资料核对和助手的联网条件做了调整。见 [Apache 2.0 许可](skills/deep-research/LICENSE)。
