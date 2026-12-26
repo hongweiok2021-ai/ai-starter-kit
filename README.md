@@ -50,11 +50,11 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 **没听懂 AI 刚才说的话？** 想听几句大白话，发 [`/bro`](#bro)。想在聊天里看图，发 [`/ascii-board`](#ascii-board)。想留一页图解慢慢看，用 [`/eli5`](#eli5)。
 
-| 技能原名 | 用途 |
+| 技能原名 | &nbsp;&nbsp;能做什么&nbsp;&nbsp; |
 | --- | --- |
 | [`/eli5`](#eli5) | 图解网页 |
 | [`/bro`](#bro) | 白话重讲 |
-| [`/grill-me`](#grill-me) | 让 AI 追问 |
+| [`/grill-me`](#grill-me) | 多轮追问 |
 | [`/clean-intent`](#clean-intent) | 理顺口述 |
 | [`/sharpen`](#sharpen) | 改写提问 |
 | [`/deep-research`](#deep-research) | 查证说法 |
@@ -62,12 +62,12 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 | [`/anatomy`](#anatomy) | 立体模型 |
 | [`/reframe`](#reframe) | 学专业词 |
 | [`/ui-master`](#ui-master) | 美化网页 |
-| [`/stop-slop`](#stop-slop) | 去掉 AI 腔 |
+| [`/stop-slop`](#stop-slop) | 去 AI 味 |
 | [`/ian-xiaohei-illustrations`](#ian-xiaohei-illustrations) | 小黑配图 |
 | [`/readme-master`](#readme-master) | 项目存档 |
-| [`/in-your-own-words`](#in-your-own-words) | 让 AI 复述 |
-| [`/your-call`](#your-call) | 让 AI 做主 |
-| [`/max`](#max) | 提速减步骤 |
+| [`/in-your-own-words`](#in-your-own-words) | 复述目标 |
+| [`/your-call`](#your-call) | 自主执行 |
+| [`/max`](#max) | 大幅提速 |
 | [`/ketchup`](#ketchup) | 补看进展 |
 | [`/ascii-board`](#ascii-board) | 画图回答 |
 
@@ -135,7 +135,7 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 <a name="grill-me"></a>
 
-### [/grill-me](skills/grill-me/SKILL.md) · 让 AI 追问你，把想法问透
+### [/grill-me](skills/grill-me/SKILL.md) · 让 AI 把你的想法问透
 
 <p align="center"><img src="assets/skills-illustrations/04-grill-me.png" alt="小黑手举两张词卡，问你想先练认词还是先练拼写。" width="435"></p>
 
@@ -178,7 +178,7 @@ AI 刚说「保存请求已超时，无法确认数据是否写入成功」。�
 
 <a name="clean-intent"></a>
 
-### [/clean-intent](skills/clean-intent/SKILL.md) · 把口述整理成能发的消息
+### [/clean-intent](skills/clean-intent/SKILL.md) · 把口述整理成消息
 
 <p align="center"><img src="assets/skills-illustrations/05-clean-intent.png" alt="小黑剪掉「嗯」「就是」，保留「可能会晚到」里的「可能」。" width="435"></p>
 
@@ -326,7 +326,7 @@ function nextQuestion() {
 
 <a name="anatomy"></a>
 
-### [/anatomy](skills/anatomy/SKILL.md) · 做个能动手试的立体模型
+### [/anatomy](skills/anatomy/SKILL.md) · 做能操作的立体模型
 
 <p align="center"><img src="assets/preview/anatomy.gif" alt="按下开关，铜片接通电路，灯泡亮起。松开后弹簧复位，灯灭。" width="520"></p>
 
@@ -608,7 +608,7 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 <a name="your-call"></a>
 
-### [/your-call](skills/your-call/SKILL.md) · 你定目标，AI 想办法做完
+### [/your-call](skills/your-call/SKILL.md) · 让 AI 拿主意并做完
 
 <p align="center"><img src="assets/skills-illustrations/15-your-call.png" alt="小黑自己验证修复效果。连按 3 次，记分牌上只有 1 分。" width="435"></p>
 
@@ -649,12 +649,12 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 **你发**　`/max` 词库一大，翻到下一张就卡。
 
-**AI 换了个问法**　屏幕上只看得见一张卡，为什么每翻一次，都要重做 1,000 张？
+**AI 换了个问法**　屏幕上只看得见一张卡，为什么每翻一次，都要重做 1,000 张？试试留下屏幕上这张卡，只换文字。
 
 | 连翻 10 次 | 新建卡片 | 更新用时 |
 | --- | ---: | ---: |
-| 每次重做整叠 | 10,000 张 | 24.2 毫秒 |
-| 留下这张，只换字 | 0 张 | 2.65 毫秒 |
+| 整叠重做 | 10,000 张 | 24.2 毫秒 |
+| 只换文字 | 0 张 | 2.65 毫秒 |
 
 **更新卡片这一步，速度约为原来的 9 倍。** 两版翻出来的词和顺序一样，只有 1 个词或 3 个词时，翻到末尾也能回到开头。
 
@@ -679,7 +679,7 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 <a name="ketchup"></a>
 
-### [/ketchup](skills/ketchup/SKILL.md) · 看进展，知道哪些事等你定
+### [/ketchup](skills/ketchup/SKILL.md) · 看进展，找出要我定的事
 
 <p align="center"><img src="assets/skills-illustrations/17-ketchup.png" alt="小黑从长长的对话里抽出等你决定的一件事。错词隔几张再练？" width="435"></p>
 
@@ -722,7 +722,7 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 <a name="ascii-board"></a>
 
-### [/ascii-board](skills/ascii-board/SKILL.md) · 把答案画出来，一眼看懂
+### [/ascii-board](skills/ascii-board/SKILL.md) · 把答案画给你看
 
 <p align="center"><img src="assets/skills-illustrations/18-ascii-board.png" alt="小黑用井号拼出动物和食物两组词的练习进度。" width="435"></p>
 
