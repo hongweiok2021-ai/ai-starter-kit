@@ -3,6 +3,7 @@
 <p align="center">
   <a href="#install"><strong>安装</strong></a> ·
   <a href="#skills"><strong>技能目录</strong></a> ·
+  <a href="#learn"><strong>学习提示词</strong></a> ·
   <a href="#seed-audio-1-5-pe"><strong>豆包配音</strong></a> ·
   <a href="#favorites"><strong>GitHub 收藏</strong></a> ·
   <a href="#rules"><strong>协作规则</strong></a>
@@ -1094,6 +1095,136 @@ python3 skills/install.py --update
 核对清单里的每个技能，报告安装结果、保留项及备份位置。提供本机仓库路径和两份豆包文档的路径，提醒用户可以让 `/seed-audio-1-5-pe` 写声音脚本。安装阶段不读取密钥、不执行配音脚本、不调用音频服务。提醒用户换个文件夹开新会话，检查技能是否启用。查线上资料需要联网，制作立体图需要 Node.js 20.10 或以上版本。小黑出图需要生图工具。
 
 </details>
+
+<a name="learn"></a>
+
+## 6. 学习提示词
+
+**挑一句最像你现在的想法，复制框里的话发给 AI。** 前六种问法都不用装技能。换个主题也能用。
+
+#### 我连该问什么都不知道 · 反向提问
+
+让 AI 先举例，再问你。你只要说哪个有意思。
+
+```text
+我想学 Blender，连该问什么都不知道。
+先举三个新手能做的有趣作品，
+其中一个要出乎我的意料。
+然后你来问我，一次只问一个问题。
+选好后，提醒我一个新手容易忽略的问题。
+带我动手试第一步。
+```
+
+**AI 可能会问**　你更想从零做出一副耳机，还是让现成的耳机模型像广告里那样转起来？
+
+<details>
+<summary><strong>我想先看懂全貌</strong> · 知识地图</summary>
+
+把陌生词放进同一个例子，看看它们怎么连起来。
+
+```text
+用做一条耳机广告的过程，
+帮我画一张 Blender 入门地图。
+把建模、材质、灯光、动画和渲染
+用箭头连起来，告诉我它们怎么配合。
+每个词只讲一句大白话。
+```
+
+**比如**　建模决定耳机的形状。材质和灯光一起决定它看起来像金属还是塑料。
+
+</details>
+
+<details>
+<summary><strong>东西太多，先学哪几招？</strong> · 二八法则</summary>
+
+挑最常用的几招先练，不用把所有菜单学一遍。
+
+```text
+我是 Blender 新手，想做一个马克杯。
+请用二八法则挑出最值得先学的操作。
+每一招能解决什么问题？哪些可以先跳过？
+带我先做出杯身，一次教一步。
+等我发截图，你再帮我看下一步。
+```
+
+**还可以追问**　如果我把杯子换成花盆，刚学的哪几招还能用？
+
+</details>
+
+<details>
+<summary><strong>跟着会做，自己就卡住</strong> · 实例学习</summary>
+
+看一次示范，试一次，最后自己来。
+
+```text
+我刚开始学日语，想在便利店买东西。
+先演示怎么买一瓶水，汉字标上假名。
+再当店员，让我试着买两瓶茶。
+等我开口，卡住了只给一点提示。
+最后换件商品，让我独立说一遍。
+```
+
+**试着接话**　你想买的饭团只剩一个了，该怎么问店员还有没有？
+
+</details>
+
+<details>
+<summary><strong>我的判断站得住吗？</strong> · 苏格拉底式提问</summary>
+
+让 AI 追问你的理由，帮你发现没考虑到的可能。
+
+```text
+我读明史时觉得，魏忠贤能掌权，
+全靠皇帝信任他。
+先问我有什么证据，再追问别的可能。
+一次只问一个，等我答完再继续。
+如果引用史料，给我能核对的出处。
+最后让我自己重新说一遍结论。
+```
+
+**AI 可能会问**　你读到的哪件事，能支持「全靠」这两个字？
+
+</details>
+
+<details>
+<summary><strong>我能讲给别人听吗？</strong> · 费曼学习法</summary>
+
+你当老师，AI 当新手。讲不清的地方，补完再讲一遍。
+
+```text
+你扮演没用过 Blender 的同学。
+我要用大白话给你讲什么是关键帧。
+先等我讲完，挑一个没讲清的地方问我。
+我答不上来时，用小例子帮我补上。
+然后换个例子，让我从头再讲一遍。
+```
+
+**AI 可能会问**　我想让耳机转得慢一点，该改它转了多少度，还是改两个关键帧之间隔了多久？
+
+</details>
+
+#### 还有一种情况 · 我到底想学会什么？
+
+装过 [`/real-need`](#real-need) 的话，可以先拿它想清楚目标，再决定学什么。
+
+```text
+/real-need 我周五要交一条 5 秒的耳机广告。
+已经有耳机的 3D 模型了。
+我打算从头学建模，来得及吗？
+```
+
+**关键在作业要求。** 如果允许用现成模型，可以先练旋转和打光。如果考的是独立建模，就从自己做一个简化的耳机外壳开始。
+
+<details>
+<summary>想了解这些方法的来历？</summary>
+
+这些问法是手册为学习场景写的例子。可以参考[范德堡大学的反向提问](https://www.vanderbilt.edu/generative-ai/prompt-patterns/)、[康奈尔大学的概念图](https://lsc.cornell.edu/how-to-study/concept-maps/)、[美国教育科学研究院的例题练习指南](https://ies.ed.gov/ncee/wwc/PracticeGuide/1)、[康涅狄格大学的苏格拉底式提问](https://cetl.uconn.edu/resources/teaching-your-course/leading-effective-discussions/socratic-questions/)和[约克大学的费曼学习法](https://subjectguides.york.ac.uk/study-revision/feynman-technique)。
+
+</details>
+
+[回到学习提示词](#learn) · [看技能目录](#skills)
+
+---
 
 <details>
 <summary>来源与许可</summary>
