@@ -1,0 +1,7 @@
+interface:
+  display_name: "mentor（行内过来人）"
+  short_description: "真心护着你的行内过来人，按二八原则主动把最关键的 20% 门道、内幕和盲区通俗讲透"
+  default_prompt: "用 $mentor 像真心照顾我的行内过来人一样，按二八原则把最要紧的 20% 门道、内幕和盲区一步步讲透。"
+
+policy:
+  allow_implicit_invocation: true

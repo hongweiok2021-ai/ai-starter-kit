@@ -17,7 +17,13 @@ Measures on every rendered viewport:
   7. Unlabelled visible icon-only <button> elements (warning)
   8. Skipped heading levels (e.g. h1 -> h4) (warning)
   9. Overlapping visible position:fixed overlays (warning)
- 10. On narrow viewports (<=480px): inputs <16px (iOS zoom trap) & buttons <40px (warning)
+ 10. On narrow viewports (<=480px): inputs <16px (iOS zoom trap) & buttons <36px (warning)
+ 11. Whole-screen spatial geometry (warnings):
+     - crampedEdgeControls: non-flush floating controls/cards awkwardly 1-7px off viewport edge
+     - floatingStackDrift: vertically stacked edge buttons with mismatched width or edge offset (>3px)
+     - edgeRailDrift: peer main sections drifting off shared left/right outer margin rail (>4px)
+     - rowFooterJigsaw: same-row sibling card footers wrapping to uneven heights (>14px diff)
+     - headingProximityInversion: non-first section headings closer to preceding content than own content
 
 Exit code: 0 if zero hard errors, 1 if any hard error, 2 on missing deps/bad args.
 """
@@ -272,6 +278,150 @@ AUDIT_JS = r"""
     }
   }
 
+  // 10. Whole-screen spatial geometry & harmony checks
+  const crampedEdgeControls = [];
+  const floatingEdgeBtns = { left: [], right: [] };
+  for (const el of document.querySelectorAll('button, a[href], [role="button"], article, [class*="card"]')) {
+    if (inHiddenAncestor(el) || !isVisible(el)) continue;
+    const cs = getComputedStyle(el);
+    const r = el.getBoundingClientRect();
+    if (r.width < 16 || r.height < 16 || r.bottom < 0 || r.top > vh) continue;
+    const isFloating = cs.position === 'fixed' || cs.position === 'absolute';
+    const leftGap = r.left;
+    const rightGap = vw - r.right;
+
+    if (isFloating && r.width < vw * 0.6 && r.height < vh * 0.6 && cs.pointerEvents !== 'none') {
+      if ((leftGap > 0.5 && leftGap < 7.5) || (rightGap > 0.5 && rightGap < 7.5)) {
+        crampedEdgeControls.push({
+          cls: (el.className || el.tagName).toString().slice(0, 32),
+          edge: leftGap > 0.5 && leftGap < 7.5 ? 'left' : 'right',
+          gapPx: Math.round(leftGap > 0.5 && leftGap < 7.5 ? leftGap : rightGap),
+        });
+      }
+      if (el.matches('button, a[href], [role="button"]') && r.width >= 24 && r.width <= 84 && r.height >= 24 && r.height <= 84) {
+        if (rightGap >= 0 && rightGap <= 48) {
+          floatingEdgeBtns.right.push({ top: r.top, w: r.width, edgeGap: rightGap });
+        } else if (leftGap >= 0 && leftGap <= 48) {
+          floatingEdgeBtns.left.push({ top: r.top, w: r.width, edgeGap: leftGap });
+        }
+      }
+    } else if (el.matches('article, [class*="card"]') && r.width > vw * 0.25 && r.width < vw - 2) {
+      if ((leftGap > 0.5 && leftGap < 7.5) || (rightGap > 0.5 && rightGap < 7.5)) {
+        crampedEdgeControls.push({
+          cls: (el.className || el.tagName).toString().slice(0, 32),
+          edge: leftGap > 0.5 && leftGap < 7.5 ? 'left' : 'right',
+          gapPx: Math.round(leftGap > 0.5 && leftGap < 7.5 ? leftGap : rightGap),
+        });
+      }
+    }
+  }
+
+  const floatingStackDrift = [];
+  for (const side of ['left', 'right']) {
+    const arr = floatingEdgeBtns[side].sort((a, b) => a.top - b.top);
+    // Keep only vertically distinct buttons (not horizontal toolbar siblings)
+    const stacked = [];
+    for (const item of arr) {
+      if (!stacked.length || item.top - stacked[stacked.length - 1].top > 20) {
+        stacked.push(item);
+      }
+    }
+    if (stacked.length >= 2) {
+      const ws = stacked.map((x) => Math.round(x.w));
+      const gs = stacked.map((x) => Math.round(x.edgeGap));
+      const wDiff = Math.max(...ws) - Math.min(...ws);
+      const gDiff = Math.max(...gs) - Math.min(...gs);
+      if (wDiff > 3 || gDiff > 3) {
+        floatingStackDrift.push({ side, count: stacked.length, widths: ws, edgeGaps: gs });
+      }
+    }
+  }
+
+  // Peer main sections sharing outer left/right edge rail
+  const edgeRailDrift = [];
+  const mainEl = document.querySelector('main');
+  if (mainEl && !inHiddenAncestor(mainEl)) {
+    const sections = [...mainEl.children].filter((el) => {
+      if (inHiddenAncestor(el) || !isVisible(el)) return false;
+      const cs = getComputedStyle(el);
+      if (cs.position === 'fixed' || cs.position === 'absolute') return false;
+      const r = el.getBoundingClientRect();
+      if (r.height < 28 || r.width < mainEl.getBoundingClientRect().width * 0.5) return false;
+      // Ignore intentional full-bleed sections spanning exact viewport width
+      if (r.left <= 1 && vw - r.right <= 1) return false;
+      return true;
+    });
+    if (sections.length >= 2) {
+      const lefts = sections.map((el) => Math.round(el.getBoundingClientRect().left));
+      const rights = sections.map((el) => Math.round(vw - el.getBoundingClientRect().right));
+      if (Math.max(...lefts) - Math.min(...lefts) > 4 || Math.max(...rights) - Math.min(...rights) > 4) {
+        edgeRailDrift.push({ count: sections.length, lefts: [...new Set(lefts)], rights: [...new Set(rights)] });
+      }
+    }
+  }
+
+  // Same-row sibling card footer jigsaw wrapping
+  const rowFooterJigsaw = [];
+  const footerParents = new Map();
+  for (const foot of document.querySelectorAll('[class*="card-foot"], [class*="card-footer"], article > footer')) {
+    if (inHiddenAncestor(foot) || !isVisible(foot)) continue;
+    const card = foot.parentElement ? foot.parentElement.closest('article, [class*="card"]') : null;
+    if (!card || !card.parentElement) continue;
+    const key = card.parentElement;
+    if (!footerParents.has(key)) footerParents.set(key, []);
+    footerParents.get(key).push({
+      cardTop: Math.round(card.getBoundingClientRect().top),
+      footH: Math.round(foot.getBoundingClientRect().height),
+    });
+  }
+  for (const [, entries] of footerParents) {
+    const byRow = new Map();
+    for (const e of entries) {
+      let matchedKey = null;
+      for (const k of byRow.keys()) {
+        if (Math.abs(k - e.cardTop) <= 6) { matchedKey = k; break; }
+      }
+      const rk = matchedKey !== null ? matchedKey : e.cardTop;
+      if (!byRow.has(rk)) byRow.set(rk, []);
+      byRow.get(rk).push(e.footH);
+    }
+    for (const [rowTop, hs] of byRow) {
+      if (hs.length >= 2 && Math.max(...hs) - Math.min(...hs) > 14) {
+        rowFooterJigsaw.push({ rowTop, heights: hs });
+      }
+    }
+  }
+
+  // Heading proximity inversion (heading closer to preceding section than its own following content)
+  const headingProximityInversion = [];
+  for (const h of document.querySelectorAll('h2, h3, h4')) {
+    if (inHiddenAncestor(h) || !isVisible(h)) continue;
+    if (h.closest('article, [class*="card"], dialog, header, nav')) continue;
+    const prev = (() => {
+      let p = h.previousElementSibling;
+      while (p && (inHiddenAncestor(p) || !isVisible(p))) p = p.previousElementSibling;
+      return p;
+    })();
+    const next = (() => {
+      let n = h.nextElementSibling;
+      while (n && (inHiddenAncestor(n) || !isVisible(n))) n = n.nextElementSibling;
+      return n;
+    })();
+    if (!prev || !next) continue;
+    const hr = h.getBoundingClientRect();
+    const pr = prev.getBoundingClientRect();
+    const nr = next.getBoundingClientRect();
+    const topGap = Math.round(hr.top - pr.bottom);
+    const bottomGap = Math.round(nr.top - hr.bottom);
+    if (topGap >= 0 && bottomGap >= 10 && topGap + 2 < bottomGap) {
+      headingProximityInversion.push({
+        text: (h.innerText || '').trim().slice(0, 24),
+        topGap,
+        bottomGap,
+      });
+    }
+  }
+
   return {
     viewport: `${vw}x${vh}`,
     scrollW, scrollH, overflowX,
@@ -286,6 +436,11 @@ AUDIT_JS = r"""
     fixedOverlaps: fixedOverlaps.slice(0, 6),
     smallInputs: smallInputs.slice(0, 8),
     smallTargets: smallTargets.slice(0, 8),
+    crampedEdgeControls: crampedEdgeControls.slice(0, 6),
+    floatingStackDrift: floatingStackDrift.slice(0, 4),
+    edgeRailDrift: edgeRailDrift.slice(0, 4),
+    rowFooterJigsaw: rowFooterJigsaw.slice(0, 6),
+    headingProximityInversion: headingProximityInversion.slice(0, 6),
   };
 }
 """
@@ -390,6 +545,11 @@ def main():
                 + len(data["fixedOverlaps"])
                 + len(data["smallInputs"])
                 + len(data["smallTargets"])
+                + len(data["crampedEdgeControls"])
+                + len(data["floatingStackDrift"])
+                + len(data["edgeRailDrift"])
+                + len(data["rowFooterJigsaw"])
+                + len(data["headingProximityInversion"])
             )
             reports.append(data)
             ctx.close()
@@ -414,6 +574,15 @@ def main():
                   f"headingSkip={len(r['headingSkips'])} fixedOverlap={len(r['fixedOverlaps'])}")
             if r["smallInputs"] or r["smallTargets"]:
                 print(f"    mobile: smallInputs(<16px)={len(r['smallInputs'])} smallTargets(<36px)={len(r['smallTargets'])}")
+            if (r["crampedEdgeControls"] or r["floatingStackDrift"] or r["edgeRailDrift"]
+                    or r["rowFooterJigsaw"] or r["headingProximityInversion"]):
+                print(
+                    f"    spatial: crampedEdge={len(r['crampedEdgeControls'])} "
+                    f"floatDrift={len(r['floatingStackDrift'])} "
+                    f"edgeRailDrift={len(r['edgeRailDrift'])} "
+                    f"rowJigsaw={len(r['rowFooterJigsaw'])} "
+                    f"headingProx={len(r['headingProximityInversion'])}"
+                )
             for lc in r["lowContrastTop"][:3]:
                 print(f"    [WARN contrast] '{lc['text']}' ratio={lc['ratio']}:1 (min {lc['floor']}:1, {lc['fontSize']}px)")
             if r.get("screenshot"):

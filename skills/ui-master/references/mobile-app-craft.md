@@ -2,7 +2,7 @@
 
 > **Precedence**: Rank 4 domain playbook for **native mobile Apps (Android XML/Compose, iOS SwiftUI/UIKit, React Native, Flutter) and mobile web / H5 / mini-program-like web apps**.
 > **CRITICAL**: **Rank 2 project design rules ALWAYS override** the generic Material/HIG defaults below for touch targets, feedback, theme tokens, contrast, titles and units.
-> **Pairs with**: [app-pre-delivery.md](app-pre-delivery.md), [emil/gestures/playbook.md](emil/gestures/playbook.md), [emil/mobile-native/playbook.md](emil/mobile-native/playbook.md) (for H5/PWA), [impeccable/android.md](impeccable/android.md) or [impeccable/ios.md](impeccable/ios.md).
+> **Pairs with**: [spatial-and-type-grammar.md](spatial-and-type-grammar.md), [app-pre-delivery.md](app-pre-delivery.md), [emil/gestures/playbook.md](emil/gestures/playbook.md), [emil/mobile-native/playbook.md](emil/mobile-native/playbook.md) (for H5/PWA), [impeccable/android.md](impeccable/android.md) or [impeccable/ios.md](impeccable/ios.md).
 
 ---
 

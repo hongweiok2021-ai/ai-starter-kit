@@ -57,6 +57,7 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 | [`/eli5`](#eli5) | 图解网页 |
 | [`/bro`](#bro) | 白话重讲 |
 | [`/grill-me`](#grill-me) | 多轮追问 |
+| [`/mentor`](#mentor) | 行家带路 |
 | [`/clean-intent`](#clean-intent) | 说清原意 |
 | [`/sharpen`](#sharpen) | 改写提问 |
 | [`/deep-research`](#deep-research) | 多方查证 |
@@ -181,6 +182,35 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 也可说「做之前，先分几轮追问我，把这个方案里没想清楚的地方找出来」
 
 [技能全文](skills/grill-me/SKILL.md) · [文件夹](skills/grill-me/) · [回目录](#skills)
+
+---
+
+<a name="mentor"></a>
+
+### [/mentor](skills/mentor/SKILL.md) · 请行家带你入门，提醒你容易忽略的地方
+
+<p align="center"><a href="https://hongweiok2021-ai.github.io/ai-starter-kit/assets/noct.html?light"><img src="assets/preview/mentor.webp" alt="同一个镜头模型，先是正面平光，然后一道侧光沿着金属边缘扫过。点图可以暂停对比。" width="650"></a></p>
+
+刚接触一个领域，连该问什么都不知道？它会拿你眼前的东西作比较，一次只讲一个关键点，让你自己看出门道。
+
+**你发**　`/mentor` 我做的相机镜头像个塑料筒，要再加点零件吗？
+
+> **AI**　先看上面两种光。你觉得像塑料，是因为镜筒轮廓太简单，还是因为外壳黑成一片，看不出金属边？
+>
+> **你**　外壳黑成一片。光从旁边扫过来就好多了。
+>
+> **AI**　两次用的是同一个模型。看镜筒边上那条窄窄的亮线，它叫轮廓光（rim light）。它把镜筒和黑背景分开了。要是换成一只黑色耳机，你会先加螺丝，还是先试一束侧后方的光？
+
+<details>
+<summary>懂了，怎么让 AI 照着改？</summary>
+
+**你发**　先试灯光。把我的要求整理成一句话。
+
+> 保留镜头现有的零件和外形，让一条窄亮线从侧后方沿着镜筒扫过，照出金属边缘，别把整个外壳照白。
+
+</details>
+
+[暂停看打光](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/noct.html?light) · [看完整短片](#huashu-design) · [技能全文](skills/mentor/SKILL.md) · [文件夹](skills/mentor/) · [回目录](#skills)
 
 ---
 
@@ -375,22 +405,24 @@ function nextQuestion() {
 
 <a name="huashu-design"></a>
 
-### [/huashu-design](skills/huashu-design/SKILL.md) · 让 AI 做一段双击就能看的网页动画
+### [/huashu-design](skills/huashu-design/SKILL.md) · 用代码做一支能在网页里播放的产品短片
 
-<p align="center"><a href="https://hongweiok2021-ai.github.io/ai-starter-kit/assets/free-fall.html"><img src="assets/preview/free-fall.gif" alt="小球从静止开始自由下落。前一秒落了全程的四分之一，后一秒落了剩下的四分之三。点图可以暂停、拖动进度条和重播。" width="640"></a></p>
+<p align="center"><a href="https://hongweiok2021-ai.github.io/ai-starter-kit/assets/noct.html"><img src="assets/preview/noct.webp" alt="镜头特写里，光圈慢慢收紧。镜筒和镜片沿光轴拆开，蓝光穿过镜组，零件重新合拢。点图播放。" width="760"></a></p>
 
-**你发**　`/huashu-design` 做个网页动画。小球自由下落，两秒落地。第一秒落了全程的几分之几？
+**[播放 12 秒短片](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/noct.html)**　拖到第 5 秒，看光线穿过分开的镜片。再拖到第 9 秒，看它们合成一支镜头。
 
-花叔设计会先画出三种方案的关键画面。你挑一种，AI 再写代码让它动起来。想把动画存成一个网页文件，选 Stage。
+**你发**　`/huashu-design` 给我做一支相机镜头的网页宣传片。想看到镜片在空中散开，再一片片装回去。
 
-**[点开动画试试](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/free-fall.html)**　拖动进度条，让小球停在「1 秒」的蓝点上。时间过了一半，小球只落了全程的 **1/4**。它越落越快，后 1 秒落了剩下的 **3/4**。
+AI 先做出三种拍法的关键画面。你选定一版，它再安排镜头怎么移动、零件何时分开、光从哪儿扫过。
+
+**这支片子怎么做的？**　NOCT 50 是虚构的镜头。Three.js 搭出三维模型，花叔设计的 Stage 控制播放时间。上面的动图录自网页，光路和结构用于视觉演示。
 
 <details>
-<summary>换一颗匀速下落的球，谁先到半程？</summary>
+<summary>想把它改成自己喜欢的样子？</summary>
 
-**接着发**　旁边加一颗匀速下落的球，两颗球从同一高度同时出发，同时落地。
+打开这个项目，接着发「把铜色装饰环换成银色。镜片完全展开时多停两秒，让我看清楚。」
 
-看第 1 秒。匀速的球已经到半程，自由下落的球才到四分之一。等到第 2 秒，两颗球一起落地。
+下载后双击 `assets/noct.html`，用支持 WebGL 2 的浏览器打开。点击画面或按空格暂停，左右方向键可以慢慢看。
 
 </details>
 
@@ -474,11 +506,13 @@ function nextQuestion() {
 
 <p align="center"><img src="assets/preview/wordcard.gif" alt="同一张日语词卡，左边是原稿，右边是精修版。两边同时翻面、选择再练一次。" width="620"></p>
 
-打开网页或 App 项目，AI 会调整文字、颜色、留白和按钮，做出能操作的版本。有浏览器时，它还会在电脑和手机宽度下试用。只有截图，也可以先问怎么改。
+打开网页或 App 项目，AI 会调整文字、颜色、留白和按钮，做出能操作的版本。有浏览器时，它还会在电脑和手机宽度下检查两边留白、按钮是否贴边、同一排卡片的底部有没有错位。只有截图，也可以先问怎么改。
 
 正在做日语词卡，网页已经能用。你只发 `/ui-master`。
 
 **看上图的同一个词**　左边每行差不多大。右边把「ねこ」放大居中，进度收到角落，蓝色告诉你下一步点哪里。两版都能翻面和重新练习。
+
+**试着改一次**　「把『再练一次』放到答案下方，和『记住了』排在一起。」做完把窗口缩窄，看两个按钮能不能同时看清、点到。
 
 <details>
 <summary>再看一个例子 · 搜不到笔记，页面一片空白</summary>
@@ -1007,11 +1041,12 @@ python3 skills/install.py --update
 3. [Anatomy](https://github.com/wheresryan22/anatomy) 的[许可](skills/anatomy/LICENSE)随技能保留。开关演示取自 [push-button](skills/anatomy/examples/push-button/build.mjs)，调整了配色、中文提示和自动播放。
 4. deep-research 来自 [Gemini DemoLab](https://github.com/google-gemini/demolab/tree/main/skills/deep-research)，保留英文原文。见 [Apache 2.0 许可](skills/deep-research/LICENSE)。
 5. ui-master 收录 [Impeccable](https://github.com/pbakaus/impeccable)、[Emil Kowalski](https://github.com/emilkowalski/skills) 等设计资料。个人称呼和专用项目路径已换成通用说法。见[来源、版本及许可](skills/ui-master/THIRD_PARTY_NOTICES.md)。
-6. eli5 参考社区通俗讲解方法，增加离线 HTML 图解。clean-intent 和 readme-master 来自个人技能库。stop-slop 的写作方法来源见[技能原文](skills/stop-slop/SKILL.md)。
+6. mentor 取自个人技能库，保留原文。eli5 参考社区通俗讲解方法，增加离线 HTML 图解。clean-intent 和 readme-master 来自个人技能库。stop-slop 的写作方法来源见[技能原文](skills/stop-slop/SKILL.md)。
 7. [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations/tree/0741fd1a914883e2e3b39233d046310b8ac11193/ian-xiaohei-illustrations) 由 Ian 创作。随包保留[原版技能](skills/ian-xiaohei-illustrations/)、[MIT 许可](skills/ian-xiaohei-illustrations/LICENSE)和[作者说明](skills/ian-xiaohei-illustrations/NOTICE.md)。收藏区展示 Ian 的原图。技能演示用的是手册按这套方法生成的插图。
 8. real-need、you-decide、max 和 ascii-board 来自个人技能库。you-decide 去掉了对私人规则文档的引用，ascii-board 的模板隐去了项目和人员信息。
 9. [PawCursor 动作演示](https://github.com/miniongk/PawCursor/blob/main/docs/actions.gif) 来自 miniongk 的 [PawCursor](https://github.com/miniongk/PawCursor)，保留原图和下方 MIT 许可。
 10. [花叔设计 4.1.0](https://github.com/alchaincyf/huashu-design/tree/a2a4e94041c445cf87ff3d1d316c40c10178c305) 随包保留[原版技能](skills/huashu-design/)和 [MIT 许可](skills/huashu-design/LICENSE)。示例贴纸另按 [PolyForm Shield 1.0.0](skills/huashu-design/assets/style-specimens/xhs/_kit/stickers/LICENSE.md) 授权。手册用 Stage 制作了[小球下落](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/free-fall.html)，动图录自该网页。离线时双击 `assets/free-fall.html` 即可操作，文件内保留了花叔设计、React 和 React DOM 的许可。
+11. [NOCT 50](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/noct.html) 与打光对比是手册自制的代码动画。使用 [Three.js](https://github.com/mrdoob/three.js/tree/r180)、花叔设计 Stage 和 React，许可随网页保留。
 
 **pstack**
 

@@ -2,7 +2,7 @@
 
 > **Precedence**: Rank 4 domain playbook for **desktop / PC web applications, SaaS tools, spatial GIS/map workbenches, enterprise ops consoles, and back-office admin panels**.
 > Yield to Rank 1 (user prompt), Rank 2 (project or PC-specific design guidelines, if any), and Rank 3 (`references/taste-profile.md`).
-> **Pairs with**: [impeccable/craft-floor.md](impeccable/craft-floor.md), [impeccable/operate.md](impeccable/operate.md), [foundations/state-coverage.md](foundations/state-coverage.md), [foundations/form-validation.md](foundations/form-validation.md), [emil/break-ui/playbook.md](emil/break-ui/playbook.md).
+> **Pairs with**: [spatial-and-type-grammar.md](spatial-and-type-grammar.md), [impeccable/craft-floor.md](impeccable/craft-floor.md), [impeccable/operate.md](impeccable/operate.md), [foundations/state-coverage.md](foundations/state-coverage.md), [foundations/form-validation.md](foundations/form-validation.md), [emil/break-ui/playbook.md](emil/break-ui/playbook.md).
 
 ---
 

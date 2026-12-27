@@ -14,7 +14,7 @@ from pathlib import Path
 SOURCE = Path(__file__).resolve().parent
 NAMES = (
     "eli5", "bro", "grill-me", "clean-intent", "sharpen",
-    "deep-research", "how", "why", "unslop", "teach",
+    "deep-research", "mentor", "how", "why", "unslop", "teach",
     "anatomy", "huashu-design", "reframe", "ui-master",
     "stop-slop", "ian-xiaohei-illustrations", "readme-master",
     "real-need", "in-your-own-words", "you-decide", "max", "ascii-board", "ketchup",
@@ -23,6 +23,7 @@ REQUIRED = {
     **{name: ("agents/openai.yaml",) for name in (
         "bro", "grill-me", "sharpen", "how", "why", "unslop", "teach", "reframe",
     )},
+    "mentor": ("agents/openai.yaml",),
     "in-your-own-words": ("agents/openai.yaml",),
     "real-need": ("agents/openai.yaml",),
     "you-decide": ("agents/openai.yaml",),
@@ -42,7 +43,7 @@ REQUIRED = {
         "assets/vendor/react.production.min.js", "assets/vendor/react-dom.production.min.js",
         "assets/style-specimens/xhs/_kit/stickers/LICENSE.md", "demos/c3-motion-design.html",
     ),
-    "ui-master": ("THIRD_PARTY_NOTICES.md", "licenses/APACHE-2.0.txt",
+    "ui-master": ("references/spatial-and-type-grammar.md", "THIRD_PARTY_NOTICES.md", "licenses/APACHE-2.0.txt",
                   "references/impeccable/craft-floor.md", "references/brands/INDEX.md",
                   "references/emil/animate/playbook.md", "references/foundations/laws-of-ux.md",
                   *("references/" + stem + ".md" for stem in (

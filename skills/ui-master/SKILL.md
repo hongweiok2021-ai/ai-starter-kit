@@ -1,9 +1,9 @@
 ---
 name: ui-master
-description: "PC 网页系统与移动 App 设计总入口 v3.3（模块化按需编排器）：博古通今、取长补短，专攻 PC 网页系统（空间地图 HUD / 企业工作台 / 高密度数据表 / ⌘K / 表单）与移动 App（Android / iOS / H5-PWA 户外强光可读、拇指热区、底抽屉手势物理、概念范式、RTL 国际化、非色觉三重状态编码与极值偏态图表诚实度）。整合 pbakaus/impeccable v4.13.1、emilkowalski/skills（17 份交互/动效/手势/组件多变体选择器/break-ui/learn-taste）、nexu-io/open-design（UX 认知法则 / 5 态覆盖 / Baymard 表单状态机 / RTL）、gemini-frontend-design、Adobe Spectrum S2 等 11 套大厂参考样板、经典第一性原理、28 项静态机检（check_ui_craft.py --strict）与 Playwright 真浏览器全 DOM/隐含 Tab 输入框/重叠/实测对比度验收脚本（verify_ui_render.py）。按需加载英文原版剧本，零硬配额、零内部冲突。凡新建、改版、微调、美化、评审网页/PC系统/后台/仪表盘/大屏/H5/App 界面，调动效或手势或砍多余动画，用极端真实数据压测 UI，嫌「太乱/太素/灰突突/不好看/不够高级」，点名大厂样板，或沉淀设计偏好时启用；也响应 /ui-master（整页 3 方向探索/PPT/小程序/商店图交 huashu-design，统计图表配 dataviz，架构流程图配 diagram-design）。"
+description: "PC 网页系统与移动 App 设计总入口 v3.4（模块化按需编排器）：博古通今、取长补短，专攻 PC 网页系统（空间地图 HUD / 企业工作台 / 高密度数据表 / ⌘K / 表单）与移动 App（Android / iOS / H5-PWA 户外强光可读、拇指热区、底抽屉手势物理、概念范式、RTL 国际化、非色觉三重状态编码与极值偏态图表诚实度）。整合 pbakaus/impeccable v4.13.1、emilkowalski/skills（17 份交互/动效/手势/组件多变体选择器/break-ui/learn-taste）、nexu-io/open-design（UX 认知法则 / 5 态覆盖 / Baymard 表单状态机 / RTL）、gemini-frontend-design、Adobe Spectrum S2 等 11 套大厂参考样板、经典第一性原理、28 项静态机检（check_ui_craft.py --strict）与 Playwright 真浏览器全 DOM/隐含 Tab 输入框/重叠/实测对比度验收脚本（verify_ui_render.py）。按需加载英文原版剧本，零硬配额、零内部冲突。凡新建、改版、微调、美化、评审网页/PC系统/后台/仪表盘/大屏/H5/App 界面，调动效或手势或砍多余动画，用极端真实数据压测 UI，嫌「太乱/太素/灰突突/不好看/不够高级」，点名大厂样板，或沉淀设计偏好时启用；也响应 /ui-master（整页 3 方向探索/PPT/小程序/商店图交 huashu-design，统计图表配 dataviz，架构流程图配 diagram-design）。"
 ---
 
-# UI Master v3.3：PC 网页系统与移动 App 设计总入口
+# UI Master v3.4：PC 网页系统与移动 App 设计总入口
 
 本文件只做**裁决与路由**。动工时按任务阶段**按需只读**对应英文原版剧本，不把整库一次性塞进上下文，也不设死板的加载数量配额。
 
@@ -17,7 +17,7 @@ description: "PC 网页系统与移动 App 设计总入口 v3.3（模块化按�
    - PC 网页工作台 → 优先核对工作台专用设计规范，并参考项目通用设计规范对齐核心语义与禁令（Master + Override）。
    - 运营后台 → 优先执行已有的后台设计规范（如多列工作台采用流式全宽，禁 `max-width`）。
 3. **当前个人偏好档案**：`references/taste-profile.md`（可随品味演化修改，不是死规矩；仅在 1、2 未另行指定时生效）。
-4. **英文原版阶段与专项剧本**：`references/pc-web-systems.md`、`references/mobile-app-craft.md`、`references/timeless-foundations.md`、`references/foundations/*`、`references/impeccable/*`、`references/emil/*`、`references/web-layout-craft.md`、`references/app-pre-delivery.md`、`references/quick-reference.md`。
+4. **英文原版阶段与专项剧本**：`references/spatial-and-type-grammar.md`（整屏空间边距轨、视觉平衡、内外间距嵌套公式、中文字阶与四级灰阶硬标尺）、`references/pc-web-systems.md`、`references/mobile-app-craft.md`、`references/timeless-foundations.md`、`references/foundations/*`、`references/impeccable/*`、`references/emil/*`、`references/web-layout-craft.md`、`references/app-pre-delivery.md`、`references/quick-reference.md`。
 
 ---
 
@@ -34,7 +34,7 @@ description: "PC 网页系统与移动 App 设计总入口 v3.3（模块化按�
 4. **上游 CLI 通配屏蔽与本地工具映射**：上游英文剧本里出现的**任何** `.claude/skills/impeccable/scripts/impeccable *`（含 `context`、`detect`、`shot`、`critique-storage`、`font-fetch`、`concept-seed` 等全部子命令）以及 `scripts/search.py *`（`--domain` / `--stack` / `--design-system`）一律**不下载、不执行**，改用本地等价动作：
    - 读上下文 → `read_file` 直读项目 `DESIGN.md` 与 `references/taste-profile.md`。
    - 机械检查 → `python3 "<ui-master>/scripts/check_ui_craft.py" <路径>`（新建页面或深度体检加 `--strict`，共 28 项静态规则）。
-   - 真屏与 DOM/对比度核对 → 优先运行 `python3 "<ui-master>/scripts/verify_ui_render.py" <文件.html> --out <截图目录>`（或加 `--mobile`），自动截 `@2x` 真屏并测控制台报错、横向溢出、元素 `0×0` 塌陷、数字截断、裂图、无标签按钮、标题跳级与实测 WCAG 对比度，再用 `read_file` **亲眼看图**；线上需登录交互页改派 `browser` 子 Agent（原生 App 用真机/模拟器图）。
+   - 真屏与 DOM/对比度核对 → 优先运行 `python3 "<ui-master>/scripts/verify_ui_render.py" <文件.html> --out <截图目录>`（或加 `--mobile`），自动截 `@2x` 真屏并测控制台报错、横向溢出、元素 `0×0` 塌陷、数字截断、裂图、无标签按钮、标题跳级、实测 WCAG 对比度，以及**整屏边距贴边/边距轨漂移、同行卡片底栏参差折行与标题归属间距倒挂**，再用 `read_file` **亲眼看图**；线上需登录交互页改派 `browser` 子 Agent（原生 App 用真机/模拟器图）。
    - `font-fetch` / `concept-seed` / `--domain` 检索 → 直接跳过，按项目字体栈、本路由表或 `references/quick-reference.md` 处理。
 5. **上游文件保留英文原样，以下已知冲突自动覆盖**：
    - **磨砂、模糊与阴影动效**：`impeccable/craft-floor.md` 提及 `blur` / `backdrop-filter` / `shadow` 动效、`emil-design-eng` 提及 `filter: blur(...)` 淡入、以及 `apple-design` 或 `brands/*` 提及液态玻璃/磨砂玻璃 → 按 `taste-profile.md` 默认禁用（不加磨砂毛玻璃，动效默认只动 `transform` / `opacity` / `clip-path`；地图悬浮浮层允许零模糊 HUD 染色半透明 75%–85% 不透明）。
@@ -66,7 +66,7 @@ description: "PC 网页系统与移动 App 设计总入口 v3.3（模块化按�
 | `Experience` | 作品集、画廊、互动演示 | 作品占首屏主角，界面退后 | `references/impeccable/craft-floor.md` |
 
 - **微调 vs 重做铁律**：`Refinement preserves; redesign replaces.` 局部微调保留现有视觉世界、文案和范围外代码；明确要求整页重做时，把旧皮当反例整体替换令牌与骨架，**不把整页重做硬塞进「保留其余一切」的单点微调剧本**。
-- **快通道（防过度流程）**：改间距、调列表行、加单个轻反馈等窄范围微调，**只读** `taste-profile.md` + `craft-floor.md`（按需补 `operate.md` 或 `ui-cheatsheet.md`）即可直接落码并核验，跳过需求单等待与独立盲审。
+- **快通道（防过度流程）**：改间距、调列表行、加单个轻反馈等窄范围微调，**只读** `taste-profile.md` + `spatial-and-type-grammar.md`（重点核对整屏边距轨与图标尺寸一致性，防「局部改好、整屏变乱」）+ `craft-floor.md` 即可直接落码并核验，跳过需求单等待与独立盲审。
 
 ---
 
@@ -74,15 +74,16 @@ description: "PC 网页系统与移动 App 设计总入口 v3.3（模块化按�
 
 | 阶段 | 用户意图 / 触发场景 | 必读文件（相对本技能目录） |
 | --- | --- | --- |
-| **1. 核心双赛道专项** | **PC 网页系统**（地图 HUD / 工作台 / 表格 / 抽屉 / `⌘K`） | `references/pc-web-systems.md` |
-| **1. 核心双赛道专项** | **移动 App**（Android / iOS / H5-PWA 户外可读 / 拇指热区 / 底抽屉） | `references/mobile-app-craft.md` |
+| **1. 核心双赛道专项** | **PC 网页系统**（地图 HUD / 工作台 / 表格 / 抽屉 / `⌘K`） | `references/pc-web-systems.md` · `references/spatial-and-type-grammar.md` |
+| **1. 核心双赛道专项** | **移动 App**（Android / iOS / H5-PWA 户外可读 / 拇指热区 / 底抽屉） | `references/mobile-app-craft.md` · `references/spatial-and-type-grammar.md` |
+| **1. 空间布局与中文排版硬标尺** | **页面布局不协调/不平衡、图标大小或屏边距不对劲、字号颜色与内外间距体系**（所有新建/改版/原主页调优默认必读） | `references/spatial-and-type-grammar.md`（深调结构另补 `impeccable/layout.md` / `typeset.md`） |
 | **1. 古今原理与法则** | 复杂取舍、光学对齐、层级节奏、UX 认知心理学依据 | `references/timeless-foundations.md` · `references/foundations/laws-of-ux.md` |
 | **1. 上下文与规划** | 需求不清、旋钮调参（`variance/motion/density`）、先规划 | `references/design-dials-and-gates.md` · `references/impeccable/shape.md` |
 | **1. 系统建档** | 从现有代码反推 `DESIGN.md` 或抽公共令牌 | `references/impeccable/document.md` 或 `references/impeccable/extract.md` |
 | **2. 整页方向探索** | 新建重要页面需要看 **整页** 3 套差异化方案 / PPT / 商店图 | **直接交 `huashu-design`**（遵守 `design-dials-and-gates.md` 稳定编号与诚实利弊） |
 | **2. 单组件多变体 / 实时调参** | 对**单个关键组件**（卡片/抽屉/按钮/Toast）出 2–3 套全尺寸可切换变体，或加隐藏式 `?tweak=1` 实时调参面板 | `references/emil/prototype/playbook.md`（+`PICKER.md`）· `references/design-dials-and-gates.md` §7 |
 | **2. 大厂样板（11 套）** | 点名 Adobe Spectrum / Apple / Linear / GitHub / IBM Carbon / Figma / Raycast / Stripe / Notion / Vercel / Airbnb | 先扫 `references/brands/INDEX.md`，再只读选中的 **1 份** `references/brands/<名>.md` |
-| **3. 改码底线** | 任何**非快通道** UI 写码/改码前必读（纯规划跳过；快通道见第 3 节） | `references/taste-profile.md` + `references/impeccable/craft-floor.md` + 上表默认模式剧本 |
+| **3. 改码底线** | 任何**非快通道** UI 写码/改码前必读（纯规划跳过；快通道见第 3 节） | `references/taste-profile.md` + `references/spatial-and-type-grammar.md` + `references/impeccable/craft-floor.md` + 上表默认模式剧本 |
 | **3. 状态与表单深度** | 加载/空态/报错/重试状态机、复杂表单校验时机 | `references/foundations/state-coverage.md` · `references/foundations/form-validation.md` |
 | **3. 局部减法 / 降噪** | 保留旧皮，只修「太乱 / 太花 / 太吵 / 太重」 | `references/impeccable/distill.md` 或 `quieter.md` |
 | **3. 局部提神（微调）** | 保留旧皮，只修「太素 / 太灰 / 缺层次」 | 先过 `distill.md` 去噪音，再按缺口单选 `bolder.md` / `colorize.md` / `typeset.md` / `layout.md` |
@@ -98,8 +99,8 @@ description: "PC 网页系统与移动 App 设计总入口 v3.3（模块化按�
 | **4. 动效性能 / 跳动** | 掉帧、布局抖动（CLS） | `references/emil/animation-performance/playbook.md` · `fix-layout-shift/playbook.md`（+`CATALOG.md`）· `performance-cheatsheet.md` |
 | **5. 极端数据拷打** | 真实数据防爆（超长名、缺字段、0/1/1,000+ 条、如 `30,572,286.8 亩` 极端值） | `references/emil/break-ui/playbook.md`（+`CATALOG.md`） |
 | **5. 评审 / 体检 / 终修** | 「审一下 / 体检 / 上线前精修」 | `references/impeccable/critique.md`（+`critique-rubric.md`）· `audit.md` · `polish.md` |
-| **5. 原生 App 交付** | iOS / Android / RN / Flutter 界面改动 | `references/app-pre-delivery.md` + `references/quick-reference.md` + `references/impeccable/ios.md` 或 `android.md` + `audit.native.md` / `adapt.native.md` |
-| **6. 沉淀品味** | 把本轮用户的审美纠偏写成长期规则 | `references/emil/learn-taste/playbook.md`（先提议，获批后再写；**全局偏好写 `references/taste-profile.md`**，项目规则写项目 `DESIGN.md`） |
+| **5. 原生 App 交付** | iOS / Android / RN / Flutter 界面改动 | `references/spatial-and-type-grammar.md` + `references/app-pre-delivery.md` + `references/quick-reference.md` + `references/impeccable/ios.md` 或 `android.md` + `audit.native.md` / `adapt.native.md` |
+| **6. 沉淀品味与设计术语** | 把本轮用户的审美纠偏写成长期规则，或按用户要求记录设计术语 | `references/emil/learn-taste/playbook.md`（先提议，获批后再写；**全局偏好写 `references/taste-profile.md`**，项目规则写项目 `DESIGN.md`） |
 
 ---
 
