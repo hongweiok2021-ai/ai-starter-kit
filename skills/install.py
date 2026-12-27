@@ -15,7 +15,7 @@ SOURCE = Path(__file__).resolve().parent
 NAMES = (
     "eli5", "bro", "grill-me", "clean-intent", "sharpen",
     "deep-research", "how", "why", "unslop", "teach",
-    "anatomy", "reframe", "ui-master",
+    "anatomy", "huashu-design", "reframe", "ui-master",
     "stop-slop", "ian-xiaohei-illustrations", "readme-master",
     "real-need", "in-your-own-words", "you-decide", "max", "ascii-board", "ketchup",
 )
@@ -35,6 +35,13 @@ REQUIRED = {
                 "scripts/capture.mjs", "scripts/drive.mjs", "scripts/turn-check.mjs",
                 "kit/iso-kit.mjs", "kit/turn.mjs", "scripts/inline-kit.mjs",
                 "references/kit.md", "examples/dial-indicator/build.mjs"),
+    "huashu-design": (
+        "LICENSE", "references/modules/motion.md", "references/motion-stage.md",
+        "references/motion-craft.md", "scripts/hd.py", "scripts/offline.py",
+        "assets/animations.jsx", "assets/narration_stage.jsx", "assets/vendor/babel.min.js",
+        "assets/vendor/react.production.min.js", "assets/vendor/react-dom.production.min.js",
+        "assets/style-specimens/xhs/_kit/stickers/LICENSE.md", "demos/c3-motion-design.html",
+    ),
     "ui-master": ("THIRD_PARTY_NOTICES.md", "licenses/APACHE-2.0.txt",
                   "references/impeccable/craft-floor.md", "references/brands/INDEX.md",
                   "references/emil/animate/playbook.md", "references/foundations/laws-of-ux.md",
