@@ -2,28 +2,28 @@
 
 | 技能原文 | 点图看示例 |
 | --- | :---: |
-| <a name="bro"></a>[**`/bro`**](skills/bro/SKILL.md)<br>用大白话重讲上文 | [<img src="assets/skills-illustrations/03-bro.png" width="264" alt="示例">](assets/guide.md#bro) |
-| <a name="eli5"></a>[**`/eli5`**](skills/eli5/SKILL.md)<br>用图解网页讲难题 | [<img src="assets/skills-illustrations/02-eli5.png" width="264" alt="示例">](assets/guide.md#eli5) |
-| <a name="ascii-board"></a>[**`/ascii-board`**](skills/ascii-board/SKILL.md)<br>在对话里画图解释 | [<img src="assets/skills-illustrations/18-ascii-board.png" width="264" alt="示例">](assets/guide.md#ascii-board) |
-| <a name="mentor"></a>[**`/mentor`**](skills/mentor/SKILL.md)<br>让行家带你入门 | [<img src="assets/skills-illustrations/20-mentor.png" width="264" alt="示例">](assets/guide.md#mentor) |
-| <a name="grill-me"></a>[**`/grill-me`**](skills/grill-me/SKILL.md)<br>连续追问，把想法问透 | [<img src="assets/skills-illustrations/04-grill-me.png" width="264" alt="示例">](assets/guide.md#grill-me) |
-| <a name="clean-intent"></a>[**`/clean-intent`**](skills/clean-intent/SKILL.md)<br>理顺口述，保留原意 | [<img src="assets/skills-illustrations/05-clean-intent.png" width="264" alt="示例">](assets/guide.md#clean-intent) |
-| <a name="sharpen"></a>[**`/sharpen`**](skills/sharpen/SKILL.md)<br>把问题问得更具体 | [<img src="assets/skills-illustrations/06-sharpen.png" width="264" alt="示例">](assets/guide.md#sharpen) |
-| <a name="reframe"></a>[**`/reframe`**](skills/reframe/SKILL.md)<br>用专业词表达需求 | [<img src="assets/skills-illustrations/10-reframe.png" width="264" alt="示例">](assets/guide.md#reframe) |
-| <a name="real-need"></a>[**`/real-need`**](skills/real-need/SKILL.md)<br>找出真正的需求 | [<img src="assets/skills-illustrations/19-real-need.png" width="264" alt="示例">](assets/guide.md#real-need) |
-| <a name="in-your-own-words"></a>[**`/in-your-own-words`**](skills/in-your-own-words/SKILL.md)<br>让 AI 复述你的目标 | [<img src="assets/skills-illustrations/14-in-your-own-words.png" width="264" alt="示例">](assets/guide.md#in-your-own-words) |
-| <a name="deep-research"></a>[**`/deep-research`**](skills/deep-research/SKILL.md)<br>查证说法，列出来源 | [<img src="assets/skills-illustrations/07-deep-research.png" width="264" alt="示例">](assets/guide.md#deep-research) |
-| <a name="teach"></a>[**`/teach`**](skills/teach/SKILL.md)<br>讲清代码的原理和用意 | [<img src="assets/skills-illustrations/08-teach.png" width="264" alt="示例">](assets/guide.md#teach) |
-| <a name="stop-slop"></a>[**`/stop-slop`**](skills/stop-slop/SKILL.md)<br>去掉套话和 AI 腔 | [<img src="assets/skills-illustrations/12-stop-slop.png" width="264" alt="示例">](assets/guide.md#stop-slop) |
-| <a name="github-ian-xiaohei-illustrations"></a><a name="ian-xiaohei-illustrations"></a>[**`/ian-xiaohei-illustrations`**](skills/ian-xiaohei-illustrations/SKILL.md)<br>给文章画小黑插图 | [<img src="assets/skills-illustrations/01-skills.png" width="264" alt="示例">](assets/guide.md#ian-xiaohei-illustrations) |
-| <a name="anatomy"></a>[**`/anatomy`**](skills/anatomy/SKILL.md)<br>做能操作的立体模型 | [<picture><source srcset="assets/preview/anatomy.gif" type="image/gif"><img src="assets/skills-illustrations/09-anatomy.png" width="264" alt="示例"></picture>](assets/guide.md#anatomy) |
-| <a name="ui-master"></a>[**`/ui-master`**](skills/ui-master/SKILL.md)<br>美化界面，改善操作 | [<picture><source srcset="assets/preview/wordcard.gif" type="image/gif"><img src="assets/skills-illustrations/11-ui-master.png" width="264" alt="示例"></picture>](assets/guide.md#ui-master) |
-| <a name="github-huashu-design"></a><a name="huashu-design"></a>[**`/huashu-design`**](skills/huashu-design/SKILL.md)<br>做网页动画和幻灯片 | [<img src="assets/preview/noct.webp" width="264" alt="示例">](assets/guide.md#huashu-design) |
-| <a name="seed-audio-1-5-pe"></a>[**`/seed-audio-1-5-pe`**](skills/seed-audio-1-5-pe/SKILL.md)<br>写配音和音效提示词 | [<img src="assets/skills-illustrations/21-seed-audio.png" width="264" alt="示例">](assets/guide.md#seed-audio-1-5-pe) |
-| <a name="your-call"></a><a name="you-decide"></a>[**`/you-decide`**](skills/you-decide/SKILL.md)<br>让 AI 拿主意并做完 | [<img src="assets/skills-illustrations/15-you-decide.png" width="264" alt="示例">](assets/guide.md#you-decide) |
-| <a name="max"></a>[**`/max`**](skills/max/SKILL.md)<br>换方法，实测能快多少 | [<img src="assets/skills-illustrations/16-max.png" width="264" alt="示例">](assets/guide.md#max) |
-| <a name="ketchup"></a>[**`/ketchup`**](skills/ketchup/SKILL.md)<br>看进展和待定事项 | [<img src="assets/skills-illustrations/17-ketchup.png" width="264" alt="示例">](assets/guide.md#ketchup) |
-| <a name="readme-master"></a>[**`/readme-master`**](skills/readme-master/SKILL.md)<br>项目存档，换 AI 接着做 | [<img src="assets/skills-illustrations/13-readme-master.png" width="264" alt="示例">](assets/guide.md#readme-master) |
+| <a name="bro"></a>[**`/bro`**](skills/bro/SKILL.md)<br>用大白话重讲上文 | [<img src="assets/skills-illustrations/03-bro.png" width="264" alt="示例">](assets/examples/bro.md) |
+| <a name="eli5"></a>[**`/eli5`**](skills/eli5/SKILL.md)<br>用图解网页讲难题 | [<img src="assets/skills-illustrations/02-eli5.png" width="264" alt="示例">](assets/examples/eli5.md) |
+| <a name="ascii-board"></a>[**`/ascii-board`**](skills/ascii-board/SKILL.md)<br>在对话里画图解释 | [<img src="assets/skills-illustrations/18-ascii-board.png" width="264" alt="示例">](assets/examples/ascii-board.md) |
+| <a name="mentor"></a>[**`/mentor`**](skills/mentor/SKILL.md)<br>让行家带你入门 | [<img src="assets/skills-illustrations/20-mentor.png" width="264" alt="示例">](assets/examples/mentor.md) |
+| <a name="grill-me"></a>[**`/grill-me`**](skills/grill-me/SKILL.md)<br>多轮追问，理清思路 | [<img src="assets/skills-illustrations/04-grill-me.png" width="264" alt="示例">](assets/examples/grill-me.md) |
+| <a name="clean-intent"></a>[**`/clean-intent`**](skills/clean-intent/SKILL.md)<br>理顺口述，保留原意 | [<img src="assets/skills-illustrations/05-clean-intent.png" width="264" alt="示例">](assets/examples/clean-intent.md) |
+| <a name="sharpen"></a>[**`/sharpen`**](skills/sharpen/SKILL.md)<br>把问题问得更具体 | [<img src="assets/skills-illustrations/06-sharpen.png" width="264" alt="示例">](assets/examples/sharpen.md) |
+| <a name="reframe"></a>[**`/reframe`**](skills/reframe/SKILL.md)<br>用专业词表达需求 | [<img src="assets/skills-illustrations/10-reframe.png" width="264" alt="示例">](assets/examples/reframe.md) |
+| <a name="real-need"></a>[**`/real-need`**](skills/real-need/SKILL.md)<br>找出真正的需求 | [<img src="assets/skills-illustrations/19-real-need.png" width="264" alt="示例">](assets/examples/real-need.md) |
+| <a name="in-your-own-words"></a>[**`/in-your-own-words`**](skills/in-your-own-words/SKILL.md)<br>让 AI 复述你的目标 | [<img src="assets/skills-illustrations/14-in-your-own-words.png" width="264" alt="示例">](assets/examples/in-your-own-words.md) |
+| <a name="deep-research"></a>[**`/deep-research`**](skills/deep-research/SKILL.md)<br>查证说法，列出来源 | [<img src="assets/skills-illustrations/07-deep-research.png" width="264" alt="示例">](assets/examples/deep-research.md) |
+| <a name="teach"></a>[**`/teach`**](skills/teach/SKILL.md)<br>讲清代码原理和用意 | [<img src="assets/skills-illustrations/08-teach.png" width="264" alt="示例">](assets/examples/teach.md) |
+| <a name="stop-slop"></a>[**`/stop-slop`**](skills/stop-slop/SKILL.md)<br>去掉套话和 AI 腔 | [<img src="assets/skills-illustrations/12-stop-slop.png" width="264" alt="示例">](assets/examples/stop-slop.md) |
+| <a name="github-ian-xiaohei-illustrations"></a><a name="ian-xiaohei-illustrations"></a>[**`/ian-xiaohei-illustrations`**](skills/ian-xiaohei-illustrations/SKILL.md)<br>给文章画小黑插图 | [<img src="assets/skills-illustrations/01-skills.png" width="264" alt="示例">](assets/examples/ian-xiaohei-illustrations.md) |
+| <a name="anatomy"></a>[**`/anatomy`**](skills/anatomy/SKILL.md)<br>做能操作的立体模型 | [<picture><source srcset="assets/preview/anatomy.gif" type="image/gif"><img src="assets/skills-illustrations/09-anatomy.png" width="264" alt="示例"></picture>](assets/examples/anatomy.md) |
+| <a name="ui-master"></a>[**`/ui-master`**](skills/ui-master/SKILL.md)<br>美化界面，改善操作 | [<picture><source srcset="assets/preview/wordcard.gif" type="image/gif"><img src="assets/skills-illustrations/11-ui-master.png" width="264" alt="示例"></picture>](assets/examples/ui-master.md) |
+| <a name="github-huashu-design"></a><a name="huashu-design"></a>[**`/huashu-design`**](skills/huashu-design/SKILL.md)<br>做网页动画和幻灯片 | [<img src="assets/preview/noct.webp" width="264" alt="示例">](assets/examples/huashu-design.md) |
+| <a name="seed-audio-1-5-pe"></a>[**`/seed-audio-1-5-pe`**](skills/seed-audio-1-5-pe/SKILL.md)<br>写配音和音效提示词 | [<img src="assets/skills-illustrations/21-seed-audio.png" width="264" alt="示例">](assets/examples/seed-audio-1-5-pe.md) |
+| <a name="your-call"></a><a name="you-decide"></a>[**`/you-decide`**](skills/you-decide/SKILL.md)<br>让 AI 拿主意并做完 | [<img src="assets/skills-illustrations/15-you-decide.png" width="264" alt="示例">](assets/examples/you-decide.md) |
+| <a name="max"></a>[**`/max`**](skills/max/SKILL.md)<br>换方法，实测提速 | [<img src="assets/skills-illustrations/16-max.png" width="264" alt="示例">](assets/examples/max.md) |
+| <a name="ketchup"></a>[**`/ketchup`**](skills/ketchup/SKILL.md)<br>看进展和待定事项 | [<img src="assets/skills-illustrations/17-ketchup.png" width="264" alt="示例">](assets/examples/ketchup.md) |
+| <a name="readme-master"></a>[**`/readme-master`**](skills/readme-master/SKILL.md)<br>项目存档，随时接手 | [<img src="assets/skills-illustrations/13-readme-master.png" width="264" alt="示例">](assets/examples/readme-master.md) |
 
 <a name="install"></a>
 
