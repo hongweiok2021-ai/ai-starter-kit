@@ -2,9 +2,9 @@
 
 | 技能原文 | 点图看示例 |
 | --- | :---: |
-| <a name="bro"></a>[**`/bro`**](skills/bro/SKILL.md)<br>用大白话重讲一遍 | [<img src="assets/skills-illustrations/03-bro.png" width="264" alt="示例">](assets/guide.md#bro) |
-| <a name="eli5"></a>[**`/eli5`**](skills/eli5/SKILL.md)<br>把难题做成图解网页 | [<img src="assets/skills-illustrations/02-eli5.png" width="264" alt="示例">](assets/guide.md#eli5) |
-| <a name="ascii-board"></a>[**`/ascii-board`**](skills/ascii-board/SKILL.md)<br>在聊天里画图解释 | [<img src="assets/skills-illustrations/18-ascii-board.png" width="264" alt="示例">](assets/guide.md#ascii-board) |
+| <a name="bro"></a>[**`/bro`**](skills/bro/SKILL.md)<br>用大白话重讲上文 | [<img src="assets/skills-illustrations/03-bro.png" width="264" alt="示例">](assets/guide.md#bro) |
+| <a name="eli5"></a>[**`/eli5`**](skills/eli5/SKILL.md)<br>用图解网页讲难题 | [<img src="assets/skills-illustrations/02-eli5.png" width="264" alt="示例">](assets/guide.md#eli5) |
+| <a name="ascii-board"></a>[**`/ascii-board`**](skills/ascii-board/SKILL.md)<br>在对话里画图解释 | [<img src="assets/skills-illustrations/18-ascii-board.png" width="264" alt="示例">](assets/guide.md#ascii-board) |
 | <a name="mentor"></a>[**`/mentor`**](skills/mentor/SKILL.md)<br>让行家带你入门 | [<img src="assets/skills-illustrations/20-mentor.png" width="264" alt="示例">](assets/guide.md#mentor) |
 | <a name="grill-me"></a>[**`/grill-me`**](skills/grill-me/SKILL.md)<br>连续追问，把想法问透 | [<img src="assets/skills-illustrations/04-grill-me.png" width="264" alt="示例">](assets/guide.md#grill-me) |
 | <a name="clean-intent"></a>[**`/clean-intent`**](skills/clean-intent/SKILL.md)<br>理顺口述，保留原意 | [<img src="assets/skills-illustrations/05-clean-intent.png" width="264" alt="示例">](assets/guide.md#clean-intent) |
@@ -16,14 +16,14 @@
 | <a name="teach"></a>[**`/teach`**](skills/teach/SKILL.md)<br>讲清代码的原理和用意 | [<img src="assets/skills-illustrations/08-teach.png" width="264" alt="示例">](assets/guide.md#teach) |
 | <a name="stop-slop"></a>[**`/stop-slop`**](skills/stop-slop/SKILL.md)<br>去掉套话和 AI 腔 | [<img src="assets/skills-illustrations/12-stop-slop.png" width="264" alt="示例">](assets/guide.md#stop-slop) |
 | <a name="github-ian-xiaohei-illustrations"></a><a name="ian-xiaohei-illustrations"></a>[**`/ian-xiaohei-illustrations`**](skills/ian-xiaohei-illustrations/SKILL.md)<br>给文章画小黑插图 | [<img src="assets/skills-illustrations/01-skills.png" width="264" alt="示例">](assets/guide.md#ian-xiaohei-illustrations) |
-| <a name="anatomy"></a>[**`/anatomy`**](skills/anatomy/SKILL.md)<br>做能操作的立体模型 | [<img src="assets/preview/anatomy.gif" width="264" alt="示例">](assets/guide.md#anatomy) |
-| <a name="ui-master"></a>[**`/ui-master`**](skills/ui-master/SKILL.md)<br>美化界面，改善操作 | [<img src="assets/preview/wordcard.gif" width="264" alt="示例">](assets/guide.md#ui-master) |
+| <a name="anatomy"></a>[**`/anatomy`**](skills/anatomy/SKILL.md)<br>做能操作的立体模型 | [<picture><source srcset="assets/preview/anatomy.gif" type="image/gif"><img src="assets/skills-illustrations/09-anatomy.png" width="264" alt="示例"></picture>](assets/guide.md#anatomy) |
+| <a name="ui-master"></a>[**`/ui-master`**](skills/ui-master/SKILL.md)<br>美化界面，改善操作 | [<picture><source srcset="assets/preview/wordcard.gif" type="image/gif"><img src="assets/skills-illustrations/11-ui-master.png" width="264" alt="示例"></picture>](assets/guide.md#ui-master) |
 | <a name="github-huashu-design"></a><a name="huashu-design"></a>[**`/huashu-design`**](skills/huashu-design/SKILL.md)<br>做网页动画和幻灯片 | [<img src="assets/preview/noct.webp" width="264" alt="示例">](assets/guide.md#huashu-design) |
 | <a name="seed-audio-1-5-pe"></a>[**`/seed-audio-1-5-pe`**](skills/seed-audio-1-5-pe/SKILL.md)<br>写配音和音效提示词 | [<img src="assets/skills-illustrations/21-seed-audio.png" width="264" alt="示例">](assets/guide.md#seed-audio-1-5-pe) |
 | <a name="your-call"></a><a name="you-decide"></a>[**`/you-decide`**](skills/you-decide/SKILL.md)<br>让 AI 拿主意并做完 | [<img src="assets/skills-illustrations/15-you-decide.png" width="264" alt="示例">](assets/guide.md#you-decide) |
-| <a name="max"></a>[**`/max`**](skills/max/SKILL.md)<br>换方法提速，实测效果 | [<img src="assets/skills-illustrations/16-max.png" width="264" alt="示例">](assets/guide.md#max) |
+| <a name="max"></a>[**`/max`**](skills/max/SKILL.md)<br>换方法，实测能快多少 | [<img src="assets/skills-illustrations/16-max.png" width="264" alt="示例">](assets/guide.md#max) |
 | <a name="ketchup"></a>[**`/ketchup`**](skills/ketchup/SKILL.md)<br>看进展和待定事项 | [<img src="assets/skills-illustrations/17-ketchup.png" width="264" alt="示例">](assets/guide.md#ketchup) |
-| <a name="readme-master"></a>[**`/readme-master`**](skills/readme-master/SKILL.md)<br>给项目存档，换 AI 接着做 | [<img src="assets/skills-illustrations/13-readme-master.png" width="264" alt="示例">](assets/guide.md#readme-master) |
+| <a name="readme-master"></a>[**`/readme-master`**](skills/readme-master/SKILL.md)<br>项目存档，换 AI 接着做 | [<img src="assets/skills-illustrations/13-readme-master.png" width="264" alt="示例">](assets/guide.md#readme-master) |
 
 <a name="install"></a>
 
@@ -31,9 +31,10 @@
 <summary><strong>安装与更新</strong></summary>
 
 ```text
-请从 GitHub 下载并保留
-hongweiok2021-ai/ai-starter-kit
-给当前助手装好所有技能。
+从 GitHub 下载整个项目
+作者 hongweiok2021-ai
+仓库 ai-starter-kit
+保留原文件，装好全部技能。
 ```
 
 仅按用户要求安装或更新。确认来源，保留完整仓库和本地修改，先读 [安装脚本](skills/install.py)。
