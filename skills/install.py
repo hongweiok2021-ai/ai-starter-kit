@@ -15,7 +15,7 @@ SOURCE = Path(__file__).resolve().parent
 NAMES = (
     "eli5", "bro", "grill-me", "clean-intent", "sharpen",
     "deep-research", "mentor", "how", "why", "unslop", "teach",
-    "anatomy", "huashu-design", "reframe", "ui-master",
+    "anatomy", "huashu-design", "seed-audio-1-5-pe", "reframe", "ui-master",
     "stop-slop", "ian-xiaohei-illustrations", "readme-master",
     "real-need", "in-your-own-words", "you-decide", "max", "ascii-board", "ketchup",
 )
@@ -36,6 +36,10 @@ REQUIRED = {
                 "scripts/capture.mjs", "scripts/drive.mjs", "scripts/turn-check.mjs",
                 "kit/iso-kit.mjs", "kit/turn.mjs", "scripts/inline-kit.mjs",
                 "references/kit.md", "examples/dial-indicator/build.mjs"),
+    "seed-audio-1-5-pe": (
+        "references/acoustic-lexicon.md", "references/api-rules.md",
+        "references/sound-writing-guide.md", "references/troubleshooting.md",
+    ),
     "huashu-design": (
         "LICENSE", "references/modules/motion.md", "references/motion-stage.md",
         "references/motion-craft.md", "scripts/hd.py", "scripts/offline.py",

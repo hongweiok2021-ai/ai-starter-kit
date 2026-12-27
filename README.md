@@ -3,6 +3,7 @@
 <p align="center">
   <a href="#install"><strong>安装</strong></a> ·
   <a href="#skills"><strong>技能目录</strong></a> ·
+  <a href="#seed-audio-1-5-pe"><strong>豆包配音</strong></a> ·
   <a href="#favorites"><strong>GitHub 收藏</strong></a> ·
   <a href="#rules"><strong>协作规则</strong></a>
 </p>
@@ -22,7 +23,7 @@
 把下面这段发给 Factory Droid，或其他支持技能、能联网和读写文件的 AI 助手。
 
 ```text
-帮我安装这个仓库里的技能。
+把整个仓库下载到本机并保留，装好里面的全部技能。告诉我本地文件夹和两份豆包配音文档在哪里。
 https://github.com/hongweiok2021-ai/ai-starter-kit
 ```
 
@@ -32,7 +33,7 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 <summary>已经装过？更新技能或检查安装</summary>
 
 ```text
-帮我更新这个仓库里的技能。
+拉取完整仓库，更新全部技能，保留我自己改过的内容。告诉我哪些更新了、哪些保留了。
 https://github.com/hongweiok2021-ai/ai-starter-kit
 ```
 
@@ -64,6 +65,7 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 | [`/teach`](#teach) | 讲透原理 |
 | [`/anatomy`](#anatomy) | 立体模型 |
 | [`/huashu-design`](#huashu-design) | 网页动画 |
+| [`/seed-audio-1-5-pe`](#seed-audio-1-5-pe) | 写声音脚本 |
 | [`/reframe`](#reframe) | 学专业词 |
 | [`/ui-master`](#ui-master) | 设计界面 |
 | [`/stop-slop`](#stop-slop) | 去 AI 味 |
@@ -427,7 +429,81 @@ AI 先做出三种拍法的关键画面。你选定一版，它再安排镜头�
 
 </details>
 
+想给这支片子加上人声和机械声？[试试豆包配音](#seed-audio-1-5-pe)。
+
 [技能全文](skills/huashu-design/SKILL.md) · [文件夹](skills/huashu-design/) · [来源 · 花叔设计](https://github.com/alchaincyf/huashu-design) · [回目录](#skills)
+
+---
+
+<a name="seed-audio-1-5-pe"></a>
+
+### [/seed-audio-1-5-pe](skills/seed-audio-1-5-pe/SKILL.md) · 给视频写声音脚本，安排哪一秒说话、哪一秒响
+
+<p align="center"><img src="assets/preview/seed-audio.webp" alt="静音分镜。白线走过 12 秒，蓝色条是旁白，橙色条是光圈轻响、镜片滑开和扣紧的声音。" width="720"></p>
+
+**你发**　`/seed-audio-1-5-pe` 给 12 秒的镜头短片写配音。光圈收紧，镜片滑开再合上。旁白是「每一片，都有自己的位置。」不要音乐。
+
+**你会拿到一段文字**　它把台词、语气和音效排在一起。看上图的白线，蓝色是人声，橙色是音效。
+
+> 全片 12 秒，不加音乐。
+>
+> **0～3 秒**　光圈收紧，几声细小的金属咔嗒声由密到疏。
+>
+> **3～9 秒**　男声平静地说「每一片，都有自己的位置。」逗号处稍停。镜片滑开时有一声轻轻的「嗖」，合拢时干脆地「嗒」一声。音效压低，别盖住人声。
+>
+> **9～12 秒**　让金属尾音消失，留一小段安静。
+
+#### 想听到声音，选一种发给 AI
+
+**只要旁白，用豆包语音合成 3.0**　台词和语气分开写。语气用来指导朗读。
+
+```text
+用豆包语音合成 3.0 读「每一片，都有自己的位置。」
+男声，平静，逗号处稍停。保存成 MP3。
+```
+
+**要人声和音效一起出现，用豆包音频生成 1.5**　在同一段对话里，接着发下面这句。
+
+```text
+用豆包音频生成 1.5 把上面的声音脚本做成 12 秒的 WAV，字幕也保存下来。
+```
+
+写脚本不调用音频服务。实际生成需要开通对应服务，会消耗额度。生成后把声音和画面一起放一遍，听听「嗒」有没有对上镜片扣紧的瞬间。
+
+<details>
+<summary>第一次用？怎么让 AI 找到工具、先试跑再出声</summary>
+
+在下载好的仓库里打开 AI 助手。请它使用本仓库的 Python 3 脚本。只需配置选中那一项的环境变量，**不要把密钥贴进聊天、代码或仓库**。
+
+| 你想做的事 | 运行脚本 | 在本机配置 |
+| --- | --- | --- |
+| 朗读台词 | [生成配音_v3.py](scripts/生成配音_v3.py) | `VOLC_AUDIO_API_KEY` |
+| 按声音脚本生成 | [生成音频_seed1.5.py](scripts/生成音频_seed1.5.py) | `ARK_API_KEY` |
+
+```text
+先用 --dry-run 试跑，只检查所选服务的环境变量有没有配置，不显示密钥。
+给我看要发的台词或声音脚本。我同意后再生成一次，告诉我文件存在哪儿。
+```
+
+这两条命令只在本机预览，不发请求。Windows 可把 `python3` 换成 `py -3`。确认后去掉 `--dry-run` 才会实际生成。已有同名文件时换个名字。
+
+```sh
+python3 scripts/生成配音_v3.py --voice multi_male_ruyayichen_v3_uranus_bigtts --lang auto --text "每一片，都有自己的位置。" --instructions "平静，逗号处稍停" --subtitle --out output/voice.mp3 --dry-run
+```
+
+```sh
+python3 scripts/生成音频_seed1.5.py --prompt "全片12秒，不加音乐。光圈轻响，镜片滑开。第3至9秒，男声平静地说「每一片，都有自己的位置。」镜片合拢时轻响一声，最后留白。" --subtitle --out output/scene.wav --dry-run
+```
+
+长文稿用 `--text-file 文稿.txt` 替换 `--text` 和台词，长声音脚本用 `--prompt-file 声音脚本.txt` 替换 `--prompt` 和提示词。两者都用 UTF-8。3.0 可保存字词时间信息 `.json`，1.5 可下载服务返回的 `.srt` 和 `.jsonl` 字幕。
+
+原版技能在每次新对话首次使用时会尝试通过 `npx` 联网更新。若更新失败，按原版说明可继续使用本地文件。安装这套技能包时无需另装一次。
+
+</details>
+
+**仓库根目录的官方文档**　[豆包语音合成 3.0](豆包语音合成3.0.md) · [豆包音频生成 1.5](豆包音频生成1.5.md)
+
+[技能全文](skills/seed-audio-1-5-pe/SKILL.md) · [文件夹](skills/seed-audio-1-5-pe/) · [来源 · 火山方舟](https://docs.volcengine.com/docs/ark/seed-audio-1-5?lang=zh) · [回目录](#skills)
 
 ---
 
@@ -1000,7 +1076,7 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 只有用户要求安装或更新时才操作。浏览手册或试用技能时，不改个人目录。只为当前助手安装，先确认它的个人技能目录。无法确认时先问用户。
 
-1. 下载或更新仓库时，先核对来源和现有工作副本。只做快进更新。遇到本地修改或来源不符时保留原件，另取干净副本。
+1. 下载或更新完整仓库到长期保留的本地目录，包括根目录的两份豆包官方文档、`scripts/`、`assets/` 和 `skills/`。先核对来源和现有工作副本。只做快进更新。遇到本地修改或来源不符时保留原件，另取干净副本。
 2. 先读最新版说明和安装脚本。下载完成后离线安装。只安装清单里的技能。技能正文可能提到包外工具，按实际可用情况说明，不从收藏链接另行下载。不运行技能示例，不安装额外依赖，不改模型、密钥、设置或个人规则。
 3. 初次安装用第 1 条命令。用户要求更新时用第 2 条。只更新本工具有安装记录且本地未改动的技能。
 
@@ -1015,7 +1091,7 @@ python3 skills/install.py --update
 
 没有 Python 3 时，读 `skills/install.py` 里的 `NAMES` 和 `REQUIRED`。先核对 `skills/` 内各目录的 `SKILL.md` 和必需配套文件。缺件时停止并报告路径。只复制缺少的完整技能目录，跳过链接、同名项和异常项。逐项回读核对。更新时也只新增缺少的技能。
 
-报告安装结果和备份位置。提醒用户换个文件夹开新会话，检查技能是否启用。查线上资料需要联网，制作立体图需要 Node.js 20.10 或以上版本。小黑出图需要生图工具。
+核对清单里的每个技能，报告安装结果、保留项及备份位置。提供本机仓库路径和两份豆包文档的路径，提醒用户可以让 `/seed-audio-1-5-pe` 写声音脚本。安装阶段不读取密钥、不执行配音脚本、不调用音频服务。提醒用户换个文件夹开新会话，检查技能是否启用。查线上资料需要联网，制作立体图需要 Node.js 20.10 或以上版本。小黑出图需要生图工具。
 
 </details>
 
@@ -1033,6 +1109,7 @@ python3 skills/install.py --update
 9. [PawCursor 动作演示](https://github.com/miniongk/PawCursor/blob/main/docs/actions.gif) 来自 miniongk 的 [PawCursor](https://github.com/miniongk/PawCursor)，保留原图和下方 MIT 许可。
 10. [花叔设计 4.1.0](https://github.com/alchaincyf/huashu-design/tree/a2a4e94041c445cf87ff3d1d316c40c10178c305) 随包保留[原版技能](skills/huashu-design/)和 [MIT 许可](skills/huashu-design/LICENSE)。示例贴纸另按 [PolyForm Shield 1.0.0](skills/huashu-design/assets/style-specimens/xhs/_kit/stickers/LICENSE.md) 授权。手册用 Stage 制作了[小球下落](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/free-fall.html)，动图录自该网页。离线时双击 `assets/free-fall.html` 即可操作，文件内保留了花叔设计、React 和 React DOM 的许可。
 11. [NOCT 50](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/noct.html) 与打光对比是手册自制的代码动画。使用 [Three.js](https://github.com/mrdoob/three.js/tree/r180)、花叔设计 Stage 和 React，许可随网页保留。
+12. [SeedAudio 提示词优化技能](skills/seed-audio-1-5-pe/)取自火山方舟官方发布源，随包版本 0.0.2。两份文档是火山引擎提供的 Markdown 原件，于 2026-12-27 核对。[语音合成 3.0 官网](https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-http-streaming?lang=zh)于 12 月 21 日更新，[音频生成 1.5 官网](https://docs.volcengine.com/docs/ark/generate-audio-api?lang=zh)于 12 月 24 日更新。配音脚本和静音分镜是手册示例。
 
 **pstack**
 
