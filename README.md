@@ -1,41 +1,68 @@
 ![AI 入门手册 · 我能用 AI 做什么？小黑把书里的草图翻成了网页。](assets/preview/cover.png)
 
-<p align="center">
-  <a href="#install"><strong>安装</strong></a> ·
-  <a href="#skills"><strong>技能目录</strong></a> ·
-  <a href="#learn"><strong>学习提示词</strong></a> ·
-  <a href="#seed-audio-1-5-pe"><strong>豆包配音</strong></a> ·
-  <a href="#favorites"><strong>GitHub 收藏</strong></a> ·
-  <a href="#rules"><strong>协作规则</strong></a>
-</p>
+<a name="start"></a>
 
-你可以让 AI 画图讲清一个概念，陪你聊明史读后感，或把背词网页改漂亮。
+**第一次来？先玩一局，不用安装。** 把灰框里的话复制到你平时用的 AI 聊天框，发出去。
 
-**什么是技能（Skill）？** 把经常对 AI 说的一长串要求和步骤存起来，给它取个名字。以后一个词就能让 AI 照着做。
+```text
+跟我玩明朝人物猜谜。
+你挑一个人，先别告诉我是谁。
+每次只给一条线索，等我猜。
+猜错了再给一条，最多三条。
+最后揭晓答案，讲讲线索的来历。
+```
 
-**手动使用**　AI 说了一大段你没听懂的话。发 `/bro`，它就会把刚才那段话换成几句大白话。
+比如 AI 说「我小时候给人放过牛」。你可以直接猜，也可以回「再给一条」。把「明朝人物」换成「动漫角色」也能玩。
 
-**自动触发**　你说「帮我理顺这段语音」，支持自动选技能的助手就可能用上 `/clean-intent`。
+**接下来想做什么？**
+
+- [我想学点新东西](#learn)　从零学 Blender，挑一句发给 AI 就行。
+- [我想看看 AI 能帮什么忙](#skills)　按想做的事选，点开看图和例子。
+- [帮我的 AI 装技能](#install)　安装或更新技能。
+
+[豆包配音](#seed-audio-1-5-pe) · [GitHub 收藏](#favorites) · [协作规则](#rules)
 
 <a name="install"></a>
 
-## 1. 安装技能
+## 1. 让 AI 帮你装技能
 
-把下面这段发给 Factory Droid，或其他支持技能、能联网和读写文件的 AI 助手。
+**技能就是给一套常用的做法起个短名字。** 比如 AI 说得太绕，你只要回 `/bro`，它就会把上一段换成几句大白话。
+
+GitHub 上面那一排文件，交给 AI 下载。把下面这段发给电脑上能联网、能读写文件、支持技能的助手，比如 Factory Droid。
 
 ```text
-把整个仓库下载到本机并保留，装好里面的全部技能。告诉我本地文件夹和两份豆包配音文档在哪里。
-https://github.com/hongweiok2021-ai/ai-starter-kit
+请从 GitHub 下载并保留这个项目
+hongweiok2021-ai/ai-starter-kit
+请按 README 里的安装说明，
+为当前助手装好全部技能。
+告诉我哪些装好了，哪些没装上，
+项目和两份豆包文档放在哪儿。
 ```
 
-装好后，换个文件夹开新对话，试试 `/eli5 像素是什么？`
-
-<details>
-<summary>已经装过？更新技能或检查安装</summary>
+**怎么知道装好了？** 换个文件夹，新开一次对话，发这句。
 
 ```text
-拉取完整仓库，更新全部技能，保留我自己改过的内容。告诉我哪些更新了、哪些保留了。
-https://github.com/hongweiok2021-ai/ai-starter-kit
+/eli5 像素是什么？
+```
+
+看看「下载」里有没有一张能打开的[图解网页](#eli5)。如果只收到文字，接着问「请检查你有没有装好并启用 eli5，生成的网页在哪儿？」
+
+<details>
+<summary>每次都得打斜杠吗？</summary>
+
+不一定。知道技能名时，可以自己发 `/bro`。支持自动选技能的助手也能根据你的话来选。比如你发一段语音转写，说「帮我理顺这段话」，它就可能用上 [`/clean-intent`](#clean-intent)。
+
+</details>
+
+<details>
+<summary>已经装过？点这里更新或检查安装</summary>
+
+```text
+请更新这个 GitHub 项目
+hongweiok2021-ai/ai-starter-kit
+按 README 更新全部技能。
+保留我改过的内容，告诉我
+哪些更新了，哪些保留了。
 ```
 
 安装时会一起装好 [`/teach` 的配套技能](#teach) `how`、`why` 和 `unslop`。安装工具会备份要更新的旧版。自己改过的技能和原来就有的同名技能都会保留。
@@ -52,36 +79,47 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 ## 2. 你现在想做什么？
 
-**没听懂 AI 刚才说的话？** 想听几句大白话，发 [`/bro`](#bro)。想在聊天里看图，发 [`/ascii-board`](#ascii-board)。想留一页图解慢慢看，用 [`/eli5`](#eli5)。
+点想做的事，看演示。装好技能后，把例子里的话发给 AI。只想先聊聊？[这些问法不用安装](#learn)。
 
-| 技能原名 | &nbsp;&nbsp;能做什么&nbsp;&nbsp; |
+| 学点新东西 | 技能名 |
 | --- | --- |
-| [`/eli5`](#eli5) | 图解网页 |
-| [`/bro`](#bro) | 白话重讲 |
-| [`/grill-me`](#grill-me) | 多轮追问 |
-| [`/mentor`](#mentor) | 行家带路 |
-| [`/clean-intent`](#clean-intent) | 说清原意 |
-| [`/sharpen`](#sharpen) | 改写提问 |
-| [`/deep-research`](#deep-research) | 多方查证 |
-| [`/teach`](#teach) | 讲透原理 |
-| [`/anatomy`](#anatomy) | 立体模型 |
-| [`/huashu-design`](#huashu-design) | 网页动画 |
-| [`/seed-audio-1-5-pe`](#seed-audio-1-5-pe) | 写声音脚本 |
-| [`/reframe`](#reframe) | 学专业词 |
-| [`/ui-master`](#ui-master) | 设计界面 |
-| [`/stop-slop`](#stop-slop) | 去 AI 味 |
-| [`/ian-xiaohei-illustrations`](#ian-xiaohei-illustrations) | 小黑配图 |
-| [`/readme-master`](#readme-master) | 项目存档 |
-| [`/real-need`](#real-need) | 找准需求 |
-| [`/in-your-own-words`](#in-your-own-words) | 复述目标 |
-| [`/you-decide`](#you-decide) | 自主执行 |
-| [`/max`](#max) | 大幅提速 |
-| [`/ketchup`](#ketchup) | 补看进展 |
-| [`/ascii-board`](#ascii-board) | 画图回答 |
+| [想入门，连该问什么都不知道](#mentor) | [`/mentor`](#mentor) |
+| [把上一段换成大白话](#bro) | [`/bro`](#bro) |
+| [直接在聊天里画图解释](#ascii-board) | [`/ascii-board`](#ascii-board) |
+| [做一页能打开的图解](#eli5) | [`/eli5`](#eli5) |
+| [看懂代码为什么这样写](#teach) | [`/teach`](#teach) |
+| [查多个出处，核对说法](#deep-research) | [`/deep-research`](#deep-research) |
+| [做个能转动的立体模型](#anatomy) | [`/anatomy`](#anatomy) |
+
+| 把想法说清楚 | 技能名 |
+| --- | --- |
+| [让 AI 一轮轮追问，把想法问透](#grill-me) | [`/grill-me`](#grill-me) |
+| [理顺口述，保留原意](#clean-intent) | [`/clean-intent`](#clean-intent) |
+| [把模糊的问题问具体](#sharpen) | [`/sharpen`](#sharpen) |
+| [把大白话变成专业说法](#reframe) | [`/reframe`](#reframe) |
+| [弄清到底想解决什么](#real-need) | [`/real-need`](#real-need) |
+| [听听 AI 有没有理解对](#in-your-own-words) | [`/in-your-own-words`](#in-your-own-words) |
+
+| 做点东西 | 技能名 |
+| --- | --- |
+| [把粗糙的界面改漂亮](#ui-master) | [`/ui-master`](#ui-master) |
+| [做一支网页动画短片](#huashu-design) | [`/huashu-design`](#huashu-design) |
+| [给故事写台词和音效脚本](#seed-audio-1-5-pe) | [`/seed-audio-1-5-pe`](#seed-audio-1-5-pe) |
+| [给文章配小黑插图](#ian-xiaohei-illustrations) | [`/ian-xiaohei-illustrations`](#ian-xiaohei-illustrations) |
+| [去掉文章里的 AI 腔](#stop-slop) | [`/stop-slop`](#stop-slop) |
+
+| 把项目做下去 | 技能名 |
+| --- | --- |
+| [给项目存档，下次接着做](#readme-master) | [`/readme-master`](#readme-master) |
+| [目标定了，让 AI 选办法做完](#you-decide) | [`/you-decide`](#you-decide) |
+| [离开了一会儿，补看进展](#ketchup) | [`/ketchup`](#ketchup) |
+| [找出最慢的一步，试着大幅提速](#max) | [`/max`](#max) |
 
 ## 3. 看技能怎么用
 
-点标题里的技能名可以读原文。AI 已经知道你在说什么时，通常只发技能名就行。下面的对话是中文示例。`/teach` 和 `/deep-research` 的原文要求用英语回答。
+复制灰框里的话，发到 AI 聊天框。只写了技能名的例子，要接着前面的对话用。点标题里的英文名能读到技能原文。
+
+这里用中文演示。`/teach` 和 `/deep-research` 的原文要求用英语回答。
 
 <a name="eli5"></a>
 
@@ -91,7 +129,9 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 想看懂一个概念？AI 会用大图和短句做一页图解。默认把网页放进「下载」文件夹，用 Chrome 打开。
 
-**你发**　`/eli5` 像素是什么？
+```text
+/eli5 像素是什么？
+```
 
 > 看这颗蓝心。把它放大，能看到一格格的小方块。每一格就是这张图里的一个像素。
 
@@ -124,7 +164,11 @@ https://github.com/hongweiok2021-ai/ai-starter-kit
 
 AI 上一句说得太绕？发 `/bro`，它就把刚才那条回答换成简短的大白话。
 
-AI 刚说「保存请求超时，写入状态未知」。你回 `/bro`。
+AI 刚说「保存请求超时，写入状态未知」。你回一句。
+
+```text
+/bro
+```
 
 > 没收到回信，不知道存上没。
 
@@ -153,7 +197,10 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 
 你有个想法，却不知道还漏了什么。AI 每轮把现在能问的事一起问，每题给个建议。你答完，它再顺着答案往下问，最后等你确认。
 
-**你发**　`/grill-me` 我想做一个背日语单词的小网页。
+```text
+/grill-me
+我想做一个背日语单词的小网页。
+```
 
 | 轮 | AI 问，也给建议 | 你答 |
 | --- | --- | --- |
@@ -190,30 +237,35 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 
 <a name="mentor"></a>
 
-### [/mentor](skills/mentor/SKILL.md) · 请行家带你入门，提醒你容易忽略的地方
+### [/mentor](skills/mentor/SKILL.md) · 让行家带你入门，告诉你先学什么
 
-<p align="center"><a href="https://hongweiok2021-ai.github.io/ai-starter-kit/assets/noct.html?light"><img src="assets/preview/mentor.webp" alt="同一个镜头模型，先是正面平光，然后一道侧光沿着金属边缘扫过。点图可以暂停对比。" width="650"></a></p>
+<p align="center"><img src="assets/skills-illustrations/20-mentor.png" alt="小黑把纸篓往远处挪了一点。学生投纸团差点就中了，喊着要再来。原来调游戏难度可以这么试。" width="580"></p>
 
-刚接触一个领域，连该问什么都不知道？它会拿你眼前的东西作比较，一次只讲一个关键点，让你自己看出门道。
+刚接触一个领域，连该问什么都不知道？行家会帮你挑出最值得先试的一件事，带你亲手试一回。
 
-**你发**　`/mentor` 我做的相机镜头像个塑料筒，要再加点零件吗？
+```text
+/mentor 我想做游戏，
+连代码都不会。从哪儿开始？
+```
 
-> **AI**　先看上面两种光。你觉得像塑料，是因为镜筒轮廓太简单，还是因为外壳黑成一片，看不出金属边？
->
-> **你**　外壳黑成一片。光从旁边扫过来就好多了。
->
-> **AI**　两次用的是同一个模型。看镜筒边上那条窄窄的亮线，它叫轮廓光（rim light）。它把镜筒和黑背景分开了。要是换成一只黑色耳机，你会先加螺丝，还是先试一束侧后方的光？
+> **行家**　先试试怎么让人想玩第二次。人物长什么样，可以晚点再想。手边有张废纸吗？揉成团，贴着纸篓往里放，再退两步投。哪种你还想玩一次？
+
+**你**　退两步！刚才差一点就进了。
+
+> **行家**　就是这个「差一点」。太容易，你放一次就腻了。差一点，你觉得下次能中。刚才你挪了两步，就已经在调游戏难度了。
 
 <details>
-<summary>懂了，怎么让 AI 照着改？</summary>
+<summary>同桌连投十次都没中，怎么办？</summary>
 
-**你发**　先试灯光。把我的要求整理成一句话。
+> **行家**　你会把纸篓挪近一点，还是再挪远一点？
 
-> 保留镜头现有的零件和外形，让一条窄亮线从侧后方沿着镜筒扫过，照出金属边缘，别把整个外壳照白。
+**你**　近一点。老是投不进，他就不玩了。
+
+> **行家**　试试看。先别问他「好玩吗」，看他投完会不会自己捡起纸团再来一次。以后想出新玩法，先拿身边的东西试一轮，再决定值不值得写代码。
 
 </details>
 
-[暂停看打光](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/noct.html?light) · [看完整短片](#huashu-design) · [技能全文](skills/mentor/SKILL.md) · [文件夹](skills/mentor/) · [回目录](#skills)
+[技能全文](skills/mentor/SKILL.md) · [文件夹](skills/mentor/) · [回目录](#skills)
 
 ---
 
@@ -225,7 +277,11 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 
 说了一大段，怕别人听岔了？它会结合上下文找准你想说的事，换成对方听得懂的说法。能省掉的是废话，「可能」「只有……才……」这些影响判断的词得留下。
 
-**你发**　`/clean-intent` 明天我去啊，就是我可能晚到 10 分钟，嗯，你们先别等我，我肯定去。
+```text
+/clean-intent 明天我去啊，
+就是我可能晚到 10 分钟，嗯，
+你们先别等我，我肯定去。
+```
 
 > 我明天肯定去，可能会晚到 10 分钟，你们先别等我。
 
@@ -252,7 +308,9 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 
 想让 AI 查得更深，却不知道怎么问？它会找出行家会看什么、怎么试、凭什么判断，再把你的问题改写成能直接用的提问。
 
-**你发**　`/sharpen` 玩游戏很卡，怎么办？
+```text
+/sharpen 玩游戏很卡，怎么办？
+```
 
 **行家会先分清**　是画面跟不上，还是按了键要等半天才有反应？对照同一局里流畅和卡顿两段的画面、帧率和网络延迟，比只听一句「好卡」更容易判断。
 
@@ -288,7 +346,11 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 
 大问题可以拆开查。能同时派出几个助手时，它们分头找原始资料。只有一个助手时，它就自己分别查。最后把结论和出处放在一起，标出还没查清的地方。
 
-**你发**　`/deep-research` 杨涟弹劾魏忠贤时，天启皇帝听全了那二十四条罪吗？
+```text
+/deep-research
+杨涟弹劾魏忠贤时，
+天启皇帝听全了那二十四条罪吗？
+```
 
 > **当时没听全。** [《明史》卷 244](https://zh.wikisource.org/zh-hans/明史/卷244) 记载，杨涟本想当面奏报，碰上免朝，改为递交奏疏。
 >
@@ -325,7 +387,10 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 
 打开项目，指给 AI 看哪里没懂。它会顺着代码讲清一次操作怎么完成，再查当初为什么这样设计。查不到的原因会说明。你追问，它再往下讲。
 
-**你发**　`/teach` 答对时，哪行代码让分数从 6 变成了 7？
+```text
+/teach 答对时，哪行代码
+让分数从 6 变成了 7？
+```
 
 > 看答对时执行的 `score++`。`score` 存着分数，`++` 让它加 1。试试再答对下一题，分数会变成 8。展开下面的例子就能看到这行代码。
 
@@ -381,7 +446,10 @@ function nextQuestion() {
 
 想知道按下开关时，里面的零件怎么动？AI 会用代码做一个立体网页模型。你可以一边操作，一边观察里面发生了什么。
 
-**你发**　`/anatomy` 按下开关，灯泡为什么会亮？
+```text
+/anatomy 按下开关，
+灯泡为什么会亮？
+```
 
 > 按住，铜片搭上两根接线柱，灯亮。松手，弹簧把铜片顶回去，灯灭。
 
@@ -415,7 +483,12 @@ function nextQuestion() {
 
 **[播放 12 秒短片](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/noct.html)**　拖到第 5 秒，看光线穿过分开的镜片。再拖到第 9 秒，看它们合成一支镜头。
 
-**你发**　`/huashu-design` 给我做一支相机镜头的网页宣传片。想看到镜片在空中散开，再一片片装回去。
+```text
+/huashu-design
+给我做一支相机镜头的网页宣传片。
+想看到镜片在空中散开，
+再一片片装回去。
+```
 
 AI 先做出三种拍法的关键画面。你选定一版，它再安排镜头怎么移动、零件何时分开、光从哪儿扫过。
 
@@ -430,46 +503,54 @@ AI 先做出三种拍法的关键画面。你选定一版，它再安排镜头�
 
 </details>
 
-想给这支片子加上人声和机械声？[试试豆包配音](#seed-audio-1-5-pe)。
-
 [技能全文](skills/huashu-design/SKILL.md) · [文件夹](skills/huashu-design/) · [来源 · 花叔设计](https://github.com/alchaincyf/huashu-design) · [回目录](#skills)
 
 ---
 
 <a name="seed-audio-1-5-pe"></a>
 
-### [/seed-audio-1-5-pe](skills/seed-audio-1-5-pe/SKILL.md) · 给视频写声音脚本，安排哪一秒说话、哪一秒响
+### [/seed-audio-1-5-pe](skills/seed-audio-1-5-pe/SKILL.md) · 把一句剧情写成有台词和音效的声音脚本
 
-<p align="center"><img src="assets/preview/seed-audio.webp" alt="静音分镜。白线走过 12 秒，蓝色条是旁白，橙色条是光圈轻响、镜片滑开和扣紧的声音。" width="720"></p>
+<p align="center"><img src="assets/skills-illustrations/21-seed-audio.png" alt="门外传来沙沙声。第 3 秒小黑轻声问「谁呀？」第 6 秒，一只猫探头叫了一声。" width="600"></p>
 
-**你发**　`/seed-audio-1-5-pe` 给 12 秒的镜头短片写配音。光圈收紧，镜片滑开再合上。旁白是「每一片，都有自己的位置。」不要音乐。
-
-**你会拿到一段文字**　它把台词、语气和音效排在一起。看上图的白线，蓝色是人声，橙色是音效。
-
-> 全片 12 秒，不加音乐。
->
-> **0～3 秒**　光圈收紧，几声细小的金属咔嗒声由密到疏。
->
-> **3～9 秒**　男声平静地说「每一片，都有自己的位置。」逗号处稍停。镜片滑开时有一声轻轻的「嗖」，合拢时干脆地「嗒」一声。音效压低，别盖住人声。
->
-> **9～12 秒**　让金属尾音消失，留一小段安静。
-
-#### 想听到声音，选一种发给 AI
-
-**只要旁白，用豆包语音合成 3.0**　台词和语气分开写。语气用来指导朗读。
+**这一步拿到的是文字。** 你说想讲什么故事，AI 帮你安排声音。想听成品，再选下面的配音工具。
 
 ```text
-用豆包语音合成 3.0 读「每一片，都有自己的位置。」
-男声，平静，逗号处稍停。保存成 MP3。
+/seed-audio-1-5-pe
+写个声音小剧场。
+深夜，有东西抓门。我问「谁呀？」
+原来是只猫。不要音乐。
+帮我安排 8 秒的时间轴。
 ```
 
-**要人声和音效一起出现，用豆包音频生成 1.5**　在同一段对话里，接着发下面这句。
+**AI 写出的声音脚本示例**
+
+> **0～3 秒**　夜里，屋里很静。门外响起两下轻轻的抓挠声，沙沙。
+>
+> **3～6 秒**　屋里的男生有点紧张，压低声音问「谁呀？」停一会儿，门外也安静了。
+>
+> **6～8 秒**　门外传来一声清脆的猫叫。全程没有音乐。
+
+#### 想听一听？
+
+实际生成会消耗对应服务的额度，需要先开通。选一种，在刚才的对话里接着发。
+
+**只要人声，选豆包语音合成 3.0。**
 
 ```text
-用豆包音频生成 1.5 把上面的声音脚本做成 12 秒的 WAV，字幕也保存下来。
+用豆包语音合成 3.0 读「谁呀？」
+男声，有点紧张，压低声音。
+保存成 MP3。
 ```
 
-写脚本不调用音频服务。实际生成需要开通对应服务，会消耗额度。生成后把声音和画面一起放一遍，听听「嗒」有没有对上镜片扣紧的瞬间。
+**想听完整小剧场，选豆包音频生成 1.5。**
+
+```text
+用豆包音频生成 1.5 把上面的脚本
+做成 8 秒的 WAV，保存字幕。
+```
+
+闭上眼听一遍。你能听清「谁呀」，又能等到猫叫才猜出门外是谁吗？
 
 <details>
 <summary>第一次用？怎么让 AI 找到工具、先试跑再出声</summary>
@@ -482,18 +563,21 @@ AI 先做出三种拍法的关键画面。你选定一版，它再安排镜头�
 | 按声音脚本生成 | [生成音频_seed1.5.py](scripts/生成音频_seed1.5.py) | `ARK_API_KEY` |
 
 ```text
-先用 --dry-run 试跑，只检查所选服务的环境变量有没有配置，不显示密钥。
-给我看要发的台词或声音脚本。我同意后再生成一次，告诉我文件存在哪儿。
+先用 --dry-run 试跑，检查配置。
+不要显示密钥。
+给我看要发的台词或声音脚本。
+等我同意后再生成一次，
+告诉我文件存在哪儿。
 ```
 
 这两条命令只在本机预览，不发请求。Windows 可把 `python3` 换成 `py -3`。确认后去掉 `--dry-run` 才会实际生成。已有同名文件时换个名字。
 
 ```sh
-python3 scripts/生成配音_v3.py --voice multi_male_ruyayichen_v3_uranus_bigtts --lang auto --text "每一片，都有自己的位置。" --instructions "平静，逗号处稍停" --subtitle --out output/voice.mp3 --dry-run
+python3 scripts/生成配音_v3.py --voice multi_male_ruyayichen_v3_uranus_bigtts --lang auto --text "谁呀？" --instructions "有点紧张，压低声音" --subtitle --out output/voice.mp3 --dry-run
 ```
 
 ```sh
-python3 scripts/生成音频_seed1.5.py --prompt "全片12秒，不加音乐。光圈轻响，镜片滑开。第3至9秒，男声平静地说「每一片，都有自己的位置。」镜片合拢时轻响一声，最后留白。" --subtitle --out output/scene.wav --dry-run
+python3 scripts/生成音频_seed1.5.py --prompt "全片8秒，不加音乐。0至3秒，深夜，门外传来两声抓挠声。3至6秒，屋里的男生有点紧张，压低声音问「谁呀？」停顿。6至8秒，门外传来一声清脆的猫叫。" --subtitle --out output/scene.wav --dry-run
 ```
 
 长文稿用 `--text-file 文稿.txt` 替换 `--text` 和台词，长声音脚本用 `--prompt-file 声音脚本.txt` 替换 `--prompt` 和提示词。两者都用 UTF-8。3.0 可保存字词时间信息 `.json`，1.5 可下载服务返回的 `.srt` 和 `.jsonl` 字幕。
@@ -516,7 +600,10 @@ python3 scripts/生成音频_seed1.5.py --prompt "全片12秒，不加音乐。�
 
 你看得出哪里别扭，却不知道叫什么。AI 会对照你的作品，教你辨别相近的专业词，借别的行业的做法，帮你重写要求。
 
-**你发**　`/reframe` 封面图一出来，「开始」就往下跑，我差点点错。
+```text
+/reframe 封面图一出来，
+「开始」就往下跑，我差点点错。
+```
 
 **先分清问题**　图片来得慢，按钮没动，先查加载速度。图片一出来，按钮就被挤走，这叫**布局偏移**。
 
@@ -586,7 +673,11 @@ python3 scripts/生成音频_seed1.5.py --prompt "全片12秒，不加音乐。�
 
 打开网页或 App 项目，AI 会调整文字、颜色、留白和按钮，做出能操作的版本。有浏览器时，它还会在电脑和手机宽度下检查两边留白、按钮是否贴边、同一排卡片的底部有没有错位。只有截图，也可以先问怎么改。
 
-正在做日语词卡，网页已经能用。你只发 `/ui-master`。
+日语词卡网页已经能用了。在这个项目里发一句。
+
+```text
+/ui-master
+```
 
 **看上图的同一个词**　左边每行差不多大。右边把「ねこ」放大居中，进度收到角落，蓝色告诉你下一步点哪里。两版都能翻面和重新练习。
 
@@ -619,7 +710,10 @@ python3 scripts/生成音频_seed1.5.py --prompt "全片12秒，不加音乐。�
 
 把写好的段落交给它。AI 会删掉套话，把绕口的句子写直，保留你看到的事、自己的判断和还没想明白的地方。
 
-**你发**　`/stop-slop` 我终于掌握了自行车骑行技能。
+```text
+/stop-slop
+我终于掌握了自行车骑行技能。
+```
 
 > 我终于会骑车了！
 
@@ -653,7 +747,11 @@ python3 scripts/生成音频_seed1.5.py --prompt "全片12秒，不加音乐。�
 
 给它一段文章，它会挑出最值得画的地方，想一个小黑能做的动作。问「怎么配图」会得到方案，想拿到插图就说「画一张」，需要助手能生图。
 
-**你发**　`/ian-xiaohei-illustrations` 一个技能能把一长串要求缩成一个词。这句怎么配图？
+```text
+/ian-xiaohei-illustrations
+一个技能能把一长串要求
+缩成一个词。这句怎么配图？
+```
 
 > 把要求写在一条长纸上。小黑踩着纸，把它折进一个 /eli5 键里。
 
@@ -697,7 +795,11 @@ python3 scripts/生成音频_seed1.5.py --prompt "全片12秒，不加音乐。�
 
 AI 会核对项目文件，把目标、定好的事、不能改的地方、进度和下一步写进 README。这是项目的外置记忆。旧聊天清空了，新 AI 也能顺着它找到文件，接着做。
 
-日语词卡今天先做到这儿。项目还开着，**只发 `/readme-master`**。
+日语词卡今天先做到这儿。趁项目还开着，发这句。
+
+```text
+/readme-master
+```
 
 **示例存档节选**
 
@@ -749,7 +851,11 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 `/real-need` 帮你问清楚，谁想办成什么事，卡在哪儿，还有没有更合适的办法。
 
-**你发**　`/real-need` 怎么帮他过门槛？
+```text
+/real-need
+一个坐轮椅的孩子被门槛挡住了。
+怎么帮他过去？
+```
 
 > **AI**　先问问他想做什么。一定得从这扇门走吗？
 
@@ -790,7 +896,9 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 你刚说「明天要给同学演示网页，可教室里没网。」
 
-**只发 `/in-your-own-words`**
+```text
+/in-your-own-words
+```
 
 > 你担心演示时网页打不开。你想让它断网也能用，对吗？
 
@@ -823,7 +931,9 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 接着[上一段对话](#in-your-own-words)，你已经确定要让网页在没网的教室里也能用。
 
-**只发 `/you-decide`**
+```text
+/you-decide
+```
 
 > 我发现图片原来要从网上加载，就把它们存到项目里，改成从本机读取。断网后重新打开网页，图片都能看到。
 
@@ -854,7 +964,9 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 终点没变，小黑把翻山路改成了直路。用 `/max` 时，AI 也会重新想办法，看看哪一步能整个省掉。成本不能加，功能不能少。**100 倍是挑战目标，图里的 9 倍来自下面这次词卡实验。**
 
-**你发**　`/max` 词库一大，翻到下一张就卡。
+```text
+/max 词库一大，翻到下一张就卡。
+```
 
 **AI 换了个问法**　屏幕上只看得见一张卡，为什么每翻一次，都要重做 1,000 张？试试留下屏幕上这张卡，只换文字。
 
@@ -892,7 +1004,13 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 聊天已经刷了好几屏？AI 会从你上次发言往后查，把变化画成码图。所有还等你决定的事，连同建议和理由，也会一起列出来。
 
-你离开前让 AI 检查词卡，回来在原对话**只发 `/ketchup`**。它默认用 [`/ascii-board`](#ascii-board) 的画法，只汇报，不改文件。
+你离开前让 AI 检查词卡，回来后在原对话里发这句。
+
+```text
+/ketchup
+```
+
+它默认用 [`/ascii-board`](#ascii-board) 的画法，只汇报，不改文件。
 
 > 有 1 件事等你定。答错的词，隔几张再练？
 
@@ -935,7 +1053,11 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 不管问什么，都可以在问题前加 `/ascii-board`。AI 会直接在聊天里用文字和符号画出重点，这就叫**码图**。像上图，一大段解释变成两条路，想听白话用 [`/bro`](#bro)，想看图解用 [`/eli5`](#eli5)。
 
-已经有一大段回答？只回 `/ascii-board` 就行。
+已经有一大段回答？在同一个聊天里回这句。
+
+```text
+/ascii-board
+```
 
 **常用搭配**　[`/ketchup`](#ketchup) 找出你错过的进展和要做的选择，`/ascii-board` 把它们画出来。只发 `/ketchup` 就够了。
 
@@ -1067,9 +1189,12 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 安装技能和使用规则是分开的。想在另一个项目用这套规则，把下面这句话发给支持 `AGENTS.md` 的助手。
 
 ```text
-把这个仓库里的 AGENTS.md 用到当前项目。
-已有规则时，先给我看合并建议，别覆盖原件。
-https://github.com/hongweiok2021-ai/ai-starter-kit
+请打开这个 GitHub 项目
+hongweiok2021-ai/ai-starter-kit
+读根目录里的 AGENTS.md，
+把里面的规则用到当前项目。
+已有规则时，先给我看合并建议，
+别覆盖原件。
 ```
 
 <details>
@@ -1107,7 +1232,8 @@ python3 skills/install.py --update
 让 AI 先举例，再问你。你只要说哪个有意思。
 
 ```text
-我想学 Blender，连该问什么都不知道。
+我想学 Blender，
+连该问什么都不知道。
 先举三个新手能做的有趣作品，
 其中一个要出乎我的意料。
 然后你来问我，一次只问一个问题。
@@ -1140,7 +1266,8 @@ python3 skills/install.py --update
 挑最常用的几招先练，不用把所有菜单学一遍。
 
 ```text
-我是 Blender 新手，想做一个马克杯。
+我是 Blender 新手，
+想做一个马克杯。
 请用二八法则挑出最值得先学的操作。
 每一招能解决什么问题？哪些可以先跳过？
 带我先做出杯身，一次教一步。
@@ -1208,7 +1335,8 @@ python3 skills/install.py --update
 装过 [`/real-need`](#real-need) 的话，可以先拿它想清楚目标，再决定学什么。
 
 ```text
-/real-need 我周五要交一条 5 秒的耳机广告。
+/real-need
+我周五要交一条 5 秒的耳机广告。
 已经有耳机的 3D 模型了。
 我打算从头学建模，来得及吗？
 ```
@@ -1239,8 +1367,8 @@ python3 skills/install.py --update
 8. real-need、you-decide、max 和 ascii-board 来自个人技能库。you-decide 去掉了对私人规则文档的引用，ascii-board 的模板隐去了项目和人员信息。
 9. [PawCursor 动作演示](https://github.com/miniongk/PawCursor/blob/main/docs/actions.gif) 来自 miniongk 的 [PawCursor](https://github.com/miniongk/PawCursor)，保留原图和下方 MIT 许可。
 10. [花叔设计 4.1.0](https://github.com/alchaincyf/huashu-design/tree/a2a4e94041c445cf87ff3d1d316c40c10178c305) 随包保留[原版技能](skills/huashu-design/)和 [MIT 许可](skills/huashu-design/LICENSE)。示例贴纸另按 [PolyForm Shield 1.0.0](skills/huashu-design/assets/style-specimens/xhs/_kit/stickers/LICENSE.md) 授权。手册用 Stage 制作了[小球下落](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/free-fall.html)，动图录自该网页。离线时双击 `assets/free-fall.html` 即可操作，文件内保留了花叔设计、React 和 React DOM 的许可。
-11. [NOCT 50](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/noct.html) 与打光对比是手册自制的代码动画。使用 [Three.js](https://github.com/mrdoob/three.js/tree/r180)、花叔设计 Stage 和 React，许可随网页保留。
-12. [SeedAudio 提示词优化技能](skills/seed-audio-1-5-pe/)取自火山方舟官方发布源，随包版本 0.0.2。两份文档是火山引擎提供的 Markdown 原件，于 2026-12-27 核对。[语音合成 3.0 官网](https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-http-streaming?lang=zh)于 12 月 21 日更新，[音频生成 1.5 官网](https://docs.volcengine.com/docs/ark/generate-audio-api?lang=zh)于 12 月 24 日更新。配音脚本和静音分镜是手册示例。
+11. [NOCT 50](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/noct.html) 是手册自制的代码动画。使用 [Three.js](https://github.com/mrdoob/three.js/tree/r180)、花叔设计 Stage 和 React，许可随网页保留。
+12. [SeedAudio 提示词优化技能](skills/seed-audio-1-5-pe/)取自火山方舟官方发布源，随包版本 0.0.2。两份文档是火山引擎提供的 Markdown 原件，于 2026-12-27 核对。[语音合成 3.0 官网](https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-http-streaming?lang=zh)于 12 月 21 日更新，[音频生成 1.5 官网](https://docs.volcengine.com/docs/ark/generate-audio-api?lang=zh)于 12 月 24 日更新。门外小猫的故事是手册示例。
 
 **pstack**
 
