@@ -839,7 +839,7 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 GitHub 是大家分享项目的地方。标着「仅收藏」的项目不会随技能包安装。
 
-[采访写作](#oil-write) · [小黑配图](#github-ian-xiaohei-illustrations) · [桌面小猫](#pawcursor) · [单词卡片](#word-card)
+[采访写作](#oil-write) · [小黑配图](#github-ian-xiaohei-illustrations) · [桌面小猫](#pawcursor) · [单词卡片](#word-card) · [做网页动画](#huashu-design)
 
 <a name="oil-write"></a>
 
@@ -927,6 +927,26 @@ GitHub 是大家分享项目的地方。标着「仅收藏」的项目不会随�
 
 [回到收藏](#favorites)
 
+---
+
+<a name="huashu-design"></a>
+
+### [huashu-design](https://github.com/alchaincyf/huashu-design) · 让 AI 把一个问题做成网页动画
+
+<p align="center"><a href="https://hongweiok2021-ai.github.io/ai-starter-kit/assets/free-fall.html"><img src="assets/preview/free-fall.gif" alt="小球从静止开始自由下落。前一秒落了全程的四分之一，后一秒落了剩下的四分之三。点图可以暂停、拖动进度条和重播。" width="640"></a></p>
+
+**[点这里玩一下](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/free-fall.html)**　拖动进度条，让小球停在「1 秒」的蓝点上。时间过了一半，路程也过了一半吗？
+
+**仅收藏**　Stage 是花叔设计里做网页动画的工具。你说想看什么，AI 先给你三张草图。
+
+挑一张喜欢的，AI 就照着它用代码做出动画。拿到网页文件，双击就能看。
+
+**单独装好后，试着发**　`/huashu-design` 用 Stage 做个网页动画。小球自由下落，两秒落地。第一秒落了全程的几分之几？
+
+**想换个玩法？**　接着说「旁边再放一颗匀速下落的球。两颗球同时出发、同时落地，谁先到半程？」
+
+[技能原文](https://github.com/alchaincyf/huashu-design/blob/master/SKILL.md) · [作者的安装说明](https://github.com/alchaincyf/huashu-design#readme) · [回到收藏](#favorites)
+
 <a name="rules"></a>
 
 ## 5. 让 AI 按你的习惯做事
@@ -977,6 +997,7 @@ python3 skills/install.py --update
 7. [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations/tree/0741fd1a914883e2e3b39233d046310b8ac11193/ian-xiaohei-illustrations) 由 Ian 创作。随包保留[原版技能](skills/ian-xiaohei-illustrations/)、[MIT 许可](skills/ian-xiaohei-illustrations/LICENSE)和[作者说明](skills/ian-xiaohei-illustrations/NOTICE.md)。收藏区展示 Ian 的原图。技能演示用的是手册按这套方法生成的插图。
 8. real-need、you-decide、max 和 ascii-board 来自个人技能库。you-decide 去掉了对私人规则文档的引用，ascii-board 的模板隐去了项目和人员信息。
 9. [PawCursor 动作演示](https://github.com/miniongk/PawCursor/blob/main/docs/actions.gif) 来自 miniongk 的 [PawCursor](https://github.com/miniongk/PawCursor)，保留原图和下方 MIT 许可。
+10. [小球下落](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/free-fall.html)是手册用花叔设计 [Stage](https://github.com/alchaincyf/huashu-design/blob/v4.1.0/assets/animations.jsx) 制作的示例，动图录自该网页。离线打开 `assets/free-fall.html` 即可操作。文件内保留了花叔设计、React 和 React DOM 的 MIT 许可。
 
 **pstack**
 
