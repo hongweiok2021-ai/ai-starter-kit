@@ -138,7 +138,7 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 
 需手动输入
 
-[技能全文](skills/bro/SKILL.md) · [文件夹](skills/bro/) · [回目录](#skills)
+[技能全文](skills/bro/SKILL.md) · [文件夹](skills/bro/) · [来源 · pstack](https://github.com/backnotprop/pstack/blob/main/skills/bro/SKILL.md) · [回目录](#skills)
 
 ---
 
@@ -181,7 +181,7 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 
 也可说「做之前，先分几轮追问我，把这个方案里没想清楚的地方找出来」
 
-[技能全文](skills/grill-me/SKILL.md) · [文件夹](skills/grill-me/) · [回目录](#skills)
+[技能全文](skills/grill-me/SKILL.md) · [文件夹](skills/grill-me/) · [改编自 Matt Pocock](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) · [回目录](#skills)
 
 ---
 
@@ -271,7 +271,7 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 
 需手动输入
 
-[技能全文](skills/sharpen/SKILL.md) · [文件夹](skills/sharpen/) · [回目录](#skills)
+[技能全文](skills/sharpen/SKILL.md) · [文件夹](skills/sharpen/) · [来源 · pstack](https://github.com/backnotprop/pstack/blob/main/skills/sharpen/SKILL.md) · [回目录](#skills)
 
 ---
 
@@ -310,7 +310,7 @@ AI 刚说「本地修改尚未同步至云端，其他设备暂时无法获取�
 
 也可说「帮我查几份资料，对比不同说法，给我原文链接」
 
-[技能全文](skills/deep-research/SKILL.md) · [文件夹](skills/deep-research/) · [回目录](#skills)
+[技能全文](skills/deep-research/SKILL.md) · [文件夹](skills/deep-research/) · [来源 · Gemini DemoLab](https://github.com/google-gemini/demolab/tree/main/skills/deep-research) · [回目录](#skills)
 
 ---
 
@@ -366,7 +366,7 @@ function nextQuestion() {
 - [`/why`](skills/why/SKILL.md) 查改动记录，找出当时的理由。[文件夹](skills/why/)
 - [`/unslop`](skills/unslop/SKILL.md) 删掉解释里的套话。[文件夹](skills/unslop/)
 
-[技能全文](skills/teach/SKILL.md) · [文件夹](skills/teach/) · [回目录](#skills)
+[技能全文](skills/teach/SKILL.md) · [文件夹](skills/teach/) · [来源 · pstack](https://github.com/backnotprop/pstack/blob/main/skills/teach/SKILL.md) · [回目录](#skills)
 
 ---
 
@@ -399,10 +399,11 @@ function nextQuestion() {
 
 也可说「把机械键盘的按键做成可以按下、松开的立体讲解网页」
 
-[技能全文](skills/anatomy/SKILL.md) · [文件夹](skills/anatomy/) · [回目录](#skills)
+[技能全文](skills/anatomy/SKILL.md) · [文件夹](skills/anatomy/) · [来源 · Ryan](https://github.com/wheresryan22/anatomy) · [回目录](#skills)
 
 ---
 
+<a name="github-huashu-design"></a>
 <a name="huashu-design"></a>
 
 ### [/huashu-design](skills/huashu-design/SKILL.md) · 用代码做一支能在网页里播放的产品短片
@@ -426,7 +427,7 @@ AI 先做出三种拍法的关键画面。你选定一版，它再安排镜头�
 
 </details>
 
-[技能全文](skills/huashu-design/SKILL.md) · [文件夹](skills/huashu-design/) · [回目录](#skills)
+[技能全文](skills/huashu-design/SKILL.md) · [文件夹](skills/huashu-design/) · [来源 · 花叔设计](https://github.com/alchaincyf/huashu-design) · [回目录](#skills)
 
 ---
 
@@ -496,7 +497,7 @@ AI 先做出三种拍法的关键画面。你选定一版，它再安排镜头�
 
 需手动输入
 
-[技能全文](skills/reframe/SKILL.md) · [文件夹](skills/reframe/) · [回目录](#skills)
+[技能全文](skills/reframe/SKILL.md) · [文件夹](skills/reframe/) · [来源 · pstack](https://github.com/backnotprop/pstack/blob/main/skills/reframe/SKILL.md) · [回目录](#skills)
 
 ---
 
@@ -529,7 +530,7 @@ AI 先做出三种拍法的关键画面。你选定一版，它再安排镜头�
 
 也可说「我的词卡网页能用，但看着像个草稿。帮我重新设计一下」
 
-[技能全文](skills/ui-master/SKILL.md) · [文件夹](skills/ui-master/) · [回目录](#skills)
+[技能全文](skills/ui-master/SKILL.md) · [文件夹](skills/ui-master/) · [设计资料与许可](skills/ui-master/THIRD_PARTY_NOTICES.md) · [回目录](#skills)
 
 ---
 
@@ -566,6 +567,7 @@ AI 先做出三种拍法的关键画面。你选定一版，它再安排镜头�
 
 ---
 
+<a name="github-ian-xiaohei-illustrations"></a>
 <a name="ian-xiaohei-illustrations"></a>
 
 ### [/ian-xiaohei-illustrations](skills/ian-xiaohei-illustrations/SKILL.md) · 给文章配小黑插图
@@ -578,8 +580,6 @@ AI 先做出三种拍法的关键画面。你选定一版，它再安排镜头�
 
 > 把要求写在一条长纸上。小黑踩着纸，把它折进一个 /eli5 键里。
 
-[看 Ian 的原图和 GitHub 项目](#github-ian-xiaohei-illustrations)
-
 <details>
 <summary>再看一个例子 · 哪些词能剪，哪些词得留？</summary>
 
@@ -591,9 +591,24 @@ AI 先做出三种拍法的关键画面。你选定一版，它再安排镜头�
 
 </details>
 
+<details>
+<summary>看 Ian 的两张原画 · 信任桥和想法压机</summary>
+
+**信任桥**　怎样让一个陌生人慢慢相信你？小黑把证据一块块铺在脚下，每多一份，桥就往前长一截。
+
+<p align="center"><img src="skills/ian-xiaohei-illustrations/assets/examples/14-trust-bridge.png" alt="小黑在两座山崖间铺桥，每一块桥板都是一份证据。" width="595"></p>
+
+**想法压机**　小黑把一团想法压成一把叫「小测试」的钥匙。比如想做背词软件，先做 3 张词卡，看看同桌愿不愿意接着翻。
+
+<p align="center"><img src="skills/ian-xiaohei-illustrations/assets/examples/11-idea-press.png" alt="小黑转动压机，把一团想法压成一把标着「小测试」的钥匙。" width="595"></p>
+
+[看 Ian 写的技能原文](https://github.com/helloianneo/ian-xiaohei-illustrations/blob/main/ian-xiaohei-illustrations/SKILL.md)
+
+</details>
+
 也可说「给这段话配一张小黑插图」
 
-[技能全文](skills/ian-xiaohei-illustrations/SKILL.md) · [文件夹](skills/ian-xiaohei-illustrations/) · [回目录](#skills)
+[技能全文](skills/ian-xiaohei-illustrations/SKILL.md) · [文件夹](skills/ian-xiaohei-illustrations/) · [来源 · Ian](https://github.com/helloianneo/ian-xiaohei-illustrations) · [回目录](#skills)
 
 ---
 
@@ -716,7 +731,7 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 也可说「你先说说，你觉得我想解决什么？」
 
-[技能全文](skills/in-your-own-words/SKILL.md) · [文件夹](skills/in-your-own-words/) · [回目录](#skills)
+[技能全文](skills/in-your-own-words/SKILL.md) · [文件夹](skills/in-your-own-words/) · [来源 · pstack](https://github.com/backnotprop/pstack/blob/main/skills/in-your-own-words/SKILL.md) · [回目录](#skills)
 
 ---
 
@@ -831,7 +846,7 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 </details>
 
-[技能全文](skills/ketchup/SKILL.md) · [文件夹](skills/ketchup/) · [回目录](#skills)
+[技能全文](skills/ketchup/SKILL.md) · [文件夹](skills/ketchup/) · [改编自 pstack](https://github.com/backnotprop/pstack/blob/main/skills/ketchup/SKILL.md) · [回目录](#skills)
 
 ---
 
@@ -897,9 +912,9 @@ AI 修好了「再练一次」。你自己做了断网测试，只需补上它�
 
 ## 4. GitHub 收藏
 
-GitHub 是大家分享项目的地方。标着「仅收藏」的项目不会随技能包安装。
+这里的项目可以单独试，不会随技能包安装。
 
-[采访写作](#oil-write) · [小黑配图](#github-ian-xiaohei-illustrations) · [桌面小猫](#pawcursor) · [单词卡片](#word-card) · [花叔设计](#github-huashu-design)
+[采访写作](#oil-write) · [桌面小猫](#pawcursor) · [单词卡片](#word-card)
 
 <a name="oil-write"></a>
 
@@ -907,7 +922,7 @@ GitHub 是大家分享项目的地方。标着「仅收藏」的项目不会随�
 
 <p align="center"><img src="assets/preview/oil-write.png" alt="小黑把话筒递给读者，追问哪件事让他失望。" width="435"></p>
 
-**仅收藏**　先聊经历。AI 会沿着你的回答追问细节，记下原话，再跟你确认重点和提纲。
+先聊经历。AI 会沿着你的回答追问细节，记下原话，再跟你确认重点和提纲。
 
 > **你**　我想写一篇明史读后感。有个人我起初很佩服，后来却很失望。
 >
@@ -930,30 +945,7 @@ GitHub 是大家分享项目的地方。标着「仅收藏」的项目不会随�
 
 </details>
 
-[读作者的技能原文](https://github.com/oil-oil/oil-write/blob/main/skills/oil-write/SKILL.md) · [回目录](#skills)
-
----
-
-<a name="github-ian-xiaohei-illustrations"></a>
-
-### [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) · 小黑配图
-
-<p align="center"><img src="skills/ian-xiaohei-illustrations/assets/examples/14-trust-bridge.png" alt="小黑在两座山崖间铺桥，每一块桥板都是一份证据。" width="595"></p>
-
-**已收进技能包**　手册里的小黑插图就用了 Ian 的方法。上图是他的原作。
-
-**信任桥**　怎样让一个陌生人慢慢相信你？小黑把证据一块块铺在脚下，每多一份，桥就往前长一截。
-
-<details>
-<summary>再看一张 · 想法压机</summary>
-
-小黑把一团想法塞进压机，摇出一把叫「小测试」的钥匙。比如想做背词软件，先做 3 张词卡，看看同桌愿不愿意接着翻。
-
-<p align="center"><img src="skills/ian-xiaohei-illustrations/assets/examples/11-idea-press.png" alt="小黑转动压机，把一团想法压成一把标着「小测试」的钥匙。" width="595"></p>
-
-</details>
-
-[看小黑技能演示](#ian-xiaohei-illustrations) · [读作者的技能原文](https://github.com/helloianneo/ian-xiaohei-illustrations/blob/main/ian-xiaohei-illustrations/SKILL.md) · [回目录](#skills)
+[读作者的技能原文](https://github.com/oil-oil/oil-write/blob/main/skills/oil-write/SKILL.md) · [回到收藏](#favorites)
 
 ---
 
@@ -963,7 +955,7 @@ GitHub 是大家分享项目的地方。标着「仅收藏」的项目不会随�
 
 <p align="center"><img src="assets/preview/pawcursor.gif" alt="作者的动作演示。小猫追着指针跑，抬爪拍它，还会蹭手。" width="620"></p>
 
-**仅收藏 · Windows 10 / 11（64 位）**　把鼠标移远，小猫会追过去。指针在它头顶轻轻来回移动，它会眯起眼睛蹭你。
+**Windows 10 / 11（64 位）**　把鼠标移远，小猫会追过去。指针在它头顶轻轻来回移动，它会眯起眼睛蹭你。
 
 **观察一下**　你突然把鼠标移到另一边，小猫是整个身子一起转，还是先转头？上面是作者的动作演示，镜头跟着小猫走。实际使用时桌面不动。
 
@@ -977,7 +969,7 @@ GitHub 是大家分享项目的地方。标着「仅收藏」的项目不会随�
 
 <p align="center"><img src="assets/preview/word-card.png" alt="示例词卡。小黑把太阳装进花心。sun 加 flower 组成 sunflower，向日葵。" width="480"></p>
 
-**仅收藏 · 提示词**　输入一个英文单词，让 AI 拆开讲意思，再把联想故事、图和例句放到一张卡上。上图是手册自制的示例。
+**提示词**　输入一个英文单词，让 AI 拆开讲意思，再把联想故事、图和例句放到一张卡上。上图是手册自制的示例。
 
 **试试看**　打开[李继刚的原文](https://github.com/lijigang/write-prompt/blob/main/claude-prompt-%E5%8D%95%E8%AF%8D%E5%8D%A1%E7%89%87.org)，把代码框里的提示词复制给 AI。等它问你想记哪个词，发 `sunflower`。
 
@@ -988,12 +980,6 @@ GitHub 是大家分享项目的地方。标着「仅收藏」的项目不会随�
 [回到收藏](#favorites)
 
 ---
-
-<a name="github-huashu-design"></a>
-
-### [花叔设计](https://github.com/alchaincyf/huashu-design) · 网页动画、原型和幻灯片
-
-**已随包收录**　[看网页动画，试试 `/huashu-design`](#huashu-design) · [看作者的其他作品](https://github.com/alchaincyf/huashu-design#readme)
 
 <a name="rules"></a>
 
@@ -1042,7 +1028,7 @@ python3 skills/install.py --update
 4. deep-research 来自 [Gemini DemoLab](https://github.com/google-gemini/demolab/tree/main/skills/deep-research)，保留英文原文。见 [Apache 2.0 许可](skills/deep-research/LICENSE)。
 5. ui-master 收录 [Impeccable](https://github.com/pbakaus/impeccable)、[Emil Kowalski](https://github.com/emilkowalski/skills) 等设计资料。个人称呼和专用项目路径已换成通用说法。见[来源、版本及许可](skills/ui-master/THIRD_PARTY_NOTICES.md)。
 6. mentor 取自个人技能库，保留原文。eli5 参考社区通俗讲解方法，增加离线 HTML 图解。clean-intent 和 readme-master 来自个人技能库。stop-slop 的写作方法来源见[技能原文](skills/stop-slop/SKILL.md)。
-7. [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations/tree/0741fd1a914883e2e3b39233d046310b8ac11193/ian-xiaohei-illustrations) 由 Ian 创作。随包保留[原版技能](skills/ian-xiaohei-illustrations/)、[MIT 许可](skills/ian-xiaohei-illustrations/LICENSE)和[作者说明](skills/ian-xiaohei-illustrations/NOTICE.md)。收藏区展示 Ian 的原图。技能演示用的是手册按这套方法生成的插图。
+7. [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations/tree/0741fd1a914883e2e3b39233d046310b8ac11193/ian-xiaohei-illustrations) 由 Ian 创作。随包保留[原版技能](skills/ian-xiaohei-illustrations/)、[MIT 许可](skills/ian-xiaohei-illustrations/LICENSE)和[作者说明](skills/ian-xiaohei-illustrations/NOTICE.md)。[技能演示](#ian-xiaohei-illustrations)中的《信任桥》和《想法压机》为 Ian 原画，其他示例为手册按这套方法生成的插图。
 8. real-need、you-decide、max 和 ascii-board 来自个人技能库。you-decide 去掉了对私人规则文档的引用，ascii-board 的模板隐去了项目和人员信息。
 9. [PawCursor 动作演示](https://github.com/miniongk/PawCursor/blob/main/docs/actions.gif) 来自 miniongk 的 [PawCursor](https://github.com/miniongk/PawCursor)，保留原图和下方 MIT 许可。
 10. [花叔设计 4.1.0](https://github.com/alchaincyf/huashu-design/tree/a2a4e94041c445cf87ff3d1d316c40c10178c305) 随包保留[原版技能](skills/huashu-design/)和 [MIT 许可](skills/huashu-design/LICENSE)。示例贴纸另按 [PolyForm Shield 1.0.0](skills/huashu-design/assets/style-specimens/xhs/_kit/stickers/LICENSE.md) 授权。手册用 Stage 制作了[小球下落](https://hongweiok2021-ai.github.io/ai-starter-kit/assets/free-fall.html)，动图录自该网页。离线时双击 `assets/free-fall.html` 即可操作，文件内保留了花叔设计、React 和 React DOM 的许可。
